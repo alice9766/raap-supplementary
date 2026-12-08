@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "lock_timestamp": "2026-08-22T05:11:24+09:00",
+  "target_journal": {
+    "name": "Electronic Commerce Research and Applications",
+    "publisher": "Elsevier",
+    "issn": "1567-4223",
+    "abbreviation": "ECRA"
+  },
+  "frozen_baseline": {
+    "source_archive_sha256": "c5172d74456697ce6e919a6b633c009fd40a53cb37bd6ffe2e4c0bd9ea2ede7a",
+    "authoritative_pdf_sha256": "11177beddd2bf19a962028a20ae80d7323cfcbbb647df4dafc5925f2f78bb24e",
+    "manifest_entries": 1083,
+    "immutable_paths": [
+      "results_baseline/",
+      "configs/seeds/",
+      "manuscript/RAAP_ANONYMOUS_AUTHORITATIVE.pdf"
+    ]
+  },
+  "successor_paths": {
+    "configs": "configs/successor/",
+    "results": "results_successor/",
+    "documentation": "docs/successor/"
+  },
+  "baseline_design": {
+    "fit_markets": 800,
+    "selection_markets": 1800,
+    "confirmation_markets": 2400,
+    "root_seed_file": "configs/seeds/root_seeds.csv",
+    "epsilon_design": 0.04,
+    "epsilon_report": 0.05,
+    "headline_omega": 1,
+    "headline_lambda": 6,
+    "headline_capacity": 12
+  },
+  "execution_order": [
+    "G1_additive_vs_multiplicative",
+    "G2_strengthened_score_tiered_menu",
+    "G3_capacity_robustness",
+    "G4_seven_class_familywise_verification",
+    "G5_manuscript_rewrite",
+    "G6_ECRA_release_build",
+    "G7_single_frozen_simulated_review"
+  ],
+  "reporting_rules": {
+    "absolute_paired_difference_is_primary": true,
+    "recovery_ratio_is_secondary": true,
+    "recovery_ratio_requires_denominator_guard": true,
+    "practical_distance_bands_percent": [0.25, 0.5, 1.0],
+    "practical_distance_status": "post_hoc_diagnostics_not_formal_equivalence",
+    "no_directional_results_precommitted": true,
+    "no_population_ordering_inferred_from_selected_policy_estimates": true
+  },
+  "capacity_robustness": {
+    "common_shock_tau": [0.0, 0.1, 0.3],
+    "allowance_floor": [0.0, 0.25, 0.5],
+    "omega_anchors": [1, 100, 1000, 10000],
+    "required_tail_decomposition": true,
+    "preserve_marginals_and_latent_within_buyer_dependence": true
+  },
+  "verification_family": {
+    "status": "freeze_after_G2",
+    "planned_policy_classes": [
+      "RAAP",
+      "rank_allowance",
+      "reputation_uniform",
+      "posted_price",
+      "original_unconditioned_menu",
+      "exposure_subtracted",
+      "strengthened_score_tiered_menu"
+    ],
+    "planned_targets": 210,
+    "familywise_alpha": 0.05,
+    "target_alpha_if_210": 0.0002380952380952381,
+    "verification_samples_may_not_be_used_for_selection": true,
+    "failed_targets_may_not_be_deleted_after_inspection": true,
+    "boundary_precheck": {
+      "required_before_final_policy_freeze": true,
+      "may_use": ["fit_outputs", "selection_outputs", "pilot_outputs_not_reused_for_confirmation"],
+      "may_not_use": ["existing_or_new_confirmation_outputs", "familywise_verification_outputs"],
+      "purpose": "Choose a design safety buffer before policy freeze; not claim verification."
+    }
+  },
+  "terminology": {
+    "preregistered": "Do not use unless a publicly verifiable timestamp exists.",
+    "preferred_protocol_term": "prespecified before the formal reported run",
+    "confidence_interval": "Monte Carlo t-interval across independent complete runs",
+    "certification": "DGP-conditional familywise statistical verification"
+  }
+}
+

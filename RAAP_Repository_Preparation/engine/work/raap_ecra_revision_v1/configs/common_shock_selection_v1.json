@@ -1,0 +1,26 @@
+{
+  "schema": "raap-common-shock-selection-v1",
+  "task": "common_shock",
+  "source_config": "results/current/revision_evidence/RAAP_E2_Common_Shock_Evidence_v1.0/validated_run_20260909_01/CONFIG.json",
+  "source_seed_plan": "results/current/revision_evidence/RAAP_E2_Common_Shock_Evidence_v1.0/validated_run_20260909_01/SEED_PLAN.csv",
+  "parent_policy_source": "results/current/revision_evidence/RAAP_E2_Common_Shock_Evidence_v1.0/validated_run_20260909_01/results/selected_policies_pre_verification.json",
+  "parent_match_fields": ["cell_id", "root_seed", "path"],
+  "sample_group_fields": ["cell_id", "root_seed"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "selection_hash"},
+  "kernel_name": "common_shock_three_path_nested",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "tau": [0.1, 0.3],
+  "root_seeds": 20,
+  "paths": ["independence_calibrated_raap", "correlation_aware_raap", "hard_commitment_cap_raap"],
+  "target_policy_records": 120,
+  "new_policy_selections": 120,
+  "reused_target_policy_records": 0,
+  "selection_risk_screen": {"allowed": true, "sample_role": "selection_risk_screen", "independent_final_risk_sample": false},
+  "path_rules": {
+    "independence_calibrated_raap": {"sla_method": "point_alpha", "threshold_switch_method": "iid_binomial"},
+    "correlation_aware_raap": {"sla_method": "empirical", "threshold_switch_method": "joint_admission_count", "preserve_selection_screen": true},
+    "hard_commitment_cap_raap": {"hard_cap_constraint": "sum_full_quota_vector_le_capacity", "hard_cap_formula": "sum_{j=1}^n d_[j] <= C", "sample_prefix_checks_are_additional_only": true, "threshold_switch_method": "nested_quantile_grid_without_chance_switches"}
+  },
+  "stop_after_selected_policy_freeze": true
+}

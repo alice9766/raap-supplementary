@@ -1,0 +1,55 @@
+{
+  "protocol_id": "E2_COMMON_SHOCK_S4_P1_20260909_01",
+  "output_directory": "experiments/e2_common_shock/run_20260909_01/results",
+  "root_seeds": [
+    2026071201, 2026071202, 2026071203, 2026071204, 2026071205,
+    2026071206, 2026071207, 2026071208, 2026071209, 2026071210,
+    2026071211, 2026071212, 2026071213, 2026071214, 2026071215,
+    2026071216, 2026071217, 2026071218, 2026071219, 2026071220
+  ],
+  "cells": [
+    {"cell_id": "common_shock_tau_0p1", "rho": -0.4, "tau": 0.1},
+    {"cell_id": "common_shock_tau_0p3", "rho": -0.4, "tau": 0.3}
+  ],
+  "paths": [
+    "independence_calibrated_raap",
+    "correlation_aware_raap",
+    "hard_commitment_cap_raap"
+  ],
+  "model": {
+    "n_buyers": 16,
+    "capacity": 12.0,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "value_mu": 1.5,
+    "value_sigma": 0.85,
+    "value_truncation_quantile": 0.9995,
+    "reliability_floor": 0.2,
+    "reliability_a": 2.0,
+    "reliability_b": 5.0
+  },
+  "lambda": 6.0,
+  "omega": 1.0,
+  "gamma": 2.0,
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "confirmation_markets": 2400,
+  "risk_markets": 50000,
+  "search": {
+    "kappa_min": 0.0,
+    "kappa_max": 1.0,
+    "kappa_points": 31,
+    "reserve_points": 31,
+    "reserve_quantile_upper": 0.995,
+    "top_reserves_per_kappa": 5,
+    "near_optimal_tolerance": 0.0
+  },
+  "eps_design": 0.04,
+  "eps_report": 0.05,
+  "selection_confidence": 0.95,
+  "familywise_alpha": 0.05,
+  "family_size": 40,
+  "hard_cap_tolerance": 1e-10,
+  "sample_hash_method": "sha256(dtype|shape|contiguous-array-bytes) for reliability and valuation",
+  "workers": 1
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "raap-successor-g3-capacity-robustness-pilot-v1",
+  "root_seeds": [2026071201],
+  "fit_markets": 160,
+  "selection_markets": 260,
+  "confirmation_markets": 320,
+  "fresh_confirmation_tag": "g3-capacity-pilot-v1-confirm-20260822",
+  "capacity": 12.0,
+  "lambda": 6.0,
+  "gamma": 2.0,
+  "workers": 1,
+  "search": {
+    "kappa_min": 0.0,
+    "kappa_max": 1.0,
+    "kappa_points": 5,
+    "reserve_points": 7,
+    "reserve_quantile_upper": 0.995,
+    "top_reserves_per_kappa": 3,
+    "near_optimal_tolerance": 0.0
+  },
+  "design_blocks": [
+    {
+      "name": "omega_response",
+      "rho": [-0.4],
+      "tau": [0.0, 0.3],
+      "sla_methods": ["point_alpha", "empirical"],
+      "quota_floors": [0.5],
+      "omegas": [1.0, 1000.0]
+    },
+    {
+      "name": "floor_gradient_iid",
+      "rho": [-0.4],
+      "tau": [0.0],
+      "sla_methods": ["point_alpha"],
+      "quota_floors": [0.0, 0.25, 0.5],
+      "omegas": [1.0]
+    },
+    {
+      "name": "floor_gradient_correlated",
+      "rho": [-0.4],
+      "tau": [0.3],
+      "sla_methods": ["empirical"],
+      "quota_floors": [0.0, 0.25, 0.5],
+      "omegas": [1000.0]
+    }
+  ],
+  "baseline_policy_source": "results_baseline/raw_campaign_outputs/campaign_a/data/campaign_a_full_seed_policy.csv",
+  "enforce_baseline_tau0_parity": false,
+  "output_directory": "results_successor/g3_capacity/pilot_v1",
+  "interpretation_locks": {
+    "pilot_only": true,
+    "not_for_manuscript": true,
+    "no_directional_prediction": true
+  }
+}

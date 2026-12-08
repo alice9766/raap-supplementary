@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "executable": "/workspace/scratch/8a3d5608c43b/compilation_work/step3_env/bin/python",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "Pillow": "12.3.0",
+    "PyMuPDF": "1.26.6",
+    "sympy": "1.14.0",
+    "pytest": "9.1.1"
+  },
+  "all_eight_pinned_versions_match": true,
+  "step2_python": "3.12.13",
+  "python_patch_difference": "3.12.13 -> 3.12.14",
+  "dependency_resolution": "Installed sympy==1.14.0 and pytest==9.1.1 in a writable isolated virtual environment with existing six pinned runtime packages. The initial runtime installation lacked write permission; runtime base was not altered.",
+  "initial_attempts": "Two initial default reproduction calls stopped before TeX compilation at missing sympy; their logs remain retained.",
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+  "bibtex": "BibTeX 0.99d (TeX Live 2023/Debian)"
+}

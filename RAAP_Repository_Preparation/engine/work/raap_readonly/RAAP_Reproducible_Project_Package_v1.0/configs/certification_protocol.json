@@ -1,0 +1,60 @@
+{
+  "alpha_fwer": 0.05,
+  "alpha_per_target": 0.0003333333333333334,
+  "bound": "one-sided exact Clopper-Pearson beta quantile",
+  "certification_markets_per_target": 50000,
+  "certification_seed_namespace": "step6-2-headline-omega1-sla-certification-v1",
+  "economic_outcome_prohibition": "Certification samples are used only for the event S>C and excess-severity diagnostics; they may not replace confirmation-sample R, L, O, J, gains, percentages, or intervals.",
+  "epsilon_report": 0.05,
+  "exact_pass_probability_if_true_p_is_0.045": 0.9668780548552248,
+  "family_manifest_sha256": "d8fcacbb85f1bea5d2fb72d7250b2010f64d39d1210bdf27012c6b53da1ef7c9",
+  "headline_environment": {
+    "capacity": 12.0,
+    "epsilon_design": 0.04,
+    "epsilon_report": 0.05,
+    "gamma": 2.0,
+    "lambda": 6.0,
+    "n_buyers": 16,
+    "omega": 1.0,
+    "quota_cap": 3.0,
+    "quota_floor": 0.5,
+    "rho_values": [
+      -0.4,
+      0.0,
+      0.4
+    ]
+  },
+  "locked_at_utc": "2026-08-19T02:44:12.718862+00:00",
+  "max_passing_exceedance_count": 2335,
+  "max_passing_observed_frequency": 0.0467,
+  "multiplicity_method": "Bonferroni",
+  "no_reuse_rule": "Certification markets may not be used to select, tune, repair, replace, or economically reevaluate any policy. A revised policy requires a new locked family and a new seed namespace.",
+  "pass_rule": "familywise_adjusted_exact_ucb <= epsilon_report for all 150 targets",
+  "policy_classes": [
+    "RAAP",
+    "rank_allowance",
+    "reputation_uniform",
+    "posted_price",
+    "buyer_selected_menu"
+  ],
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "sample_sharing_group_count": 30,
+  "sample_sharing_rule": "The five frozen policies under the same root_seed and rho share one new certification market sample; Bonferroni remains valid under arbitrary dependence among policy tests.",
+  "schema": "step-6-2-headline-omega1-sla-certification-preregistration-v1",
+  "seed_plan_sha256": "50d10841e9428eb518d19e44af03b5930faf6ff1c94c363f7459e6c620a43ac0",
+  "source_gate2_zip_sha256": "af0bed2320734e59f8e0972b94aac3a2d4387d5c0f7e4233a44062bc7254954f",
+  "source_seed_level_csv_sha256": "96e22758bf194db686352326a4bbf37f524aa4679941b33ac556dcca0d716824",
+  "status": "LOCKED_BEFORE_CERTIFICATION_RESULTS",
+  "target_count": 150
+}

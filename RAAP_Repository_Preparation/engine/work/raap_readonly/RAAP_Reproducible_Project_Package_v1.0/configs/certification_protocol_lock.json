@@ -1,0 +1,8 @@
+{
+  "family_manifest_sha256": "d8fcacbb85f1bea5d2fb72d7250b2010f64d39d1210bdf27012c6b53da1ef7c9",
+  "preregistration_sha256": "8fd06e2396ae10aa00d9bcca4103cdeeab996ea485a2f6b53ba6f5a635c72db5",
+  "schema": "step-6-2-headline-omega1-protocol-lock-v1",
+  "seed_plan_sha256": "50d10841e9428eb518d19e44af03b5930faf6ff1c94c363f7459e6c620a43ac0",
+  "source_gate2_zip_sha256": "af0bed2320734e59f8e0972b94aac3a2d4387d5c0f7e4233a44062bc7254954f",
+  "status": "LOCKED_BEFORE_RESULTS"
+}

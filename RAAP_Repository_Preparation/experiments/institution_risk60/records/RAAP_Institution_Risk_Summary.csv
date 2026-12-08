@@ -1,0 +1,4 @@
+environment,environment_cn,rho,policies,simultaneous_passes,risk_markets_per_policy,family_size,maximum_violation_count,maximum_frequency_percent,maximum_simultaneous_upper_percent,maximum_root_seed,maximum_risk_seed
+conflict,冲突,-0.4,20,20,50000,60,2183,4.366,4.660676032949985,2026071208,3183846476
+independent,独立,0.0,20,20,50000,60,2244,4.488,4.786458350811543,2026071202,2936344476
+aligned,一致,0.4,20,19,50000,60,2387,4.774,5.081098016360686,2026071212,41956000

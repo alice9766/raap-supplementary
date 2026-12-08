@@ -1,0 +1,141 @@
+{
+  "schema": "raap-g2-cap-expansion-master-protocol-lock-v1",
+  "status": "LOCKED_BEFORE_CAP_EXPANSION_RESULTS",
+  "execution_authorized": true,
+  "locked_at_utc": "2026-09-01T02:21:40Z",
+  "target_journal": "Electronic Commerce Research and Applications",
+  "uploaded_archive_sha256": "f8f32f2b91534273ffc1dacecf8b74258761bc688befa364dd7fe9bebc360688",
+  "baseline_git_commit": "7b4a5c1e1ae17ce1c8d49532dc5180a120afe70c",
+  "purpose": "Resolve the known one-sided menu-search truncation without using cap-expansion outcomes to choose search settings, policies, or reporting rules.",
+  "scope": {
+    "root_seeds": [
+      2026071201,
+      2026071202,
+      2026071203,
+      2026071204,
+      2026071205,
+      2026071206,
+      2026071207,
+      2026071208,
+      2026071209,
+      2026071210
+    ],
+    "rho": [-0.4, 0.0, 0.4],
+    "required_root_rho_cells": 30,
+    "cut_structures": [
+      "one_group_unconditioned",
+      "two_bin_lower_tercile",
+      "two_bin_median",
+      "two_bin_upper_tercile",
+      "three_bin_terciles",
+      "one_group_61_point_audit_boundary"
+    ],
+    "mechanism_class_change": "prohibited",
+    "max_tiers": 4
+  },
+  "search_settings": {
+    "legacy": {
+      "adaptive_parent_keep": 80,
+      "joint_partial_keep": 350,
+      "joint_finalists": 750
+    },
+    "expanded": {
+      "adaptive_parent_keep": 200,
+      "joint_partial_keep": 900,
+      "joint_finalists": 2000
+    },
+    "all_other_search_settings": "identical to formal-v3",
+    "legacy_candidate_rule": "Reconstruct every formal-v3 structure-level finalist library from the locked code, configuration, fit samples, and seeds.",
+    "union_rule": "For every root/rho/structure, take the policy-hash union of all reconstructed legacy finalists and all expanded-search finalists before holdout selection. Never truncate the union back to 2000.",
+    "legacy_selection_parity_rule": "The policy selected from the reconstructed legacy-only library must match the corresponding formal-v3 policy hash exactly; otherwise halt before confirmation.",
+    "monotonicity_rule": "The maximum holdout objective selected from the union must be no smaller than the reconstructed legacy-only maximum within 1e-12; otherwise halt before confirmation.",
+    "cap_diagnostics": [
+      "adaptive_parent_cap_active",
+      "joint_partial_cap_active",
+      "joint_finalist_cap_active"
+    ]
+  },
+  "sampling": {
+    "fit_markets": 800,
+    "selection_markets": 1800,
+    "performance_confirmation_markets": 2400,
+    "fit_and_selection_seeds": "unchanged formal-v3 deterministic split rules",
+    "performance_confirmation_namespace": "g2-cap-expansion-v1-confirm-20260901",
+    "performance_confirmation_use": "economic performance evaluation only; prohibited for policy selection or search adaptation",
+    "family_verification_namespace": "g4-seven-class-familywise-verification-cap-expansion-v1-20260901",
+    "family_verification_markets": "mechanically selected by the locked fit-selection precheck from [50000,100000,200000,500000] before verification outcomes",
+    "family_verification_outcome_use": "chance-standard verification only; prohibited for economic policy selection"
+  },
+  "search_gates": {
+    "required_for_route_a": [
+      "all 30 root/rho selections complete",
+      "all reconstructed legacy selected-policy hashes pass exact parity",
+      "legacy_missing_from_union equals zero for every structure",
+      "selection_J_nondecrease is at least -1e-12 in every cell",
+      "max-tier boundary trigger does not fire",
+      "no expanded adaptive-parent, partial-beam, or joint-finalist cap remains active"
+    ],
+    "cap_active_consequence": "Complete and preserve confirmation and validation if already running, but route the manuscript to B and do not claim search convergence or retain the menu headline."
+  },
+  "performance_gates": {
+    "required_for_route_a_headline": [
+      "all three rho summaries contain 10 complete runs",
+      "mean RAAP-minus-menu objective difference is positive for every rho",
+      "the lower endpoint of the reported 95-percent Monte Carlo t interval is positive for every rho"
+    ],
+    "old_to_new_stability_diagnostics": {
+      "relative_menu_objective_change_tolerance": 0.005,
+      "headline_percentage_point_change_tolerance": 0.5,
+      "interpretation": "These tolerances govern only whether cap-expansion stability may be stated; they do not permit retaining old numbers or rejecting valid new results."
+    }
+  },
+  "family_verification_gates": {
+    "policy_classes": 7,
+    "root_rho_groups": 30,
+    "locked_targets": 210,
+    "epsilon_report": 0.05,
+    "familywise_alpha": 0.05,
+    "multiplicity": "Bonferroni over all 210 replacement-family targets",
+    "bound": "one-sided exact Clopper-Pearson",
+    "route_a_rule": "All 210 familywise-adjusted upper bounds must be at most 0.05.",
+    "failure_rule": "Preserve and report every failed target. Do not delete targets, tune or replace policies, reuse the verification sample, or increase its size after outcomes. Route the menu headline to B."
+  },
+  "route_rule": {
+    "route_a": "Use every new result throughout the manuscript and retain an updated menu headline only if every search, performance, and family-verification gate passes.",
+    "route_b": "Remove the menu percentage from the abstract and contribution list; report the complete new comparison in Section 6.3 and the supplement as a finite-search diagnostic; preserve all failed or incomplete outputs; never restore the old headline values.",
+    "automatic_assignment": "Any failed, halted, incomplete, or unresolved gate assigns route B. No subjective favorable-result override is permitted."
+  },
+  "resource_stop_rule": {
+    "g2_wall_clock_limit_hours": 6,
+    "workers": 4,
+    "partial_completion": "insufficient for the cross-design headline and therefore route B",
+    "priority_order": "execution order may be implementation-dependent; reporting eligibility requires all 30 cells"
+  },
+  "downstream_update_map": [
+    "manuscript_ecra/main.tex and all included section files",
+    "manuscript_ecra/supplement.tex and Appendix F",
+    "Table 6 Panel B and its source data",
+    "Figure 2(b) and its source data",
+    "Table F.13 search-cap and finalist diagnostics",
+    "Table 7 strengthened-menu targets and verification summary",
+    "abstract, introduction, Section 6.3, conclusion, highlights, and cover letter",
+    "all generated figures, tables, seed plans, receipts, manifests, and checksums",
+    "all contextual occurrences of legacy menu percentages and cap values"
+  ],
+  "prohibited_post_lock_actions": [
+    "changing any cap, seed namespace, fit/selection split, tolerance, gate, or failure consequence after viewing outcomes",
+    "choosing between old and new confirmation results",
+    "selecting a replacement policy on confirmation or family-verification outcomes",
+    "retaining old headline numbers after the expanded run",
+    "describing finite cap sensitivity as proof of global convergence"
+  ],
+  "locked_hashes": {
+    "config_sha256": "d1a17d51dd059b9eff43cc5423e3075cd322382b397591c4fd8a223275fb5717",
+    "runner_sha256": "0420c73acc6ff8ba62e7a12b269f508810bb975b3d2ce4f3b56982cc6392ab8f",
+    "core_search_sha256": "3db0cf3ef6a76668476097eba2d723a1e389a696a5c21e5d904e8f84c414f085",
+    "legacy_policy_reference_sha256": "703b911ffeed0f9cf02e2206e7733c9218a4ee977de8f523a62ec37f36883870",
+    "g4_config_sha256": "af0badc9bb35eec75cd7a3abdb042c77c96b4a0f3670f1f281e175c8038d569c",
+    "g4_lock_builder_sha256": "ec7a959bc6e5984bd57b0da2a53bad65ba6dea11ab48b2a912aad19fd42f9ce2",
+    "g4_runner_sha256": "7289181dbd4808f9565c988a209926d7618c5c54801a753bc23b4f06f3df1091"
+  }
+}

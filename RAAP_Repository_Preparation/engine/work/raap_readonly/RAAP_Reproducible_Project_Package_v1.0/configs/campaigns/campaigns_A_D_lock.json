@@ -1,0 +1,432 @@
+{
+  "schema": "ecr-raap-v8-step7.2-d0-source-grid-seed-lock-v1",
+  "status": "PASS_AND_FROZEN",
+  "purpose": "Lock objective-consistency reruns needed to preserve selected Appendix D/E assets under omega=1 without expanding the research design.",
+  "source_receipts": {
+    "gate2_zip": {
+      "path": "ECR_RAAP_V8_omega_Step_4.5.4_GATE2_PASS (1).zip",
+      "sha256": "af0bed2320734e59f8e0972b94aac3a2d4387d5c0f7e4233a44062bc7254954f"
+    },
+    "v7_public_repro_zip": {
+      "path": "ECR_RAAP_Public_Submission_Reproducibility_Package_V7.3.1 (1).zip",
+      "sha256": "0ab7b51d9a9b1dbe13fc19fed6ded90ce79d039289be222aa472028022f5f6d5"
+    },
+    "step2_theory_aligned_zip": {
+      "path": "ECR_RAAP_V8_OMEGA_STEP2_1_B0_C_PASS.zip",
+      "sha256": "8e90962f55a8a143ad430f04bcfd19800d398bd798a98ea28994390116255d78"
+    }
+  },
+  "omega_contract": {
+    "headline_and_non_omega_economic_assets": 1.0,
+    "omega_response_grid": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "omega0_role": [
+      "nested identity reference",
+      "solver/implementation audit",
+      "left endpoint of the dedicated omega-response asset",
+      "public historical archive"
+    ],
+    "forbidden": [
+      "new omega-by-lambda interaction grid",
+      "new omega-by-gamma interaction grid",
+      "new omega-by-epsilon interaction grid",
+      "new omega-by-score-noise interaction grid"
+    ]
+  },
+  "common_model_and_protocol": {
+    "n_buyers": 16,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "value_mu": 1.5,
+    "value_sigma": 0.85,
+    "value_truncation_quantile": 0.9995,
+    "reputation_support": [
+      0.2,
+      1.0
+    ],
+    "reputation_beta_shape": [
+      2.0,
+      5.0
+    ],
+    "fit_markets": 800,
+    "selection_markets": 1800,
+    "confirmation_markets": 2400,
+    "root_seeds": [
+      2026071201,
+      2026071202,
+      2026071203,
+      2026071204,
+      2026071205,
+      2026071206,
+      2026071207,
+      2026071208,
+      2026071209,
+      2026071210
+    ],
+    "split_tags": [
+      "fit",
+      "holdout",
+      "confirm"
+    ],
+    "same_root_seed_and_split_generator_required": true,
+    "sla_default": {
+      "eps_report": 0.05,
+      "eps_design": 0.04,
+      "k_method": "point_alpha",
+      "mode": "margin-only"
+    },
+    "outer_search_default": {
+      "kappa_min": 0.0,
+      "kappa_max": 1.0,
+      "kappa_points": 31,
+      "reserve_points": 31,
+      "reserve_quantile_upper": 0.995,
+      "top_reserves_per_kappa": 5
+    }
+  },
+  "selectors": {
+    "strict": {
+      "tolerance_fraction": 0.0,
+      "within_kappa_fit_prefilter": "top 5 by (-fit_objective, reserve_quantile, reserve)",
+      "holdout_tie_break_order": [
+        "kappa ascending",
+        "mean admission descending",
+        "quota_levels ascending",
+        "reserve_quantile ascending"
+      ]
+    },
+    "near_optimal_operational": {
+      "tolerance_fraction": 0.005,
+      "eligibility": "holdout objective within 0.5% of holdout maximum, scaled by max(1,abs(maximum))",
+      "tie_break_order": [
+        "kappa ascending",
+        "mean admission descending",
+        "quota_levels ascending",
+        "reserve_quantile ascending"
+      ],
+      "role": "implementation sensitivity only; not the headline selector"
+    }
+  },
+  "campaigns": {
+    "A_lambda_policy_map": {
+      "target_omega": 1.0,
+      "source_omega": 0.0,
+      "purpose": [
+        "D.1 selected-kappa maps",
+        "D.2 selected-reserve maps",
+        "D.4 lambda objective decomposition",
+        "D.4 lambda selected-policy differences"
+      ],
+      "design_is_not_full_cartesian": true,
+      "design_cell_count": 107,
+      "design_cell_lock_file": "STEP_7_2_D_CAMPAIGN_A_CELL_LOCK.csv",
+      "root_seeds": [
+        2026071201,
+        2026071202,
+        2026071203,
+        2026071204,
+        2026071205,
+        2026071206,
+        2026071207,
+        2026071208,
+        2026071209,
+        2026071210
+      ],
+      "mechanisms": [
+        "RAAP",
+        "reputation_uniform",
+        "rank_allowance",
+        "posted_price"
+      ],
+      "gamma": 2.0,
+      "selector": "strict",
+      "source_rows": {
+        "expanded_master_cube": 4280,
+        "policy_value_cube": 1070
+      },
+      "omega1_requirement": "re-run fit, selection, freeze, and confirmation independently in every locked design cell; do not merely re-score omega=0 policies"
+    },
+    "B_curvature": {
+      "B1_misspecification": {
+        "target_omega": 1.0,
+        "rho": [
+          -0.4
+        ],
+        "capacity": [
+          8.0
+        ],
+        "lambda": [
+          6.0
+        ],
+        "design_gamma": 2.0,
+        "true_gamma": [
+          1.0,
+          1.5,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "root_seeds": [
+          2026071201,
+          2026071202,
+          2026071203,
+          2026071204,
+          2026071205,
+          2026071206,
+          2026071207,
+          2026071208,
+          2026071209,
+          2026071210
+        ],
+        "selector": "strict",
+        "source_rows": 50,
+        "purpose": [
+          "D.8 curvature-misspecification table"
+        ]
+      },
+      "B2_true_curvature_sensitivity": {
+        "target_omega": 1.0,
+        "rho": [
+          -0.4,
+          0.4
+        ],
+        "capacity": [
+          8.0
+        ],
+        "lambda": [
+          6.0
+        ],
+        "gamma_override": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "root_seeds": [
+          2026071201,
+          2026071202,
+          2026071203,
+          2026071204,
+          2026071205,
+          2026071206,
+          2026071207,
+          2026071208,
+          2026071209,
+          2026071210
+        ],
+        "mechanisms": [
+          "RAAP",
+          "reputation_uniform",
+          "rank_allowance",
+          "posted_price"
+        ],
+        "selector": "strict",
+        "source_rows": 240,
+        "purpose": [
+          "E.8 true-curvature sensitivity panel"
+        ],
+        "retained_runner_status": "no standalone campaign runner retained; semantics locked by frozen source rows and omega=0 identity gate"
+      }
+    },
+    "C_service_tolerance": {
+      "target_omega": 1.0,
+      "rho": [
+        -0.4,
+        0.4
+      ],
+      "capacity": [
+        8.0
+      ],
+      "lambda": [
+        6.0
+      ],
+      "gamma": 2.0,
+      "reported_tolerance_grid": [
+        0.01,
+        0.025,
+        0.05,
+        0.1
+      ],
+      "root_seeds": [
+        2026071201,
+        2026071202,
+        2026071203,
+        2026071204,
+        2026071205,
+        2026071206,
+        2026071207,
+        2026071208,
+        2026071209,
+        2026071210
+      ],
+      "mechanisms": [
+        "RAAP",
+        "reputation_uniform",
+        "rank_allowance",
+        "posted_price"
+      ],
+      "selector": "strict",
+      "source_rows": 320,
+      "purpose": [
+        "E.8 capacity-tolerance sensitivity panel"
+      ],
+      "legacy_semantics_lock": "No standalone epsilon runner is retained. The successor may not run omega=1 until it reproduces every legacy k_eps, policy coordinate, and reported omega=0 field on all 320 source rows.",
+      "certification_scope": "No family-wise certification is added for non-headline tolerance values."
+    },
+    "D_outer_search_audits": {
+      "D1_near_optimal_selector": {
+        "target_omega": 1.0,
+        "rho": [
+          -0.4,
+          0.0,
+          0.4
+        ],
+        "capacity": [
+          8.0,
+          12.0
+        ],
+        "lambda": [
+          6.0
+        ],
+        "gamma": 2.0,
+        "root_seeds": [
+          2026071201,
+          2026071202,
+          2026071203,
+          2026071204,
+          2026071205,
+          2026071206,
+          2026071207,
+          2026071208,
+          2026071209,
+          2026071210
+        ],
+        "selector": "near_optimal_operational",
+        "source_summary_rows": 6,
+        "purpose": [
+          "E.4 selection-stability table"
+        ],
+        "retained_runner_status": "no standalone runner retained; reconstruct with the frozen candidate library and near-optimal selector, then reproduce the six legacy summary rows at omega=0"
+      },
+      "D2_alignment_boundary": {
+        "target_omega": 1.0,
+        "rho": [
+          0.4
+        ],
+        "capacity": [
+          12.0
+        ],
+        "lambda": [
+          4.0,
+          6.0,
+          8.0,
+          10.0
+        ],
+        "gamma": 2.0,
+        "root_seeds": [
+          2026071201,
+          2026071202,
+          2026071203,
+          2026071204,
+          2026071205,
+          2026071206,
+          2026071207,
+          2026071208,
+          2026071209,
+          2026071210,
+          2026071211,
+          2026071212,
+          2026071213,
+          2026071214,
+          2026071215,
+          2026071216,
+          2026071217,
+          2026071218,
+          2026071219,
+          2026071220
+        ],
+        "kappa_grids": {
+          "coarse_points": 31,
+          "fine_points": 61,
+          "fine_grid": "linspace(0,1,61)",
+          "coarse_grid": "fine_grid[::2]"
+        },
+        "mechanisms": [
+          "RAAP",
+          "rank_allowance"
+        ],
+        "selector": "strict",
+        "source_rows": 160,
+        "purpose": [
+          "E.4 alignment-boundary refinement table"
+        ]
+      },
+      "D3_extended_kappa_domain": {
+        "target_omega": 1.0,
+        "rho": [
+          -0.4,
+          0.0,
+          0.4
+        ],
+        "capacity": [
+          12.0
+        ],
+        "lambda": [
+          6.0
+        ],
+        "gamma": 2.0,
+        "root_seeds": [
+          2026071201,
+          2026071202,
+          2026071203,
+          2026071204,
+          2026071205,
+          2026071206,
+          2026071207,
+          2026071208,
+          2026071209,
+          2026071210
+        ],
+        "baseline_kappa_grid": "31 points on [0,1]",
+        "extension": "0.05 increments from 1.05 through 3.0",
+        "kappa_upper": 3.0,
+        "reserve_points": 31,
+        "top_reserves_per_kappa": 5,
+        "selector": "strict",
+        "source_rows": {
+          "summary": 30,
+          "profiles": 2130
+        },
+        "purpose": [
+          "E.4 extended-kappa-domain table"
+        ]
+      }
+    }
+  },
+  "identity_tolerances": {
+    "discrete_and_categorical_fields": "exact",
+    "policy_coordinate_float_fields": 1e-12,
+    "continuous_outcome_fields": 1e-10,
+    "objective_identity_residual": 1e-10,
+    "row_key_and_row_count": "exact",
+    "new_expected_excess_fields": "formula and feasibility checks only; no legacy identity claim where old CSV lacks O_C"
+  },
+  "execution_order": [
+    "Campaign A",
+    "Campaign B1",
+    "Campaign B2",
+    "Campaign C",
+    "Campaign D1",
+    "Campaign D2",
+    "Campaign D3",
+    "static Appendix D/E parity builds",
+    "asset build and manuscript-scale QA"
+  ],
+  "pass_not_conditioned_on_result_sign": true,
+  "no_latex_modification_authorized": true
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "raap-campaign-a-selection-v1",
+  "task": "campaign_a",
+  "source_cell_file": "configs/campaigns/campaign_A_cells.csv",
+  "parent_policy_source": "data/verification/campaign_a_full_seed_policy.csv",
+  "parent_match_fields": ["root_seed", "rho", "capacity", "lambda", "mechanism", "omega"],
+  "sample_group_fields": ["root_seed", "rho"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "holdout_hash"},
+  "kernel_name": "ranked_four_class_nested",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "root_seed_start": 2026071201,
+  "root_seeds": 10,
+  "policy_classes": ["RAAP", "rank_allowance", "reputation_uniform", "posted_price"],
+  "design_union": {
+    "capacity_table": {"rho": [-0.4, 0.0, 0.4], "capacity": [8.0, 10.0, 12.0, 14.0], "lambda": [6.0]},
+    "exposure_weight_figure": {"rho": [-0.4, 0.0, 0.4], "capacity": [12.0], "lambda": [0.0, 2.0, 4.0, 6.0, 8.0, 10.0]},
+    "exploratory_policy_map_lambda": {"rho": [-0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4], "capacity": [12.0], "lambda": [2.0, 6.0, 10.0]},
+    "exploratory_policy_map_capacity": {"rho": [-0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4], "capacity": [8.0, 12.0, 14.0], "lambda": [6.0]}
+  },
+  "unique_design_cells": 57,
+  "target_policy_records": 2280,
+  "new_policy_selections": 2160,
+  "reused_target_policy_records": 120,
+  "reuse": {
+    "source": "results/c1/c1_refined121_seed_policy_results.csv",
+    "condition": {"rho": [-0.4, 0.0, 0.4], "capacity": 12.0, "lambda": 6.0, "omega": 1.0, "gamma": 2.0},
+    "require_fit_and_selection_seed_hash_identity": true
+  },
+  "sla_method": "point_alpha",
+  "threshold_switch_method": "iid_binomial",
+  "historical_hash_bridge": {
+    "allowed": true,
+    "preserve_source_and_regenerated_hashes": true,
+    "parent_selection_objective_tolerance": 1e-10,
+    "require_exact_c1_hash_when_overlap": true
+  },
+  "stop_after_selected_policy_freeze": true
+}

@@ -1,0 +1,4 @@
+lower_budget,upper_budget,rho,n_roots,mean_absolute_improvement,absolute_ci95_low,absolute_ci95_high,mean_relative_improvement_fraction,mean_relative_improvement_pct,relative_ci95_low_pct,relative_ci95_high_pct,minimum_relative_improvement_pct,maximum_relative_improvement_pct,policy_changed_count,mean_raap_gap_pct_lower,mean_raap_gap_pct_upper
+current,first_expansion,-0.40000000000000002,10,0,0,0,0,0,0,0,0,0,1,13.65710653146191,13.65710653146191
+current,first_expansion,0,10,0,0,0,0,0,0,0,0,0,0,9.2231641649221974,9.2231641649221974
+current,first_expansion,0.40000000000000002,10,0,0,0,0,0,0,0,0,0,0,9.5617106053228351,9.5617106053228351

@@ -1,0 +1,25 @@
+comparison,benchmark,rho,component,mean,ci_lo,ci_hi,n
+rep,rank_allowance,-0.4,Revenue contribution $\Delta R$,2.4927959729297102,1.2293415516157762,3.7562503942436445,10
+rep,rank_allowance,-0.4,Exposure contribution $-\lambda\Delta L$,3.1773191501913454,1.9103592744430573,4.444279025939633,10
+rep,rank_allowance,-0.4,Excess contribution $-\omega\Delta O_C$,-0.0044374999999999805,-0.00773651659892757,-0.0011384834010723915,10
+rep,rank_allowance,-0.4,Total $\Delta J$,5.665677623121055,5.409532493421682,5.921822752820428,10
+rep,rank_allowance,0.0,Revenue contribution $\Delta R$,-1.5588717110853039,-2.167044136575334,-0.9506992855952736,10
+rep,rank_allowance,0.0,Exposure contribution $-\lambda\Delta L$,3.162638833931467,2.5687117344156425,3.756565933447291,10
+rep,rank_allowance,0.0,Excess contribution $-\omega\Delta O_C$,0.00020833333333332044,-0.003327508866575477,0.0037441755332421178,10
+rep,rank_allowance,0.0,Total $\Delta J$,1.6039754561794943,1.432937560915404,1.7750133514435846,10
+rep,rank_allowance,0.4,Revenue contribution $\Delta R$,-0.061235788532617616,-0.15494482791381015,0.03247325084857493,10
+rep,rank_allowance,0.4,Exposure contribution $-\lambda\Delta L$,0.07602484276008656,-0.011432924882571957,0.1634826104027451,10
+rep,rank_allowance,0.4,Excess contribution $-\omega\Delta O_C$,0.00016666666666666948,-0.000338971862956408,0.0006723051962897469,10
+rep,rank_allowance,0.4,Total $\Delta J$,0.014955720894130308,-0.015566809233459449,0.04547825102172007,10
+allow,reputation_uniform,-0.4,Revenue contribution $\Delta R$,12.398188708700758,11.720189798345322,13.076187619056194,10
+allow,reputation_uniform,-0.4,Exposure contribution $-\lambda\Delta L$,-8.853676331939848,-9.374484057079922,-8.332868606799774,10
+allow,reputation_uniform,-0.4,Excess contribution $-\omega\Delta O_C$,0.13481250000000006,0.12333742383667845,0.14628757616332166,10
+allow,reputation_uniform,-0.4,Total $\Delta J$,3.6793248767609072,3.3614356291454404,3.997214124376374,10
+allow,reputation_uniform,0.0,Revenue contribution $\Delta R$,10.926502813120075,10.070414034409316,11.782591591830835,10
+allow,reputation_uniform,0.0,Exposure contribution $-\lambda\Delta L$,-7.400322012598492,-8.34632118266195,-6.454322842535035,10
+allow,reputation_uniform,0.0,Excess contribution $-\omega\Delta O_C$,0.13975000000000004,0.12447452501921098,0.15502547498078909,10
+allow,reputation_uniform,0.0,Total $\Delta J$,3.665930800521579,3.3573555818847782,3.97450601915838,10
+allow,reputation_uniform,0.4,Revenue contribution $\Delta R$,12.593103099544376,11.900840173320491,13.28536602576826,10
+allow,reputation_uniform,0.4,Exposure contribution $-\lambda\Delta L$,-8.061451542029804,-8.337541109694156,-7.785361974365452,10
+allow,reputation_uniform,0.4,Excess contribution $-\omega\Delta O_C$,0.12602083333333336,0.11529244632751624,0.1367492203391505,10
+allow,reputation_uniform,0.4,Total $\Delta J$,4.657672390847908,4.186433233606048,5.128911548089767,10

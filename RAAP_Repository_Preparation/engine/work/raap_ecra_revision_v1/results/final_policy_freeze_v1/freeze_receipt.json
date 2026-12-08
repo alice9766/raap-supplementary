@@ -1,0 +1,22 @@
+{
+  "affected_policy_records": 4630,
+  "confirmation_or_risk_samples_generated": false,
+  "created_utc": "2026-09-14T04:05:28.657870+00:00",
+  "headline_policy_targets": 240,
+  "manuscript_modified": false,
+  "outputs": {
+    "final_affected_policies_pre_evaluation.json": "cef659a4b119cfb3cce1bbf731b9373bc3b6927cf9d26470a1ede5c3aabfd50b",
+    "final_economic_evaluation_manifest.csv": "303470452b1abdb1733d2213931feab23c2683ee0c6766647436562a5a98b3dd",
+    "final_headline_policy_family.csv": "f99117d1799bf5ab4cae56342ba061936d5b4ce6c3dc8a7ff74cc8b6840b2765",
+    "final_risk_family.csv": "751320379b996d589d1eaea12b22a1cfaff4eed108ef3fe185b17e6035827801",
+    "search_stability_summary.csv": "afafa36c26077f077f2dfedfd554346ea721984f1162d75a1ac08e7edd577a40"
+  },
+  "protocol_sha256": "3dde783100fc5a649138a0dc751ce2417e443f68f1ea0fbe98867ed4ce9f3b1f",
+  "risk_alpha_per_target": 0.00020833333333333335,
+  "risk_family_size": 240,
+  "schema": "raap-final-policy-freeze-receipt-v1",
+  "search_stability_pass": true,
+  "search_stopping_threshold_percent": 0.2,
+  "status": "FROZEN_PRE_EVALUATION",
+  "targeted241_replacements": 120
+}

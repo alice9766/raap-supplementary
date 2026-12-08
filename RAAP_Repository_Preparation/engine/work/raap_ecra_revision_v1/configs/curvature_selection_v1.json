@@ -1,0 +1,31 @@
+{
+  "schema": "raap-curvature-selection-v1",
+  "task": "curvature",
+  "source_entry": "code/campaigns/campaign_b1/campaignB1_runner.py",
+  "parent_policy_source": "results_baseline/raw_campaign_outputs/campaign_b1/data/curvature_misspecification_omega1.csv",
+  "parent_match_fields": ["root_seed", "true_gamma"],
+  "sample_group_fields": ["root_seed"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "holdout_hash"},
+  "kernel_name": "single_raap_nested_by_gamma",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "rho": -0.4,
+  "capacity": 8.0,
+  "lambda": 6.0,
+  "omega": 1.0,
+  "true_gamma": [1.0, 1.5, 2.0, 3.0, 4.0],
+  "root_seed_start": 2026071201,
+  "root_seeds": 10,
+  "target_policy_records": 50,
+  "new_policy_selections": 50,
+  "reused_target_policy_records": 0,
+  "select_gamma_two_once_per_root": true,
+  "threshold_switch_method": "iid_binomial",
+  "historical_hash_bridge": {
+    "allowed": true,
+    "preserve_source_and_regenerated_hashes": true,
+    "parent_selection_objective_tolerance": 1e-10,
+    "require_exact_c1_hash_when_overlap": true
+  },
+  "stop_after_selected_policy_freeze": true
+}

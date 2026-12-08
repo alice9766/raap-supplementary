@@ -1,0 +1,80 @@
+{
+  "confirmation_or_risk_samples_generated": false,
+  "locked_at_utc": "2026-09-11T02:38:29.956932+00:00",
+  "locked_file_hashes": {
+    "code/run_c1_refined121.py": "95f65fd66f64ce4601e5ef3879e0fb74d1be78e1b4e36753ed33e2374f1ab39f",
+    "code/run_c1_search_refinement.py": "8fc475889816d0469e3cfb67dd0b9b502679c7f345a04e5c11bcdbf1a0fc4f60",
+    "code/search_grid_refinement.py": "a331ca5888adad0a47b9053816cd155f9973f7481108e7f9364325c588d3a954",
+    "code/validate_c1_refined121.py": "c4b31d03363abd74f55844035a5d18452795ef91c6c1852b4db51709e27f4ffc",
+    "configs/c1_adaptive_refinement_v1.json": "308b3867f5a97aced13799e6ab72a14f3172f7f59066709c191e692f4375fc6e",
+    "protocol/C1_PROTOCOL_LOCK.json": "2a62162bb996aa7d785c5912c78aaef34620b14c42811b7c021231bbb29ba395",
+    "results/c1/c1_seed_policy_results.csv": "929d39c9da2afee273abc8d456b8827ddfcefb9f68856f315b236b614ef7ff40",
+    "results/c1/c1_validation.json": "385cb802a71c19e2186c630eba2d20afc999a1c4237a5325f17ef160e2229a3a",
+    "tests/test_c1_refined121.py": "6d1c1636962a0bc20ef79a080691b731f8c08dc19744d0026d003c6cbb7b536e"
+  },
+  "parent_c1_status": "PASS",
+  "schema": "raap-c1-121-protocol-lock-v1",
+  "status": "LOCKED_BEFORE_C1_121_RESULTS",
+  "trigger_cells": [
+    {
+      "mechanism": "RAAP",
+      "paired_relative_change_pct_mean": 0.3447770476300201,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "posted_price",
+      "paired_relative_change_pct_mean": 4.919837253455219,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "rank_allowance",
+      "paired_relative_change_pct_mean": 0.2018986813404043,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "reputation_uniform",
+      "paired_relative_change_pct_mean": 6.240977558857958,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "RAAP",
+      "paired_relative_change_pct_mean": 0.21851491596786646,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "posted_price",
+      "paired_relative_change_pct_mean": 5.788558753548055,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "rank_allowance",
+      "paired_relative_change_pct_mean": 0.20282613097865015,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "reputation_uniform",
+      "paired_relative_change_pct_mean": 5.870729904261168,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "RAAP",
+      "paired_relative_change_pct_mean": 0.2700581786303447,
+      "rho": 0.4
+    },
+    {
+      "mechanism": "posted_price",
+      "paired_relative_change_pct_mean": 6.737007436885982,
+      "rho": 0.4
+    },
+    {
+      "mechanism": "rank_allowance",
+      "paired_relative_change_pct_mean": 0.27835541758127763,
+      "rho": 0.4
+    },
+    {
+      "mechanism": "reputation_uniform",
+      "paired_relative_change_pct_mean": 6.628234712373915,
+      "rho": 0.4
+    }
+  ]
+}

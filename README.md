@@ -1,0 +1,22 @@
+# RAAP supplementary materials
+
+Materials for **Reputation-adjusted allocation and pricing of API call allowances under the provider's commitment budget risk**.
+
+## Downloads
+
+- [Appendix D: computational methods and supplementary results (PDF)](RAAP_Appendix_D.pdf)
+- [Code, configurations, computational records, and figure inputs (ZIP)](RAAP_GitHub_Upload_v2.zip)
+
+Appendix D retains the paper's section and table numbering D.1–D.8. The manuscript and proofs in Appendices A–C are supplied separately with the journal submission. The Appendix D LaTeX source is not included in this repository.
+
+## Using the computational materials
+
+Download and extract the code ZIP. Open the `RAAP_Repository_Preparation` folder and follow its `README.md` and `COMMANDS.md`. The archive also contains `EXPERIMENT_MAP.md`, which maps the experiments to the relevant code and records, and `requirements.txt`, which lists the Python dependencies.
+
+The archive preserves the model and computation code, experiment configurations, selected policies, replication-level results, risk evaluation records, and figure inputs. The saved-record commands reconstruct reported summaries and regenerate figures without generating new market samples or searching for new policies.
+
+Full fresh execution is separate from saved-record reproduction and has not been validated end to end in this preparation distribution. Some archived drivers require protocol or activation files absent from the recovered archives; the included `COMMANDS.md` documents this distinction.
+
+## Release status
+
+These are preparation materials. Author information, reuse licenses, and the archived release identifier will be completed before the formal research-materials release. No DOI has yet been assigned to these materials.

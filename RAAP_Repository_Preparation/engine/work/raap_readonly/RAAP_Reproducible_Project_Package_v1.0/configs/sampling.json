@@ -1,0 +1,29 @@
+{
+  "common_random_numbers_across_policy_classes": true,
+  "confirmation_markets": 2400,
+  "fit_markets": 800,
+  "headline_certification_markets_per_target": 50000,
+  "headline_certification_policy_market_evaluations": 7500000,
+  "headline_certification_sample_groups": 30,
+  "headline_certification_target_count": 150,
+  "headline_certification_unique_market_draws": 1500000,
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "schema": "raap-v8-omega-sampling-v1",
+  "selection_markets": 1800,
+  "split_tags": [
+    "fit",
+    "holdout",
+    "confirm"
+  ]
+}

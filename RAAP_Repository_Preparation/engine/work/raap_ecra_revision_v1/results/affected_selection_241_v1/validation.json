@@ -1,0 +1,15 @@
+{
+  "evaluation_started": false,
+  "forbidden_actions_called": false,
+  "groups_checked": 12,
+  "groups_requiring_further_review": 3,
+  "nested_selection_order_records_checked": 120,
+  "nested_selection_order_verified": true,
+  "new_policy_selections": 120,
+  "protocol_sha256": "ebdaac27563432ea07e902f686792d47dc6ff5c8353f4c9ed67e382a7563eb1c",
+  "reused_target_policy_records": 0,
+  "sample_action_count": 17360,
+  "schema": "raap-affected-selection-targeted241-validation-v1",
+  "status": "FURTHER_REFINEMENT_REVIEW_REQUIRED",
+  "target_policy_records": 120
+}

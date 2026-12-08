@@ -1,0 +1,55 @@
+{
+  "schema": "raap-c3-two-level-v1",
+  "protocol_id": "RAAP_ECRA_REVISION_V1_C3_TWO_LEVEL",
+  "parent_search_version": "refined121_switch",
+  "search_version": "c3_refined121_switch",
+  "kappa_min": 0.0,
+  "kappa_max": 1.0,
+  "kappa_points": 121,
+  "threshold_quantile_points": 121,
+  "legacy_threshold_quantile_points": 61,
+  "threshold_quantile_upper": 0.995,
+  "top_thresholds_per_kappa": 5,
+  "include_binomial_switch_quantiles": true,
+  "retain_c1_selected_policies": true,
+  "policy_classes": [
+    "one_level",
+    "up_to_two_levels",
+    "full_raap"
+  ],
+  "candidate_inclusion": [
+    "one_level subset of up_to_two_levels",
+    "up_to_two_levels subset of full_raap"
+  ],
+  "two_level_definition": {
+    "break_rank_min": 1,
+    "break_rank_max": 15,
+    "quota_form": "d_j=a for j<=m and d_j=b for j>m",
+    "bounds": "quota_floor <= b <= a <= quota_cap",
+    "inner_method": "exact_piecewise_linear_vertex_enumeration",
+    "independent_check": "scipy_highs_linear_program"
+  },
+  "selection": {
+    "split": "holdout",
+    "near_optimal_tolerance_fraction": 0.0,
+    "tie_break_order": [
+      "kappa ascending",
+      "mean admission descending",
+      "quota levels ascending",
+      "threshold quantile ascending"
+    ]
+  },
+  "comparison": {
+    "paired_unit": "root seed within rho",
+    "interval": "two-sided Student t 95 percent confidence interval",
+    "relative_difference_denominator": "absolute value of lower-class objective within root"
+  },
+  "practical_closeness_rule_reserved_for_final_confirmation": {
+    "comparison": "full_raap minus up_to_two_levels",
+    "relative_margin_pct": 0.5,
+    "criterion": "entire 95 percent confidence interval contained in [-0.5, 0.5] percent"
+  },
+  "generate_confirmation": false,
+  "generate_risk_samples": false,
+  "modify_manuscript": false
+}

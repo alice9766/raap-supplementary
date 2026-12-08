@@ -1,0 +1,69 @@
+{
+  "schema": "raap-c1-search-refinement-v1",
+  "model": {
+    "n_buyers": 16,
+    "capacity": 12.0,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "gamma": 2.0,
+    "lambda": 6.0,
+    "omega": 1.0,
+    "eps_design": 0.04,
+    "eps_report": 0.05
+  },
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "rho_values": [-0.4, 0.0, 0.4],
+  "samples": {
+    "fit": 800,
+    "selection": 1800
+  },
+  "legacy_search": {
+    "kappa_min": 0.0,
+    "kappa_max": 1.0,
+    "kappa_points": 31,
+    "threshold_quantile_points": 31,
+    "threshold_quantile_upper": 0.995,
+    "top_thresholds_per_kappa": 5
+  },
+  "refined_search": {
+    "kappa_min": 0.0,
+    "kappa_max": 1.0,
+    "kappa_points": 61,
+    "threshold_quantile_points": 61,
+    "threshold_quantile_upper": 0.995,
+    "include_legacy_grid": true,
+    "include_binomial_switch_quantiles": true,
+    "include_adjacent_realizable_thresholds": true,
+    "top_thresholds_per_kappa": 5,
+    "retain_legacy_shortlists": true,
+    "enforce_restricted_candidate_inclusion_in_raap": true
+  },
+  "selection": {
+    "split": "holdout",
+    "near_optimal_tolerance_fraction": 0.0,
+    "tie_break_order": [
+      "kappa ascending",
+      "mean admission descending",
+      "quota levels ascending",
+      "threshold quantile ascending"
+    ]
+  },
+  "adaptive_refinement": {
+    "mean_selection_objective_improvement_trigger_fraction": 0.001,
+    "next_kappa_points": 121,
+    "next_threshold_quantile_points": 121,
+    "coordinate_change_alone_triggers_refinement": false,
+    "policy_domain_boundary_triggers_expansion": false
+  }
+}

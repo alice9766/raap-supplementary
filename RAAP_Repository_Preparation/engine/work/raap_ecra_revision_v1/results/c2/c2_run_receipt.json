@@ -1,0 +1,13 @@
+{
+  "cells": 30,
+  "completed_utc": "2026-09-11T04:45:27.203499+00:00",
+  "config_sha256": "d821450b37fff1841cb4f2a3407964cf5f45cfd14c3b956cdb28db741f0fac7c",
+  "confirmation_or_risk_samples_generated": false,
+  "disposition": "STABLE_AT_FIRST_EXPANSION",
+  "final_budget_name": "first_expansion",
+  "protocol_sha256": "8b05ab80355511dadac3d0acf96385b30ccb7a21270c3692d7c0642edc17e5d1",
+  "schema": "raap-c2-run-receipt-v1",
+  "selected_policy_sha256": "b77929cd373fa4f921d95eceff4dad0315000bc696b845cc069446b980768549",
+  "started_utc": "2026-09-11T04:15:35.356867+00:00",
+  "status": "PASS"
+}

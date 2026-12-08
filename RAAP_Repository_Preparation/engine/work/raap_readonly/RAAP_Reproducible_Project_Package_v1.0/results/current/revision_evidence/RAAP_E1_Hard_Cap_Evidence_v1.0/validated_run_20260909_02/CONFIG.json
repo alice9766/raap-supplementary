@@ -1,0 +1,62 @@
+{
+  "protocol_id": "E1_HARD_CAP_S4_P1_20260909_02",
+  "output_directory": "experiments/e1_hard_cap/run_20260909_02/results",
+  "root_seeds": [
+    2026071201, 2026071202, 2026071203, 2026071204, 2026071205,
+    2026071206, 2026071207, 2026071208, 2026071209, 2026071210,
+    2026071211, 2026071212, 2026071213, 2026071214, 2026071215,
+    2026071216, 2026071217, 2026071218, 2026071219, 2026071220
+  ],
+  "cells": [
+    {"cell_id": "reference_n16_C12_sigma0p85_rho_m0p4", "rho": -0.4},
+    {"cell_id": "reference_n16_C12_sigma0p85_rho_p0p0", "rho": 0.0},
+    {"cell_id": "reference_n16_C12_sigma0p85_rho_p0p4", "rho": 0.4}
+  ],
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "confirmation_markets": 2400,
+  "random_namespace_template": "s4_reference_e1_e3|n=16|C=12|sigma=0.85|rho={rho}|split={split}",
+  "model": {
+    "n_buyers": 16,
+    "capacity": 12.0,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "reliability_floor": 0.2,
+    "reliability_a": 2.0,
+    "reliability_b": 5.0,
+    "value_mu": 1.5,
+    "value_sigma": 0.85,
+    "value_truncation_quantile": 0.9995
+  },
+  "lambda": 6.0,
+  "omega": 1.0,
+  "gamma": 2.0,
+  "search": {
+    "kappa_min": 0.0,
+    "kappa_max": 1.0,
+    "kappa_points": 31,
+    "reserve_points": 31,
+    "reserve_quantile_upper": 0.995,
+    "top_reserves_per_kappa": 5,
+    "near_optimal_tolerance": 0.0
+  },
+  "hard_cap_tolerance": 1e-10,
+  "solver_objective_tolerance": 1e-8,
+  "solver_feasibility_tolerance": 1e-10,
+  "solver_audit": {
+    "n_buyers": [8, 16, 32],
+    "instances_per_n": 100,
+    "capacity_per_buyer": 0.75,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "master_seed": 2026090901,
+    "coefficient_distribution": "standard_normal"
+  },
+  "primary_family": {
+    "estimand": "chance_J_minus_hard_J",
+    "cells": 3,
+    "familywise_confidence": 0.95,
+    "bonferroni_two_sided_alpha_per_cell": 0.016666666666666666,
+    "chance_source": "E3_reference_cells"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "groups": 30,
+  "policies": 60,
+  "checked_metrics": 540,
+  "max_abs_error": 5.684341886080802e-14,
+  "sample_byte_identical_policies": 0,
+  "inference": "Frozen canonical rank_allowance and posted_price policies reproduce nine official headline confirmation metrics within 1e-8 on the registered seeds. Original means may be retained as descriptive denominators. No byte-identical sample claim, no policy reselection.",
+  "source_files": {
+    "headline_family": {
+      "path": "/workspace/scratch/5e5f3a7e4333/work/raap_inventory/recovered/RAAP_Reproduction_Code_Package/RAAP_Reproduction_Code_Package/engine/work/raap_ecra_revision_v1/results/final_policy_freeze_v1/final_headline_policy_family.csv",
+      "sha256": "f99117d1799bf5ab4cae56342ba061936d5b4ce6c3dc8a7ff74cc8b6840b2765"
+    },
+    "economic_results": {
+      "path": "/workspace/scratch/5e5f3a7e4333/work/raap_inventory/recovered/RAAP_Reproduction_Code_Package/RAAP_Reproduction_Code_Package/engine/work/raap_ecra_revision_v1/results/final_shared_evaluation_v1/economic/economic_results.csv",
+      "sha256": "a6a4bd538fd4eb2c0a16ad3bf92e652efa807f0c2241db1729a35e4753e278d6"
+    },
+    "seed_plan": {
+      "path": "/workspace/scratch/5e5f3a7e4333/work/raap_inventory/recovered/RAAP_Reproduction_Code_Package/RAAP_Reproduction_Code_Package/engine/work/raap_ecra_revision_v1/protocol/FINAL_EVALUATION_ECONOMIC_SEED_PLAN.csv",
+      "sha256": "8831982b4b169e6da6233c114d4ef5255293cfd6aa91d194fb641f231118f0e6"
+    }
+  },
+  "script_sha256": "dd270ca540b5ee8491a66a5e1bf95ee6a5cb8ebf624d5426cb1147f0c018dab3",
+  "records_csv_sha256": "2715257abd5b1ec1403c8ffdd21306c641feafd9a86410a64b6eb895ad0995b9",
+  "failures": []
+}

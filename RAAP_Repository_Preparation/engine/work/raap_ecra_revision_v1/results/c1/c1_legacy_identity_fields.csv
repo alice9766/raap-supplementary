@@ -1,0 +1,15 @@
+field,max_abs_diff,nan_mismatch
+fit_J->fit_J,1.0793144156195922e-11,0
+holdout_J->selection_J,1.0246026249660645e-11,0
+fit_violation_rate->fit_violation_rate,0.0,0
+holdout_violation_rate->selection_violation_rate,0.0,0
+kappa->kappa,3.33510996597397e-13,0
+reserve->reserve,3.716138508025324e-12,0
+reserve_quantile->reserve_quantile,0.0,0
+posted_price->posted_price,1.0658141036401503e-14,0
+posted_price_quantile->posted_price_quantile,0.0,0
+k_eps->k_eps_fit,0.0,0
+quota_levels->quota_levels,0.0,0
+quota_vector,6.661338147750939e-16,0
+fit_hash->fit_hash,0.0,120
+holdout_hash->selection_hash,0.0,120

@@ -1,0 +1,11 @@
+audit_item,scope,result
+Sparse vs generic LP objective parity,696 cases,max gap $3.20\times10^{-14}$
+Solver-status parity,696 cases,0 mismatches
+Original feasibility,696 cases,0 failures
+Deterministic boundary fixtures,16 cases,16/16 pass
+Theoretical support bound under $\underline d>0$,manuscript domain,at most 2 positive increments
+Theoretical service-level bound under $\underline d>0$,manuscript domain,at most 3 positive levels
+Audited maximum support,696 cases,2 positive increments
+Audited maximum service levels,696 cases,3 positive levels
+$\omega=0$ identity audit,"31 checks / 1,493 items",maximum delta 0
+Code--theorem interface audit,14 interfaces,14/14 pass

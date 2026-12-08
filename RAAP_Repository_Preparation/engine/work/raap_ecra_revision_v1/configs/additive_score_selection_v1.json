@@ -1,0 +1,29 @@
+{
+  "schema": "raap-additive-score-selection-v1",
+  "task": "additive_score",
+  "source_config": "configs/successor/g1_additive_formal.json",
+  "parent_policy_source": "results_successor/g1_additive/formal_v1/selected_policies_pre_confirmation.json",
+  "parent_match_fields": ["root_seed", "rho", "policy_class"],
+  "sample_group_fields": ["root_seed", "rho"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "selection_hash"},
+  "kernel_name": "exposure_subtracted_nested",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "rho": [-0.4, 0.0, 0.4],
+  "root_seeds": 10,
+  "target_policy_records": 30,
+  "new_policy_selections": 30,
+  "reused_target_policy_records": 0,
+  "comparison_policy_links": 60,
+  "comparison_source": "results/c1/c1_refined121_seed_policy_results.csv",
+  "eta": {"minimum": 0.0, "maximum": 4.0, "parent_points": 61, "points": 121, "retain_parent_points": true},
+  "threshold_switch_method": "iid_binomial_per_eta_score_distribution",
+  "require_comparison_fit_and_selection_hash_identity": true,
+  "historical_hash_bridge": {
+    "allowed": true,
+    "preserve_source_and_regenerated_hashes": true,
+    "parent_selection_objective_tolerance": 1e-10,
+    "require_exact_c1_hash_when_overlap": true
+  },
+  "stop_after_selected_policy_freeze": true
+}

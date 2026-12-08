@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+generated/
+results_recomputed/
+rerun_results/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz

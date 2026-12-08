@@ -1,0 +1,84 @@
+{
+  "schema": "raap-final-shared-evaluation-config-v1",
+  "protocol_id": "RAAP_FINAL_SHARED_EVALUATION_V1",
+  "stage": "FROZEN_POLICY_SHARED_EVALUATION",
+  "sources": {
+    "final_freeze_lock": "protocol/FINAL_POLICY_FREEZE_PROTOCOL_LOCK.json",
+    "final_freeze_receipt": "results/final_policy_freeze_v1/freeze_receipt.json",
+    "headline_family": "results/final_policy_freeze_v1/final_headline_policy_family.csv",
+    "affected_policies": "results/final_policy_freeze_v1/final_affected_policies_pre_evaluation.json",
+    "g4_consumed_hashes": "results_successor/g4_verification/formal_v1/input/G4_CONSUMED_SAMPLE_HASHES.csv"
+  },
+  "economic_confirmation": {
+    "namespace": "raap-ecra-revision-v1|economic-confirmation",
+    "markets_per_group": 2400,
+    "confidence": 0.95,
+    "shared_sample_rule": "all policies compared within a root and scenario use the same market sample",
+    "score_noise_namespace": "raap-ecra-revision-v1|economic-confirmation|score-noise"
+  },
+  "risk_evaluation": {
+    "namespace": "raap-ecra-revision-v1|sla-risk",
+    "markets_per_group": 50000,
+    "epsilon_report": 0.05,
+    "pointwise_confidence": 0.95,
+    "families": {
+      "headline": {
+        "family_size": 240,
+        "familywise_alpha": 0.05,
+        "alpha_per_target": 0.00020833333333333335,
+        "targets": "all eight headline classes"
+      },
+      "common_shock_correlation_aware": {
+        "family_size": 40,
+        "familywise_alpha": 0.05,
+        "alpha_per_target": 0.00125,
+        "targets": "correlation_aware_raap only; other paths receive pointwise descriptive results"
+      },
+      "g3_capacity": {
+        "family_size": 680,
+        "familywise_alpha": 0.05,
+        "alpha_per_target": 0.00007352941176470589,
+        "targets": "all frozen G3 capacity-policy targets"
+      }
+    }
+  },
+  "model_defaults": {
+    "n_buyers": 16,
+    "capacity": 12.0,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "reliability_floor": 0.2,
+    "reliability_a": 2.0,
+    "reliability_b": 5.0,
+    "value_mu": 1.5,
+    "value_sigma": 0.85,
+    "value_truncation_quantile": 0.9995,
+    "lambda": 6.0,
+    "gamma": 2.0,
+    "omega": 1.0
+  },
+  "economic_tasks": [
+    "headline",
+    "e3_external",
+    "campaign_a",
+    "g3_capacity",
+    "score_quality",
+    "curvature",
+    "hard_cap",
+    "common_shock"
+  ],
+  "linked_without_duplicate_sampling": {
+    "additive_score": "headline exposure_subtracted policies and headline shared samples",
+    "hard_cap_chance_comparator": "E3 reference-cell RAAP evaluated on the hard-cap shared sample"
+  },
+  "execution": {
+    "output_directory": "results/final_shared_evaluation_v1",
+    "protocol_lock": "protocol/FINAL_SHARED_EVALUATION_PROTOCOL_LOCK.json",
+    "activation_file": "protocol/FINAL_SHARED_EVALUATION_ACTIVATION.json",
+    "activation_status": "APPROVED_FOR_FINAL_SHARED_EVALUATION",
+    "workers": 4,
+    "checkpoint_every_group": true,
+    "modify_manuscript": false,
+    "stop_after_evaluation_and_summary": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "raap-g3-capacity-selection-v1",
+  "task": "g3_capacity",
+  "source_config": "configs/successor/g3_capacity_robustness_formal.json",
+  "parent_policy_source": "results_successor/g3_capacity/formal_v1/selected_policies_pre_confirmation.json",
+  "parent_match_fields": ["root_seed", "rho", "tau", "sla_method", "quota_floor", "omega"],
+  "sample_group_fields": ["root_seed", "rho", "tau"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "selection_hash"},
+  "kernel_name": "single_raap_nested",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "declared_design_cells_before_deduplication": 72,
+  "unique_design_cells": 68,
+  "root_seeds": 10,
+  "target_policy_records": 680,
+  "new_policy_selections": 650,
+  "reused_target_policy_records": 30,
+  "reuse": {
+    "source": "results/c1/c1_refined121_seed_policy_results.csv",
+    "condition": {"tau": 0.0, "sla_method": "point_alpha", "quota_floor": 0.5, "omega": 1.0, "policy_class": "RAAP"},
+    "require_fit_and_selection_seed_hash_identity": true
+  },
+  "threshold_switch_methods": {
+    "point_alpha": "iid_binomial",
+    "empirical": "joint_admission_count"
+  },
+  "historical_hash_bridge": {
+    "allowed": true,
+    "preserve_source_and_regenerated_hashes": true,
+    "parent_selection_objective_tolerance": 1e-10,
+    "require_exact_c1_hash_when_overlap": true
+  },
+  "stop_after_selected_policy_freeze": true
+}

@@ -1,0 +1,10 @@
+{
+  "affected_policy_records": 4630,
+  "evaluation_started": false,
+  "headline_policy_targets": 240,
+  "max_group_mean_refinement_percent": 0.17327716253603015,
+  "risk_alpha_per_target": 0.00020833333333333335,
+  "risk_family_size": 240,
+  "status": "PASS_FROZEN_PRE_EVALUATION",
+  "targeted241_replacements": 120
+}

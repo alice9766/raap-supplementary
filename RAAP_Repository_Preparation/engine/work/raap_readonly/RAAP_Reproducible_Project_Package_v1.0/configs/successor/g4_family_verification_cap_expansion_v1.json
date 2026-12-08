@@ -1,0 +1,66 @@
+{
+  "schema": "raap-successor-g4-seven-class-familywise-verification-cap-expansion-v1",
+  "stage": "fit-selection-only-precheck_then_lock_then_fresh_verification",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "rho": [-0.4, 0.0, 0.4],
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "capacity": 12.0,
+  "lambda": 6.0,
+  "gamma": 2.0,
+  "omega": 1.0,
+  "epsilon_report": 0.05,
+  "familywise_alpha": 0.05,
+  "policy_classes": [
+    "RAAP",
+    "rank_allowance",
+    "reputation_uniform",
+    "posted_price",
+    "original_unconditioned_menu",
+    "exposure_subtracted",
+    "strengthened_score_tiered_menu"
+  ],
+  "precheck": {
+    "data_rule": "pool each frozen policy's original 800 fit and 1800 selection markets; do not inspect confirmation or prior verification outcomes",
+    "status": "planning_diagnostic_not_inference",
+    "projected_ucb_target": 0.0495,
+    "verification_market_candidates": [50000, 100000, 200000, 500000],
+    "projected_count_rule": "ceil(pooled_fit_selection_frequency * candidate_markets)",
+    "halt_if_any_pooled_frequency_at_least_epsilon_report": true,
+    "halt_if_no_candidate_meets_projected_ucb_target": true,
+    "policy_modification_after_precheck": "prohibited"
+  },
+  "verification": {
+    "seed_namespace": "g4-seven-class-familywise-verification-cap-expansion-v1-20260901",
+    "workers": 3,
+    "sample_sharing": "seven frozen policies under a root_seed/rho pair share one fresh market sample",
+    "bound": "one-sided exact Clopper-Pearson beta quantile",
+    "multiplicity": "Bonferroni over all 210 locked targets",
+    "economic_outcome_use": "prohibited",
+    "failure_rule": "preserve and report every failed target; do not delete targets, tune policies, or increase sample size after inspection"
+  },
+  "sources": {
+    "baseline_family": "results_baseline/certification/input/STEP_6_2_HEADLINE_POLICY_FAMILY_LOCK.csv",
+    "additive_policies": "results_successor/g1_additive/formal_v1/selected_policies_pre_confirmation.json",
+    "score_tiered_policies": "results_generated/g2_score_tiered_menu/cap_expansion_v1/selected_policies_pre_confirmation.json"
+  },
+  "output_directory": "results_generated/g4_verification/cap_expansion_v1",
+  "interpretation_locks": {
+    "verification_label": "DGP-conditional familywise statistical verification",
+    "not_empirical_validation": true,
+    "not_policy_selection": true,
+    "not_economic_outcome_evaluation": true,
+    "no_directional_result_precommitted": true
+  }
+}

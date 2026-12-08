@@ -1,0 +1,22 @@
+{
+  "schema": "raap-g2-cap-expansion-pre-run-receipt-v1",
+  "status": "READY_TO_RUN_NO_CAP_EXPANSION_RESULTS_INSPECTED",
+  "recorded_at_utc": "2026-09-01T02:23:00Z",
+  "uploaded_archive_sha256": "f8f32f2b91534273ffc1dacecf8b74258761bc688befa364dd7fe9bebc360688",
+  "authoritative_import_commit": "7b4a5c1e1ae17ce1c8d49532dc5180a120afe70c",
+  "protocol_freeze_commit": "55375d5139420bd3fc0cf46f87c7e90c4b8d41ce",
+  "protocol_lock_path": "configs/locks/g2_cap_expansion/G2_CAP_EXPANSION_PROTOCOL_LOCK.json",
+  "protocol_lock_sha256": "ebdfa5c78b7720117cd269d151d682ff93663ae2355463ba815f1a8c988d64e7",
+  "baseline_fast_checks": {
+    "entrypoint_validation": "PASS",
+    "successor_output_verification": "PASS",
+    "manifest_validation": "PASS_1279_FILES",
+    "reported_output_validation": "PASS",
+    "configuration_validation_after_extension": "PASS",
+    "python_compile_new_runner_and_search_module": "PASS"
+  },
+  "execution_command": "python code/campaigns/run_g2_score_tiered_menu_cap_expansion.py --config configs/successor/g2_score_tiered_menu_cap_expansion_v1.json",
+  "post_g2_lock_command": "python code/campaigns/build_g4_family_lock.py --config configs/successor/g4_family_verification_cap_expansion_v1.json --source-root .",
+  "post_g2_verification_command": "python code/campaigns/run_g4_family_verification.py --config configs/successor/g4_family_verification_cap_expansion_v1.json --source-root .",
+  "adaptive_change_after_run_start": "prohibited"
+}

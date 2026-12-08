@@ -1,0 +1,63 @@
+# RAAP: code and computational records
+
+Materials for **Reputation-adjusted allocation and pricing of API call allowances under the provider's commitment budget risk**.
+
+This preparation distribution contains Appendix D in PDF format, scientific computation code, experiment configurations, selected policies, replication-level results, and figure inputs. The manuscript and proofs in Appendices A–C are supplied separately with the journal submission.
+
+## Reproduce the reported summaries
+
+Use Python and the scientific dependencies listed in `requirements.txt`. The archived workflows used Python 3.12. From the package root:
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+
+python tools/reproduce_reference_records.py --root . --output generated/reference_records
+python tools/reproduce_institution_records.py --root . --output-dir generated/institution_records
+python tools/reproduce_supplement_records.py --root . --output generated/saved_summaries
+```
+
+These commands use saved records. They do not generate market samples or search for new policies. They write derived CSV files to `generated/` and leave the archived inputs unchanged. The first command reproduces Table 4, including the two-level shares, and the commitment means displayed as 8.76 and 8.77. The second reconstructs the three-regime comparisons and the independent 60-policy risk family. The third reconstructs the allowance-cap, grid-refinement, curvature, and final menu summaries from their saved records.
+
+To regenerate the six numerical figures from the saved records:
+
+```sh
+python scripts/generate_paper_figures.py --root . --output-dir generated/figures
+```
+
+See [EXPERIMENT_MAP.md](EXPERIMENT_MAP.md) for the correspondence with the current paper and [COMMANDS.md](COMMANDS.md) for additional checks and computation entry points.
+
+## Package layout
+
+| Path | Contents |
+|---|---|
+| `documentation/RAAP_Appendix_D.pdf` | Computational methods and supplementary results, retaining section and table numbering D.1–D.8 |
+| `tools/` | Small commands that reconstruct reported summaries from saved records |
+| `extensions/consistency/data/` | Common confirmation records, buyer outcomes, policy records, and figure inputs |
+| `extensions/menu_posted_inclusion/` | Final menu records after inclusion of the separately optimized posted candidate |
+| `extensions/minimal_compute/` | Allowance-cap and search-refinement records and code |
+| `experiments/buyer_cap/` | Buyer-cap hard budget implementation and paired institutional comparisons |
+| `experiments/institution_risk60/` | Independent risk evaluation for the 60 RAAP policies in the institutional comparison |
+| `experiments/kappa_extension/` | Widened reputation-weighting parameter domain: final policies and economic/risk records |
+| `engine/work/` | Shared original model, optimization, sampling, and evaluation modules; configurations and seed plans |
+| `paper_assets/figures/` | Six final paper figures |
+| `paper_assets/figure_inputs/` | Numerical inputs for those figures |
+
+## Interpreting the records
+
+Relative payoff gains are calculated within each replication before averaging. The two-level share in Table 4 is a ratio of mean absolute gains relative to the one-level policy. It is not a fraction of total RAAP payoff. Paired comparisons retain their common sample identifiers and hashes.
+
+The reference comparisons use ten replications per environment. The institutional comparison uses twenty. For example, the independent-environment RAAP mean commitment is 8.764958333333333 in the reference records and 8.765510416666666 in the institutional records; their two-decimal displays are 8.76 and 8.77.
+
+The final menu records in `extensions/menu_posted_inclusion/` supersede the corresponding legacy headline menu slots. Other policy records retain their original values. Fields and algorithm identifiers in archived data keep their original spelling so that saved hashes and computation inputs remain traceable. The paper uses **reputation weighting**, **call allowances**, **payoff**, **all-rank hard budget**, and **buyer-cap hard budget**.
+
+The saved results include all prescribed replications, including negative relative gains and policies whose risk confidence bounds do not confirm the required standard. A confidence upper bound above 5% is distinct from a demonstration that the true probability exceeds 5%.
+
+## Computation from market samples
+
+The original sampling, search, and evaluation implementations are included. Full fresh execution is separate from the quick saved-record commands above and has not been validated end to end in this preparation distribution. Some legacy drivers require protocol/activation files absent from the recovered archives, as noted in `COMMANDS.md`. Use a separate output directory or working copy for computation.
+
+## Publication status
+
+This is a local preparation package. Repository release metadata, author information, the reuse license, and the archived version identifier will be completed before public release. No public URL or DOI is assigned in this package.

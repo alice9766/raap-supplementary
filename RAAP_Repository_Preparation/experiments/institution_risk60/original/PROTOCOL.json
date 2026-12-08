@@ -1,0 +1,29 @@
+{
+  "id": "RAAP_ECR_KCAP_20261203_v1",
+  "script_sha256": "2b3f4326e872896a9d6340c35f99f935706cb2eac20936ff9bdf7da8afe88f08",
+  "inputs": [
+    {
+      "path": "engine/work/raap_ecra_revision_v1/results/final_policy_freeze_v1/final_affected_policies_pre_evaluation.json",
+      "sha256": "cef659a4b119cfb3cce1bbf731b9373bc3b6927cf9d26470a1ede5c3aabfd50b"
+    },
+    {
+      "path": "engine/work/raap_ecra_revision_v1/protocol/FINAL_EVALUATION_ECONOMIC_SEED_PLAN.csv",
+      "sha256": "8831982b4b169e6da6233c114d4ef5255293cfd6aa91d194fb641f231118f0e6"
+    },
+    {
+      "path": "engine/work/raap_ecra_revision_v1/results/final_shared_evaluation_v1/economic/economic_results.csv",
+      "sha256": "a6a4bd538fd4eb2c0a16ad3bf92e652efa807f0c2241db1729a35e4753e278d6"
+    }
+  ],
+  "selection": "archived 800 fit / 1800 selection; nested 31/61/121 grids; top five fit reserves per weight and K; retain candidates across stages; no confirmation access",
+  "quantity_solver": "complete vertex enumeration for each K; independent HiGHS oracle validation",
+  "economic": "archived final 2400-market shared confirmation seeds and DGP; retain regenerated and archived hashes, certify numerical baseline parity without claiming byte identity",
+  "risk": "fresh deterministic namespace, 50000 per root/environment; family of 60 RAAP policies; no post-screen exclusions",
+  "primary_comparison": "K-hardcap minus original RAAP, 20 paired roots and Bonferroni simultaneous 95% across three environments",
+  "new_K_range": [
+    0,
+    16
+  ],
+  "run_target_count": 60,
+  "internal_unreported_experiments_included": false
+}

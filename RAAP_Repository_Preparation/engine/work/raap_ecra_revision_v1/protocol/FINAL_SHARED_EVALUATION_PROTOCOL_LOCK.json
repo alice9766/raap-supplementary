@@ -1,0 +1,10 @@
+{
+  "economic_seed_plan_sha256": "8831982b4b169e6da6233c114d4ef5255293cfd6aa91d194fb641f231118f0e6",
+  "lock_sha256": "c45841b1eed6390fd31a03ee4ebf24f6e79d2a94b14cadb0c61c06ea60afadf7",
+  "protocol_file": "protocol/FINAL_SHARED_EVALUATION_PROTOCOL.json",
+  "protocol_sha256": "a0952684957102d10e969764edc4aac0f12faa02a8001183eee22b827b62a9d6",
+  "risk_seed_plan_sha256": "d070093296f7d4c9270eeb36e483ee5b561b41fc2c1b9cadd0c3496651f3d941",
+  "schema": "raap-final-shared-evaluation-protocol-lock-v1",
+  "source_hash_manifest_sha256": "de54676d675962cf08a2403b929a1101660d71e7ffd8bd44c92c68d06c0e7bfe",
+  "status": "LOCKED_BEFORE_FRESH_EVALUATION_SAMPLES"
+}

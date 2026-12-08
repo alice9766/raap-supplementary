@@ -1,0 +1,69 @@
+{
+  "schema": "raap-successor-g3-capacity-robustness-formal-v1",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "confirmation_markets": 2400,
+  "fresh_confirmation_tag": "g3-capacity-formal-v1-confirm-20260822",
+  "capacity": 12.0,
+  "lambda": 6.0,
+  "gamma": 2.0,
+  "workers": 4,
+  "search": {
+    "kappa_min": 0.0,
+    "kappa_max": 1.0,
+    "kappa_points": 31,
+    "reserve_points": 31,
+    "reserve_quantile_upper": 0.995,
+    "top_reserves_per_kappa": 5,
+    "near_optimal_tolerance": 0.0
+  },
+  "design_blocks": [
+    {
+      "name": "omega_response",
+      "rho": [-0.4],
+      "tau": [0.0, 0.1, 0.3],
+      "sla_methods": ["point_alpha", "empirical"],
+      "quota_floors": [0.5],
+      "omegas": [0.0, 1.0, 10.0, 100.0, 300.0, 1000.0, 3000.0, 10000.0]
+    },
+    {
+      "name": "floor_gradient_iid",
+      "rho": [-0.4, 0.0, 0.4],
+      "tau": [0.0],
+      "sla_methods": ["point_alpha"],
+      "quota_floors": [0.0, 0.25, 0.5],
+      "omegas": [1.0, 1000.0]
+    },
+    {
+      "name": "floor_gradient_correlated",
+      "rho": [-0.4],
+      "tau": [0.3],
+      "sla_methods": ["empirical"],
+      "quota_floors": [0.0, 0.25, 0.5],
+      "omegas": [1.0, 1000.0]
+    }
+  ],
+  "baseline_policy_source": "results_baseline/raw_campaign_outputs/campaign_a/data/campaign_a_full_seed_policy.csv",
+  "enforce_baseline_tau0_parity": true,
+  "output_directory": "results_successor/g3_capacity/formal_v1",
+  "interpretation_locks": {
+    "rho": "latent Gaussian copula dependence, not transformed Pearson correlation",
+    "tau": "cross-buyer latent valuation correlation with invariant latent margins and invariant within-buyer rho",
+    "quota_floor_zero": "institutional-cost diagnostic outside the positive-floor theorem domain; it does not mechanically eliminate exceedance",
+    "point_alpha_under_tau_positive": "independence-calibrated SLA stress diagnostic",
+    "empirical_under_tau_positive": "correlation-aware empirical admission-count SLA diagnostic",
+    "no_directional_prediction": true
+  }
+}

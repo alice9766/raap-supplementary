@@ -1,0 +1,11 @@
+budget_name,structure,cells,adaptive_parent_cap_active_cells,joint_partial_cap_active_cells,joint_finalist_cap_active_cells,mean_finalist_count,max_finalist_count
+current,one_group_unconditioned,30,30,0,0,99.5,105
+current,three_bin_terciles,30,30,29,3,1533.4000000000001,2000
+current,two_bin_lower_tercile,30,30,0,0,1057.6333333333334,1402
+current,two_bin_median,30,30,0,0,596.5,940
+current,two_bin_upper_tercile,30,30,0,0,417.86666666666667,750
+first_expansion,one_group_unconditioned,30,30,0,0,99.466666666666669,105
+first_expansion,three_bin_terciles,30,30,15,5,3072,4000
+first_expansion,two_bin_lower_tercile,30,30,0,0,1060.2666666666667,1402
+first_expansion,two_bin_median,30,30,0,0,591.36666666666667,922
+first_expansion,two_bin_upper_tercile,30,30,0,0,416.53333333333336,750

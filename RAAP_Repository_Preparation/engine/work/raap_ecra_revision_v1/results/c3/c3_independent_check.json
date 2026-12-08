@@ -1,0 +1,7 @@
+{
+  "selected_policies_directly_recomputed": 90,
+  "selected_two_level_policies_checked_by_independent_lp": 30,
+  "selection_J_max_absolute_residual": 2.1316282072803006e-14,
+  "status": "PASS",
+  "two_level_fit_J_max_absolute_lp_residual": 1.1368683772161603e-13
+}

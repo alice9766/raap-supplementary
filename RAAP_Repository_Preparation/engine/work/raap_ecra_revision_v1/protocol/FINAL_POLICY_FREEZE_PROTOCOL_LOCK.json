@@ -1,0 +1,9 @@
+{
+  "lock_sha256": "47902d1d6c38da1aa33f20afc06243575ee72088fe57c94fd6828c36d72f2b6b",
+  "protocol_file": "protocol/FINAL_POLICY_FREEZE_PROTOCOL.json",
+  "protocol_id": "RAAP_FINAL_POLICY_FREEZE_V1",
+  "protocol_sha256": "3dde783100fc5a649138a0dc751ce2417e443f68f1ea0fbe98867ed4ce9f3b1f",
+  "schema": "raap-final-policy-freeze-protocol-lock-v1",
+  "source_hash_manifest_sha256": "5f4f46ee57ebeba6a37347d52031f1063a0f1e06f99f5bdd892d4d4bac32d8c0",
+  "status": "LOCKED_BEFORE_FINAL_POLICY_FREEZE_OUTPUTS"
+}

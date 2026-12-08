@@ -1,0 +1,242 @@
+{
+  "capacity_reanalysis": {
+    "capacities": [
+      8.0,
+      10.0,
+      12.0,
+      14.0
+    ],
+    "primary_family_size": 24,
+    "rhos": [
+      -0.4,
+      0.0,
+      0.4
+    ],
+    "source_file": "data/verification/campaign_a_full_seed_policy.csv"
+  },
+  "cells": [
+    {
+      "capacity": 12.0,
+      "cell_id": "dispersion_n16_C12_sigma0p55_rho_m0p4",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": false,
+      "rho": -0.4,
+      "scale_block": false,
+      "value_mu": 1.7057118042623116,
+      "value_sigma": 0.55
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "dispersion_n16_C12_sigma0p55_rho_p0p0",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": false,
+      "rho": 0.0,
+      "scale_block": false,
+      "value_mu": 1.7057118042623116,
+      "value_sigma": 0.55
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "dispersion_n16_C12_sigma0p55_rho_p0p4",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": false,
+      "rho": 0.4,
+      "scale_block": false,
+      "value_mu": 1.7057118042623116,
+      "value_sigma": 0.55
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "dispersion_n16_C12_sigma1p15_rho_m0p4",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": false,
+      "rho": -0.4,
+      "scale_block": false,
+      "value_mu": 1.2089280960027216,
+      "value_sigma": 1.15
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "dispersion_n16_C12_sigma1p15_rho_p0p0",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": false,
+      "rho": 0.0,
+      "scale_block": false,
+      "value_mu": 1.2089280960027216,
+      "value_sigma": 1.15
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "dispersion_n16_C12_sigma1p15_rho_p0p4",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": false,
+      "rho": 0.4,
+      "scale_block": false,
+      "value_mu": 1.2089280960027216,
+      "value_sigma": 1.15
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "reference_n16_C12_sigma0p85_rho_m0p4",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": true,
+      "rho": -0.4,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "reference_n16_C12_sigma0p85_rho_p0p0",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": true,
+      "rho": 0.0,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 12.0,
+      "cell_id": "reference_n16_C12_sigma0p85_rho_p0p4",
+      "dispersion_block": true,
+      "n_buyers": 16,
+      "reference_cell": true,
+      "rho": 0.4,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 24.0,
+      "cell_id": "scale_n32_C24_sigma0p85_rho_m0p4",
+      "dispersion_block": false,
+      "n_buyers": 32,
+      "reference_cell": false,
+      "rho": -0.4,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 24.0,
+      "cell_id": "scale_n32_C24_sigma0p85_rho_p0p0",
+      "dispersion_block": false,
+      "n_buyers": 32,
+      "reference_cell": false,
+      "rho": 0.0,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 24.0,
+      "cell_id": "scale_n32_C24_sigma0p85_rho_p0p4",
+      "dispersion_block": false,
+      "n_buyers": 32,
+      "reference_cell": false,
+      "rho": 0.4,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 6.0,
+      "cell_id": "scale_n8_C6_sigma0p85_rho_m0p4",
+      "dispersion_block": false,
+      "n_buyers": 8,
+      "reference_cell": false,
+      "rho": -0.4,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 6.0,
+      "cell_id": "scale_n8_C6_sigma0p85_rho_p0p0",
+      "dispersion_block": false,
+      "n_buyers": 8,
+      "reference_cell": false,
+      "rho": 0.0,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    },
+    {
+      "capacity": 6.0,
+      "cell_id": "scale_n8_C6_sigma0p85_rho_p0p4",
+      "dispersion_block": false,
+      "n_buyers": 8,
+      "reference_cell": false,
+      "rho": 0.4,
+      "scale_block": true,
+      "value_mu": 1.5,
+      "value_sigma": 0.85
+    }
+  ],
+  "confirmation_markets": 2400,
+  "e1_reference": {
+    "expected_matched_sample_objects": 180,
+    "primary_family_size": 3,
+    "run_directory": "experiments/e1_hard_cap/run_20260909_02"
+  },
+  "execution_workers": 1,
+  "fit_markets": 800,
+  "gamma": 2.0,
+  "identity_tolerance": 1e-09,
+  "lambda": 6.0,
+  "model_common": {
+    "quota_cap": 3.0,
+    "quota_floor": 0.5,
+    "reliability_a": 2.0,
+    "reliability_b": 5.0,
+    "reliability_floor": 0.2,
+    "value_truncation_quantile": 0.9995
+  },
+  "omega": 1.0,
+  "output_directory": "experiments/e3_external_robustness/run_20260909_02/results",
+  "primary_family": {
+    "family_size": 30,
+    "familywise_confidence": 0.95
+  },
+  "protocol_id": "E3_EXTERNAL_ROBUSTNESS_S4_P1_20260909_02",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210,
+    2026071211,
+    2026071212,
+    2026071213,
+    2026071214,
+    2026071215,
+    2026071216,
+    2026071217,
+    2026071218,
+    2026071219,
+    2026071220
+  ],
+  "search": {
+    "kappa_max": 1.0,
+    "kappa_min": 0.0,
+    "kappa_points": 31,
+    "near_optimal_tolerance": 0.0,
+    "reserve_points": 31,
+    "reserve_quantile_upper": 0.995,
+    "top_reserves_per_kappa": 5
+  },
+  "selection_markets": 1800
+}

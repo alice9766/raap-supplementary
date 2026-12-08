@@ -1,0 +1,524 @@
+{
+  "boundary_metadata": {
+    "candidate_count": 1519,
+    "fit_only": true,
+    "fixed_metadata": {
+      "candidate_count": 19,
+      "grid_count": 32,
+      "grid_seed": null,
+      "grid_source": "fit_split_only",
+      "grid_spec_hash": "7f31ec3a2cbb231c6f48baa9d4bf399245f509d32abc78639ab12a2b83a9f6ac",
+      "mechanism_id": "posted_price",
+      "used_splits": [
+        "fit"
+      ],
+      "uses_confirmation": false
+    },
+    "one_tier_candidate_count": 19,
+    "three_tier_candidate_count": 750,
+    "three_tier_metadata": {
+      "coarse_allowance_combinations": 20,
+      "coarse_candidates_evaluated": 756400,
+      "coarse_feasible_positive": 29895,
+      "fit_finalists": 750,
+      "fit_only": true,
+      "mechanism_id": "buyer_selected_posted_menu",
+      "refined_candidates_before_dedup": 11061,
+      "search_hash": "9dc6348ea53159451910bab756038f68d7b82f2784111dff49e6de707fb6ed57",
+      "strict_tiers": 3,
+      "threshold_combinations": 37820,
+      "threshold_grid_count": 62,
+      "uses_confirmation": false,
+      "uses_holdout_for_construction": false
+    },
+    "two_tier_candidate_count": 750,
+    "two_tier_metadata": {
+      "coarse_allowance_combinations": 15,
+      "coarse_candidates_evaluated": 28365,
+      "coarse_feasible_positive": 3582,
+      "fit_finalists": 750,
+      "fit_only": true,
+      "mechanism_id": "buyer_selected_posted_menu",
+      "refined_candidates_before_dedup": 5179,
+      "search_hash": "9dc6348ea53159451910bab756038f68d7b82f2784111dff49e6de707fb6ed57",
+      "strict_tiers": 2,
+      "threshold_combinations": 1891,
+      "threshold_grid_count": 62,
+      "uses_confirmation": false,
+      "uses_holdout_for_construction": false
+    }
+  },
+  "budget_names": [
+    "current",
+    "first_expansion"
+  ],
+  "confirmation_or_risk_samples_generated": false,
+  "fit_hash": "62d1262a10d46f69be64419c77deb05008021fe7d7aaa69f173e003ddcdcc74f",
+  "fit_seed": 1748847025,
+  "protocol_sha256": "8b05ab80355511dadac3d0acf96385b30ccb7a21270c3692d7c0642edc17e5d1",
+  "rho": -0.4,
+  "root_seed": 2026071204,
+  "schema": "raap-c2-menu-cell-v1",
+  "selected_records": [
+    {
+      "budget": {
+        "adaptive_parent_keep": 200,
+        "joint_finalists": 2000,
+        "joint_partial_keep": 900,
+        "name": "current"
+      },
+      "budget_name": "current",
+      "cumulative_candidate_count": 4885,
+      "cumulative_candidate_set_sha256": "57f3eac3bd4d996b37e45594095fd098825b48890c18f4b616756773b6f88195",
+      "fit_stats": {
+        "J": 49.086315495683664,
+        "L": 3.5015917604690707,
+        "O": 0.11875,
+        "R": 70.21461605849808,
+        "mean_admission": 2.02625,
+        "mean_realized_quota": 5.72625,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03875
+      },
+      "previous_candidates_missing": 0,
+      "raap_minus_menu_selection_J": 6.532272880386337,
+      "raap_minus_menu_selection_pct": 13.56262474788697,
+      "raap_selection_J": 54.69605387273483,
+      "raw_candidate_count": 4885,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3605662737033466,
+          0.4779654629304141
+        ],
+        "design_violation": 0.03875,
+        "effective_tiers": 5,
+        "fit_expected_excess": 0.11875,
+        "fit_exposure": 3.5015917604690707,
+        "fit_objective": 49.086315495683664,
+        "fit_revenue": 70.21461605849808,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.00375,
+            "fit_expected_excess": 0.01125,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 2.189839822361569,
+            "fit_objective": 24.88394263055802,
+            "fit_revenue": 38.034231564727435,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              13.912841907536329
+            ],
+            "total_prices": [
+              41.73852572260898
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.8198011597439346,
+            "fit_objective": 14.008806912176631,
+            "fit_revenue": 18.92761387064024,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.8954524144397562,
+              0.9285044538209095
+            ],
+            "thresholds": [
+              12.077556323892496,
+              14.324297887213392
+            ],
+            "total_prices": [
+              24.155112647784993,
+              38.47941053499839
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.49195077836356726,
+            "fit_objective": 10.301065952949008,
+            "fit_revenue": 13.252770623130411,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.471012700311784,
+              9.987125146971206
+            ],
+            "total_prices": [
+              16.942025400623567,
+              26.929150547594773
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "9e48f0367e1483b42cf4ae71ccaf784869f36978c69b744e7b5089db56a7dd21",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_stats": {
+        "J": 48.16378099234849,
+        "L": 3.4309559343161746,
+        "O": 0.11722222222222223,
+        "R": 68.86673882046775,
+        "mean_admission": 1.9722222222222223,
+        "mean_realized_quota": 5.594444444444444,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03722222222222222
+      }
+    },
+    {
+      "budget": {
+        "adaptive_parent_keep": 400,
+        "joint_finalists": 4000,
+        "joint_partial_keep": 1800,
+        "name": "first_expansion"
+      },
+      "budget_name": "first_expansion",
+      "cumulative_candidate_count": 6049,
+      "cumulative_candidate_set_sha256": "1ef1d6cdb7822f0b134c9d0496bcf9884d892e229ab9327652009330cd14058f",
+      "fit_stats": {
+        "J": 49.086315495683664,
+        "L": 3.5015917604690707,
+        "O": 0.11875,
+        "R": 70.21461605849808,
+        "mean_admission": 2.02625,
+        "mean_realized_quota": 5.72625,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03875
+      },
+      "previous_candidates_missing": 0,
+      "raap_minus_menu_selection_J": 6.532272880386337,
+      "raap_minus_menu_selection_pct": 13.56262474788697,
+      "raap_selection_J": 54.69605387273483,
+      "raw_candidate_count": 5987,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3605662737033466,
+          0.4779654629304141
+        ],
+        "design_violation": 0.03875,
+        "effective_tiers": 5,
+        "fit_expected_excess": 0.11875,
+        "fit_exposure": 3.5015917604690707,
+        "fit_objective": 49.086315495683664,
+        "fit_revenue": 70.21461605849808,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.00375,
+            "fit_expected_excess": 0.01125,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 2.189839822361569,
+            "fit_objective": 24.88394263055802,
+            "fit_revenue": 38.034231564727435,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              13.912841907536329
+            ],
+            "total_prices": [
+              41.73852572260898
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.8198011597439346,
+            "fit_objective": 14.008806912176631,
+            "fit_revenue": 18.92761387064024,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.8954524144397562,
+              0.9285044538209095
+            ],
+            "thresholds": [
+              12.077556323892496,
+              14.324297887213392
+            ],
+            "total_prices": [
+              24.155112647784993,
+              38.47941053499839
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.49195077836356726,
+            "fit_objective": 10.301065952949008,
+            "fit_revenue": 13.252770623130411,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.471012700311784,
+              9.987125146971206
+            ],
+            "total_prices": [
+              16.942025400623567,
+              26.929150547594773
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "9e48f0367e1483b42cf4ae71ccaf784869f36978c69b744e7b5089db56a7dd21",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_stats": {
+        "J": 48.16378099234849,
+        "L": 3.4309559343161746,
+        "O": 0.11722222222222223,
+        "R": 68.86673882046775,
+        "mean_admission": 1.9722222222222223,
+        "mean_realized_quota": 5.594444444444444,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03722222222222222
+      }
+    }
+  ],
+  "selection_hash": "6f57b4bc159c7a0300df6dc3fa6dd258d8ca0fc0e015783eab2b1117de2ebe86",
+  "selection_seed": 3871941854,
+  "stage_name": "stage_first",
+  "status": "PASS",
+  "structure_records": [
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 1725,
+      "budget_name": "current",
+      "finalist_count": 96,
+      "finalist_set_sha256": "b2ef0bd09005bf56de2c11852870fa6f0b0be1bbe59661b14df42ad82360e53f",
+      "group_library_sizes": [
+        97
+      ],
+      "joint_feasible_candidates": 96,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "one_group_unconditioned"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 1725,
+      "budget_name": "first_expansion",
+      "finalist_count": 96,
+      "finalist_set_sha256": "b2ef0bd09005bf56de2c11852870fa6f0b0be1bbe59661b14df42ad82360e53f",
+      "group_library_sizes": [
+        97
+      ],
+      "joint_feasible_candidates": 96,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "one_group_unconditioned"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 3079,
+      "budget_name": "current",
+      "finalist_count": 692,
+      "finalist_set_sha256": "f723187ebb6533ebdfa5b57d74afdb2e953e75b6b89da48e8f01a6b5af685530",
+      "group_library_sizes": [
+        97,
+        97
+      ],
+      "joint_feasible_candidates": 692,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "two_bin_lower_tercile"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 3079,
+      "budget_name": "first_expansion",
+      "finalist_count": 692,
+      "finalist_set_sha256": "f723187ebb6533ebdfa5b57d74afdb2e953e75b6b89da48e8f01a6b5af685530",
+      "group_library_sizes": [
+        97,
+        97
+      ],
+      "joint_feasible_candidates": 692,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "two_bin_lower_tercile"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 2646,
+      "budget_name": "current",
+      "finalist_count": 366,
+      "finalist_set_sha256": "5331266b5bfc3ac80af2d0832de47329dde4fd7546418e24aac0d1a34a0f4c88",
+      "group_library_sizes": [
+        96,
+        98
+      ],
+      "joint_feasible_candidates": 366,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "two_bin_median"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 2646,
+      "budget_name": "first_expansion",
+      "finalist_count": 366,
+      "finalist_set_sha256": "38121234f094cd0dae9ac1f78befc6312e05b9a8c4240951ebb9c0a1c8ee9517",
+      "group_library_sizes": [
+        96,
+        98
+      ],
+      "joint_feasible_candidates": 366,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "two_bin_median"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 3058,
+      "budget_name": "current",
+      "finalist_count": 621,
+      "finalist_set_sha256": "a467ddf333695f45c4af7b4b57627973e253686f0e2e820a4346b10608fe1faa",
+      "group_library_sizes": [
+        99,
+        93
+      ],
+      "joint_feasible_candidates": 621,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "two_bin_upper_tercile"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 3058,
+      "budget_name": "first_expansion",
+      "finalist_count": 616,
+      "finalist_set_sha256": "c4d4fa75e213ed0f2a698226a404a77066cb84880836675a951afe3cc1243b77",
+      "group_library_sizes": [
+        99,
+        93
+      ],
+      "joint_feasible_candidates": 616,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 0,
+      "structure": "two_bin_upper_tercile"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 3079,
+      "budget_name": "current",
+      "finalist_count": 1591,
+      "finalist_set_sha256": "7ed80f49ffa13d73d598107c2cdff78b81e34d54767cc59d291dcd37e501744f",
+      "group_library_sizes": [
+        97,
+        99,
+        93
+      ],
+      "joint_feasible_candidates": 1591,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": true,
+      "joint_partial_feasible_pairs": 1095,
+      "structure": "three_bin_terciles"
+    },
+    {
+      "adaptive_parent_cap_active": true,
+      "adaptive_parent_pool_max": 3079,
+      "budget_name": "first_expansion",
+      "finalist_count": 2698,
+      "finalist_set_sha256": "d300f7831e6fed0a9de2813c5c58e4d76c3f46a2842504926aca669f4cc080f2",
+      "group_library_sizes": [
+        97,
+        99,
+        93
+      ],
+      "joint_feasible_candidates": 2698,
+      "joint_finalist_cap_active": false,
+      "joint_partial_cap_active": false,
+      "joint_partial_feasible_pairs": 1095,
+      "structure": "three_bin_terciles"
+    }
+  ]
+}

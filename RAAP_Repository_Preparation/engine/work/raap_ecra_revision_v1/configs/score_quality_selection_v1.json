@@ -1,0 +1,30 @@
+{
+  "schema": "raap-score-quality-selection-v1",
+  "task": "score_quality",
+  "source_entry": "code/asset_build/score_quality/run_step6_1_omega1_rebuild.py",
+  "parent_policy_source": "results_baseline/score_quality/STEP_7_2_C_SCORE_NOISE_OMEGA1_POLICY_ROWS.csv",
+  "parent_match_fields": ["root_seed", "sigma_score", "information_set", "mechanism"],
+  "sample_group_fields": ["root_seed", "sigma_score"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "selection_hash"},
+  "kernel_name": "score_quality_nested",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "root_seed_start": 2026071201,
+  "root_seeds": 10,
+  "sigma_score": [0.0, 0.2, 0.4, 0.8],
+  "information_sets": ["score_proxy", "incident_informed"],
+  "unique_target_policy_records": 210,
+  "expanded_evaluation_rows_later": 240,
+  "new_policy_selections": 170,
+  "reused_target_policy_records": 40,
+  "reuse": {
+    "source": "results/c1/c1_refined121_seed_policy_results.csv",
+    "score_proxy_sigma_zero_mechanisms": ["RAAP", "rank_allowance", "reputation_uniform"],
+    "posted_selected_once_per_root": true,
+    "require_fit_and_selection_seed_hash_identity": true
+  },
+  "preserve_seed_tags": ["score-noise-fit", "score-noise-holdout", "incident-fit", "incident-holdout"],
+  "forbidden_seed_tags_in_this_stage": ["score-noise-confirm", "incident-confirm"],
+  "threshold_switch_method": "iid_binomial",
+  "stop_after_selected_policy_freeze": true
+}

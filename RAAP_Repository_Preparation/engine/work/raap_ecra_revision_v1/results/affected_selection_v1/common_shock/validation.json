@@ -1,0 +1,14 @@
+{
+  "evaluation_started": false,
+  "forbidden_actions_called": false,
+  "nested_selection_order_atol": 1e-12,
+  "nested_selection_order_records_checked": 120,
+  "nested_selection_order_verified": true,
+  "new_policy_selections": 120,
+  "reused_target_policy_records": 0,
+  "sample_action_count": 51470,
+  "schema": "raap-affected-selection-task-validation-v1",
+  "status": "FROZEN_PRE_EVALUATION",
+  "target_policy_records": 120,
+  "task": "common_shock"
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "raap-affected-selection-targeted241-v1",
+  "protocol_id": "RAAP_ECRA_AFFECTED_SELECTION_TARGETED241_V1",
+  "stage": "FIT_SELECT_FREEZE_ONLY",
+  "status": "PLANNED_NOT_EXECUTED",
+  "parent_precision_spec": 121,
+  "precision_spec": 241,
+  "kappa_min": 0.0,
+  "kappa_max": 1.0,
+  "kappa_points": 241,
+  "threshold_quantile_points": 241,
+  "threshold_quantile_upper": 0.995,
+  "top_thresholds_per_kappa": 5,
+  "include_switch_points": true,
+  "retain_parent_selected_policy": true,
+  "selection_tolerance_fraction": 0.0,
+  "nested_selection_order_atol": 1e-12,
+  "mean_selection_objective_improvement_trigger_fraction": 0.001,
+  "target_policy_records": 120,
+  "new_policy_selections": 120,
+  "reused_target_policy_records": 0,
+  "sample_access": {
+    "allowed_phases": [
+      "fit",
+      "selection"
+    ],
+    "forbidden_phases": [
+      "economic_confirmation",
+      "independent_risk"
+    ]
+  },
+  "execution": {
+    "activation_file": "protocol/AFFECTED_SELECTION_TARGETED241_EXECUTION_ACTIVATION.json",
+    "activation_status": "APPROVED_FOR_TARGETED241_EXECUTION",
+    "protocol_lock": "protocol/AFFECTED_SELECTION_TARGETED241_PROTOCOL_LOCK.json",
+    "stop_after_selected_policy_freeze": true,
+    "generate_confirmation_sample": false,
+    "generate_confirmation_seed": false,
+    "generate_risk_sample": false,
+    "generate_risk_seed": false
+  },
+  "sources": {
+    "affected_selection_protocol_lock": "protocol/AFFECTED_SELECTION_KERNEL_PROTOCOL_LOCK.json",
+    "campaign_a_selected_policies": "results/affected_selection_v1/campaign_a/selected_policies_pre_evaluation.json",
+    "campaign_a_config": "configs/campaign_a_selection_v1.json",
+    "g3_selected_policies": "results/affected_selection_v1/g3_capacity/selected_policies_pre_evaluation.json",
+    "g3_config": "configs/g3_capacity_selection_v1.json"
+  },
+  "campaign_a": {
+    "fit_markets": 800,
+    "selection_markets": 1800,
+    "gamma": 2.0,
+    "omega": 1.0,
+    "eps_design": 0.04,
+    "sla_method": "point_alpha",
+    "threshold_method": "iid_binomial",
+    "root_seeds": [
+      2026071201,
+      2026071202,
+      2026071203,
+      2026071204,
+      2026071205,
+      2026071206,
+      2026071207,
+      2026071208,
+      2026071209,
+      2026071210
+    ],
+    "trigger_groups": [
+      {
+        "rho": -0.4,
+        "capacity": 12.0,
+        "lambda": 10.0,
+        "policy_class": "posted_price",
+        "mean_relative_change_61_to_121": 0.0023353438425564
+      },
+      {
+        "rho": -0.4,
+        "capacity": 12.0,
+        "lambda": 10.0,
+        "policy_class": "rank_allowance",
+        "mean_relative_change_61_to_121": 0.00233071183568994
+      },
+      {
+        "rho": -0.3,
+        "capacity": 12.0,
+        "lambda": 10.0,
+        "policy_class": "posted_price",
+        "mean_relative_change_61_to_121": 0.0014753962325367701
+      },
+      {
+        "rho": -0.4,
+        "capacity": 12.0,
+        "lambda": 8.0,
+        "policy_class": "rank_allowance",
+        "mean_relative_change_61_to_121": 0.00115450187210441
+      },
+      {
+        "rho": -0.3,
+        "capacity": 12.0,
+        "lambda": 10.0,
+        "policy_class": "rank_allowance",
+        "mean_relative_change_61_to_121": 0.0010556577369034699
+      }
+    ]
+  },
+  "g3_capacity": {
+    "source_config": "configs/successor/g3_capacity_robustness_formal.json",
+    "trigger_groups": [
+      {
+        "rho": -0.4,
+        "tau": 0.0,
+        "sla_method": "point_alpha",
+        "quota_floor": 0.5,
+        "omega": 10000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.005254462127533213
+      },
+      {
+        "rho": -0.4,
+        "tau": 0.0,
+        "sla_method": "empirical",
+        "quota_floor": 0.5,
+        "omega": 10000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.00520678031477001
+      },
+      {
+        "rho": -0.4,
+        "tau": 0.0,
+        "sla_method": "empirical",
+        "quota_floor": 0.5,
+        "omega": 3000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.0018494635956629439
+      },
+      {
+        "rho": -0.4,
+        "tau": 0.0,
+        "sla_method": "point_alpha",
+        "quota_floor": 0.5,
+        "omega": 3000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.001841412684110217
+      },
+      {
+        "rho": -0.4,
+        "tau": 0.1,
+        "sla_method": "point_alpha",
+        "quota_floor": 0.5,
+        "omega": 1000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.0014945752903195567
+      },
+      {
+        "rho": -0.4,
+        "tau": 0.3,
+        "sla_method": "empirical",
+        "quota_floor": 0.5,
+        "omega": 1000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.00119510839648992
+      },
+      {
+        "rho": -0.4,
+        "tau": 0.1,
+        "sla_method": "empirical",
+        "quota_floor": 0.5,
+        "omega": 1000.0,
+        "policy_class": "RAAP",
+        "mean_relative_change_61_to_121": 0.0011121955486347367
+      }
+    ]
+  }
+}

@@ -1,0 +1,2640 @@
+{
+  "confirmation_or_risk_samples_generated": false,
+  "disposition": "STABLE_AT_FIRST_EXPANSION",
+  "final_budget_name": "first_expansion",
+  "frozen_at_utc": "2026-09-11T04:45:27.195025+00:00",
+  "policies": [
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "2ae1447ffcf8b262973986873ba209c0c3530784a8f25467987057f43f824343",
+      "rho": -0.4,
+      "root_seed": 2026071201,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.5
+        ],
+        "cut_values": [
+          0.41232453132864566
+        ],
+        "design_violation": 0.03375,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.094375,
+        "fit_exposure": 3.7131134134002868,
+        "fit_objective": 45.90594071576776,
+        "fit_revenue": 68.27899619616949,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0075,
+            "fit_expected_excess": 0.0225,
+            "fit_expected_load": 4.1025,
+            "fit_exposure": 3.121000253446473,
+            "fit_objective": 32.27042725749332,
+            "fit_revenue": 51.01892877817215,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8290625
+            ],
+            "thresholds": [
+              12.436058203088885
+            ],
+            "total_prices": [
+              37.30817460926666
+            ]
+          },
+          {
+            "allowances": [
+              2.125,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.481875,
+            "fit_exposure": 0.5921131599538138,
+            "fit_objective": 13.707388458274451,
+            "fit_revenue": 17.260067417997334,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              28,
+              29
+            ],
+            "threshold_quantiles": [
+              0.92859375,
+              0.96171875
+            ],
+            "thresholds": [
+              11.091320294444927,
+              14.166742919906875
+            ],
+            "total_prices": [
+              23.56905562569547,
+              35.96495568061398
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "1fb265b6c177c42fdabf1595fbbb517778585d878f7b0160ac41a58a98be731f",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_median",
+      "selection_hash": "fb2e6654ec2ae5952e06db2c1a8d5eb1744984be5e0935a86f9fe5a1312ad511",
+      "selection_stats": {
+        "J": 47.500004230244784,
+        "L": 3.8686493051969832,
+        "O": 0.14930555555555555,
+        "R": 70.86120561698223,
+        "mean_admission": 2.005,
+        "mean_realized_quota": 5.791388888888889,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.043333333333333335
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "a1f167e61531e6f257d955a89c41d476518a23f6e3317ec2f2f1bc30f6b7fab9",
+      "rho": -0.4,
+      "root_seed": 2026071202,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.35463782550688144
+        ],
+        "design_violation": 0.04,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.12875,
+        "fit_exposure": 3.644603888173636,
+        "fit_objective": 48.919905078468446,
+        "fit_revenue": 70.91627840751026,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.005,
+            "fit_expected_excess": 0.01875,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 2.2121251398610307,
+            "fit_objective": 25.44400054010477,
+            "fit_revenue": 38.73550137927096,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              14.169364930688966
+            ],
+            "total_prices": [
+              42.5080947920669
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.00125,
+            "fit_expected_excess": 0.005,
+            "fit_expected_load": 2.99125,
+            "fit_exposure": 1.4324787483126054,
+            "fit_objective": 23.580904538363665,
+            "fit_revenue": 32.1807770282393,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.8954646665885386,
+              0.9286300246103364
+            ],
+            "thresholds": [
+              10.240141050791841,
+              12.276206876812466
+            ],
+            "total_prices": [
+              20.480282101583683,
+              32.75648897839615
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "1235805f3372a384728005102cb34ed25330019e80e1349159e81e1745b35122",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "f49838b4a0d74413f35db521bd0d5aeab253258d5e1b51e4d2ccd22f5d52c5eb",
+      "selection_stats": {
+        "J": 48.24500049730032,
+        "L": 3.5963300726046032,
+        "O": 0.11611111111111111,
+        "R": 69.93909204403906,
+        "mean_admission": 2.0216666666666665,
+        "mean_realized_quota": 5.689444444444445,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "beed64e031dfb8e51036dc2a9f9d4c53d53a7a460d7205438404a014ff495aef",
+      "rho": -0.4,
+      "root_seed": 2026071203,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3540918884839786,
+          0.4738701647490431
+        ],
+        "design_violation": 0.04,
+        "effective_tiers": 5,
+        "fit_expected_excess": 0.11625,
+        "fit_exposure": 3.5100253166705215,
+        "fit_objective": 49.851597866689424,
+        "fit_revenue": 71.02799976671254,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 2.1992244139856103,
+            "fit_objective": 26.081762217920698,
+            "fit_revenue": 39.27710870183436,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              14.367483750099446
+            ],
+            "total_prices": [
+              43.10245125029834
+            ]
+          },
+          {
+            "allowances": [
+              1.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.4975,
+            "fit_exposure": 0.8286998619471512,
+            "fit_objective": 13.753219533965122,
+            "fit_revenue": 18.72541870564803,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              26,
+              28
+            ],
+            "threshold_quantiles": [
+              0.8621659634317862,
+              0.9285044538209095
+            ],
+            "thresholds": [
+              10.520381170815224,
+              14.416968583736182
+            ],
+            "total_prices": [
+              10.520381170815224,
+              39.354318338287584
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.48210104073775956,
+            "fit_objective": 10.132866114803607,
+            "fit_revenue": 13.025472359230164,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.285429825451654,
+              9.933686829774611
+            ],
+            "total_prices": [
+              16.57085965090331,
+              26.50454648067792
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "4d811e512fa4aa90f9600b55483b42d960a7f6c6e0851b74d4ef4c146485e2ec",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_hash": "3bd4552262e11e0fbb46d87dfdbf18e7860479d89789ca999ef5ace860d34087",
+      "selection_stats": {
+        "J": 48.12294396144176,
+        "L": 3.3849052670234,
+        "O": 0.12111111111111111,
+        "R": 68.55348667469326,
+        "mean_admission": 2.183333333333333,
+        "mean_realized_quota": 5.578888888888889,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.043333333333333335
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "62d1262a10d46f69be64419c77deb05008021fe7d7aaa69f173e003ddcdcc74f",
+      "rho": -0.4,
+      "root_seed": 2026071204,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3605662737033466,
+          0.4779654629304141
+        ],
+        "design_violation": 0.03875,
+        "effective_tiers": 5,
+        "fit_expected_excess": 0.11875,
+        "fit_exposure": 3.5015917604690707,
+        "fit_objective": 49.086315495683664,
+        "fit_revenue": 70.21461605849808,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.00375,
+            "fit_expected_excess": 0.01125,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 2.189839822361569,
+            "fit_objective": 24.88394263055802,
+            "fit_revenue": 38.034231564727435,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              13.912841907536329
+            ],
+            "total_prices": [
+              41.73852572260898
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.8198011597439346,
+            "fit_objective": 14.008806912176631,
+            "fit_revenue": 18.92761387064024,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.8954524144397562,
+              0.9285044538209095
+            ],
+            "thresholds": [
+              12.077556323892496,
+              14.324297887213392
+            ],
+            "total_prices": [
+              24.155112647784993,
+              38.47941053499839
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.49195077836356726,
+            "fit_objective": 10.301065952949008,
+            "fit_revenue": 13.252770623130411,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.471012700311784,
+              9.987125146971206
+            ],
+            "total_prices": [
+              16.942025400623567,
+              26.929150547594773
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "9e48f0367e1483b42cf4ae71ccaf784869f36978c69b744e7b5089db56a7dd21",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_hash": "6f57b4bc159c7a0300df6dc3fa6dd258d8ca0fc0e015783eab2b1117de2ebe86",
+      "selection_stats": {
+        "J": 48.16378099234849,
+        "L": 3.4309559343161746,
+        "O": 0.11722222222222223,
+        "R": 68.86673882046775,
+        "mean_admission": 1.9722222222222223,
+        "mean_realized_quota": 5.594444444444444,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03722222222222222
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "70ebe6df17f2e8bd59ec5852db5021adca6c48b9b39d32d133fb413c58ba2579",
+      "rho": -0.4,
+      "root_seed": 2026071205,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.4760447427778369
+        ],
+        "design_violation": 0.03375,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.125,
+        "fit_exposure": 3.706516687875905,
+        "fit_objective": 48.57365256762494,
+        "fit_revenue": 70.93775269488036,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.01125,
+            "fit_expected_excess": 0.04875,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 3.2244702339486553,
+            "fit_objective": 38.15098283845445,
+            "fit_revenue": 57.546554242146385,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              13.06021089183464
+            ],
+            "total_prices": [
+              39.180632675503915
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.4820464539272495,
+            "fit_objective": 10.498919729170495,
+            "fit_revenue": 13.391198452733992,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.543921652041329,
+              10.136985733004353
+            ],
+            "total_prices": [
+              17.087843304082657,
+              27.224829037087012
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "6ec184846628a33f7206e5e960230f9cee9310369e8a153c4f526d237cdcd63b",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_upper_tercile",
+      "selection_hash": "22fc859d3b3861862403353061babfd93d0899fb257fc782243d0bd8c95ccf34",
+      "selection_stats": {
+        "J": 49.271793842922975,
+        "L": 3.755092213884371,
+        "O": 0.12833333333333333,
+        "R": 71.93068045956254,
+        "mean_admission": 2.062222222222222,
+        "mean_realized_quota": 5.975555555555555,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03777777777777778
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "100710827e95280e8c913c6f04778d521ed0213351d7f8e08980de4f3e786adc",
+      "rho": -0.4,
+      "root_seed": 2026071206,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.5
+        ],
+        "cut_values": [
+          0.41415563706627223
+        ],
+        "design_violation": 0.035,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.0921875,
+        "fit_exposure": 3.2823908178350063,
+        "fit_objective": 46.02537291708606,
+        "fit_revenue": 65.8119053240961,
+        "group_menus": [
+          {
+            "allowances": [
+              1.75,
+              3.0
+            ],
+            "design_violation": 0.00375,
+            "fit_expected_excess": 0.008125,
+            "fit_expected_load": 2.9725,
+            "fit_exposure": 2.27589520153643,
+            "fit_objective": 29.662470573888115,
+            "fit_revenue": 43.32596678310669,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26,
+              27
+            ],
+            "threshold_quantiles": [
+              0.86234375,
+              0.89546875
+            ],
+            "thresholds": [
+              13.836614027716285,
+              15.938025410168931
+            ],
+            "total_prices": [
+              24.2140745485035,
+              44.13660631121466
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 2.50875,
+            "fit_exposure": 1.0064956162985768,
+            "fit_objective": 16.446964843197954,
+            "fit_revenue": 22.485938540989412,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              27
+            ],
+            "threshold_quantiles": [
+              0.89546875
+            ],
+            "thresholds": [
+              8.963004899248395
+            ],
+            "total_prices": [
+              26.889014697745182
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "0492124aa813e4a364f986c6d31c41279935404e17e29960ffa8862f0d827224",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_median",
+      "selection_hash": "9cbd7062d525571ad50232f2f13f0d1cf293b4f4ba2ac3b69052495db7896997",
+      "selection_stats": {
+        "J": 48.93499438810473,
+        "L": 3.4499080865610354,
+        "O": 0.11430555555555555,
+        "R": 69.74874846302652,
+        "mean_admission": 2.056111111111111,
+        "mean_realized_quota": 5.811388888888889,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03777777777777778
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "2f3749515c93cb1e381dc0664a06e773e9a8f419cbab14874ecd3f82004b5b35",
+      "rho": -0.4,
+      "root_seed": 2026071207,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3565248439338033,
+          0.47837115424664767
+        ],
+        "design_violation": 0.03375,
+        "effective_tiers": 5,
+        "fit_expected_excess": 0.08625,
+        "fit_exposure": 3.50025028472856,
+        "fit_objective": 48.14945477836382,
+        "fit_revenue": 69.23720648673518,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 2.212419692161683,
+            "fit_objective": 24.26190624501574,
+            "fit_revenue": 37.53642439798584,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              13.730745092998937
+            ],
+            "total_prices": [
+              41.19223527899681
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.8168210004253353,
+            "fit_objective": 13.86278040850853,
+            "fit_revenue": 18.763706411060543,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.8954524144397562,
+              0.9285044538209095
+            ],
+            "thresholds": [
+              12.010251294768748,
+              14.091216307917083
+            ],
+            "total_prices": [
+              24.020502589537497,
+              38.11171889745458
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.47100959214154187,
+            "fit_objective": 10.111018124839537,
+            "fit_revenue": 12.937075677688789,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.19894044022283,
+              9.954772686794318
+            ],
+            "total_prices": [
+              16.39788088044566,
+              26.352653567239976
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "58216e3bd91a596ebfa6d961b094c442ad9f61f2824e190651916710e6ae59b2",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_hash": "d05a9d59e109c06ed6dedccea2a4eaea92f7172a29ff422fe41597fbb7609c27",
+      "selection_stats": {
+        "J": 47.88322058729856,
+        "L": 3.4985614501452855,
+        "O": 0.12444444444444444,
+        "R": 68.99903373261472,
+        "mean_admission": 2.026666666666667,
+        "mean_realized_quota": 5.700555555555556,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03944444444444444
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "bf7c5f3b42c67546e9f73d88ac1bbeae10c9291a5d338576a0bf85bd7f6ab77f",
+      "rho": -0.4,
+      "root_seed": 2026071208,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3571913468622479,
+          0.47625718802611877
+        ],
+        "design_violation": 0.03875,
+        "effective_tiers": 5,
+        "fit_expected_excess": 0.13125,
+        "fit_exposure": 3.1975989457738514,
+        "fit_objective": 47.62351085163047,
+        "fit_revenue": 66.94035452627358,
+        "group_menus": [
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 1.2243309502680046,
+            "fit_objective": 20.433724573074052,
+            "fit_revenue": 27.77971027468208,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              17.76774435825431,
+              20.901443449779745
+            ],
+            "total_prices": [
+              35.53548871650862,
+              56.43693216628836
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.00125,
+            "fit_expected_excess": 0.00375,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 1.49921862902138,
+            "fit_objective": 17.09262017858931,
+            "fit_revenue": 26.09168195271759,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291139240506329
+            ],
+            "thresholds": [
+              9.544282378680418
+            ],
+            "total_prices": [
+              28.632847136041253
+            ]
+          },
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 0.47404936648446605,
+            "fit_objective": 10.224666099967106,
+            "fit_revenue": 13.068962298873902,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              8.28715335255432,
+              10.042718192198915
+            ],
+            "total_prices": [
+              16.57430670510864,
+              26.617024897307555
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "87f0f92bf9f741dc5da79389b8f7969e3c7e79b5389ba5b9b199958afd10b1d1",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_hash": "96da3d804058c969afede0829dcfd963da812cf98a40c50b2ad74790dbfa4c78",
+      "selection_stats": {
+        "J": 47.47834725172841,
+        "L": 3.181256514946431,
+        "O": 0.12055555555555555,
+        "R": 66.68644189696255,
+        "mean_admission": 2.0344444444444445,
+        "mean_realized_quota": 5.713333333333333,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "908c810c89a269ff60598b56a50c6aee3e54f622c4c328444700511fdbc74a28",
+      "rho": -0.4,
+      "root_seed": 2026071209,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.35564056616897605
+        ],
+        "design_violation": 0.04,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.15125,
+        "fit_exposure": 3.334294302415799,
+        "fit_objective": 47.215872796225966,
+        "fit_revenue": 67.37288861072076,
+        "group_menus": [
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0025,
+            "fit_expected_excess": 0.0025,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 1.219602581038412,
+            "fit_objective": 20.534046977488185,
+            "fit_revenue": 27.85416246371866,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              17.729138454622124,
+              21.209634326072113
+            ],
+            "total_prices": [
+              35.45827690924425,
+              56.66791123531636
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.01,
+            "fit_expected_excess": 0.03375,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 2.1146917213773873,
+            "fit_objective": 26.796825818737773,
+            "fit_revenue": 39.5187261470021,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              8.968788912794803
+            ],
+            "total_prices": [
+              26.90636673838441
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "e1eff02d6c384771f5fb271ea659f08506a4d770e2745daf26a18c44e612c100",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "6cf6c8a9c3d298d35343dbcd88d9e146ae60d4c20b1c1e64271636850f81f764",
+      "selection_stats": {
+        "J": 46.63204546214733,
+        "L": 3.31851442054572,
+        "O": 0.14333333333333334,
+        "R": 66.68646531875497,
+        "mean_admission": 2.0327777777777776,
+        "mean_realized_quota": 5.908333333333333,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04388888888888889
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "fa74421e0902cc4fc8e8c21b4aa07bb6529e1207f717ba164eb14cc45d465cc6",
+      "rho": -0.4,
+      "root_seed": 2026071210,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.5
+        ],
+        "cut_values": [
+          0.41111993326732366
+        ],
+        "design_violation": 0.0325,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.1025,
+        "fit_exposure": 3.280697767578837,
+        "fit_objective": 48.54493362881962,
+        "fit_revenue": 68.33162023429264,
+        "group_menus": [
+          {
+            "allowances": [
+              1.75,
+              3.0
+            ],
+            "design_violation": 0.00125,
+            "fit_expected_excess": 0.000625,
+            "fit_expected_load": 2.9725,
+            "fit_exposure": 2.2796834317847288,
+            "fit_objective": 30.95808186167103,
+            "fit_revenue": 44.6368074523794,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26,
+              27
+            ],
+            "threshold_quantiles": [
+              0.86234375,
+              0.89546875
+            ],
+            "thresholds": [
+              14.249712878877366,
+              16.43043483515018
+            ],
+            "total_prices": [
+              24.936997538035392,
+              45.47504108197312
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0025,
+            "fit_expected_excess": 0.01125,
+            "fit_expected_load": 2.50875,
+            "fit_exposure": 1.0010143357941086,
+            "fit_objective": 17.677476767148598,
+            "fit_revenue": 23.69481278191325,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              27
+            ],
+            "threshold_quantiles": [
+              0.89546875
+            ],
+            "thresholds": [
+              9.444868074504534
+            ],
+            "total_prices": [
+              28.3346042235136
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "40c8b98d5875a35b18db477d2f6080d56da95369a6a81f108e9b7e6bff3efb6f",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_median",
+      "selection_hash": "9c89cd7c97881829650e7d406c1fed6475868e30b8caa8a3c309fc3a9ee56019",
+      "selection_stats": {
+        "J": 47.441536321145826,
+        "L": 3.2274615957755435,
+        "O": 0.1,
+        "R": 66.90630589579908,
+        "mean_admission": 1.9172222222222222,
+        "mean_realized_quota": 5.378055555555555,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03222222222222222
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "b5993b69debdcc27b80179588694a0071041c55995b9be824a45226469a6c457",
+      "rho": 0.0,
+      "root_seed": 2026071201,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1328125,
+        "fit_exposure": 3.0437632760435425,
+        "fit_objective": 49.63077950229741,
+        "fit_revenue": 68.02617165855867,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.1328125,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 3.0437632760435425,
+            "fit_objective": 49.63077950229741,
+            "fit_revenue": 68.02617165855867,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              11.767864165656936,
+              12.736670615050038
+            ],
+            "total_prices": [
+              32.361626455556575,
+              35.54579410931908
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "1169e7ad46ea51248a1c2048c2314c7009429c0f2ef1c3b7aae145e31c9b0cc0",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "f7a99bd9696b8c8072ab9d8e887926d73f3822dfe996eff9301cb95446cc3561",
+      "selection_stats": {
+        "J": 52.50776189056228,
+        "L": 3.27669405998432,
+        "O": 0.1798611111111111,
+        "R": 72.34778736157931,
+        "mean_admission": 2.0616666666666665,
+        "mean_realized_quota": 6.111527777777778,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04555555555555556
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "3b44bcbd2e4e0a66649ffaefecc84b890d7f91ad0f70e93ffaf0fcfee61923a5",
+      "rho": 0.0,
+      "root_seed": 2026071202,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.35463782550688144
+        ],
+        "design_violation": 0.03875,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.12625,
+        "fit_exposure": 3.00394691618009,
+        "fit_objective": 52.410502518593276,
+        "fit_revenue": 70.56043401567382,
+        "group_menus": [
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.00125,
+            "fit_expected_excess": 0.00125,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 1.1652620633027302,
+            "fit_objective": 13.752668417741916,
+            "fit_revenue": 20.745490797558297,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              13.21751337456756,
+              15.758592485024186
+            ],
+            "total_prices": [
+              26.43502674913512,
+              42.19361923415931
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.00875,
+            "fit_expected_excess": 0.03375,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.83868485287736,
+            "fit_objective": 38.74908410085136,
+            "fit_revenue": 49.814943218115516,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.305519028224797
+            ],
+            "total_prices": [
+              33.916557084674395
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "4a02cb6d7f3f41b58a7c386273e4a6666ce08f36d8348fa382987679b4953263",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "b1b8668bde4b4de87a3022a52960f62ad014c3fac45f8b78811d2c8d8d742717",
+      "selection_stats": {
+        "J": 51.60407884442323,
+        "L": 2.9748996803356644,
+        "O": 0.16555555555555557,
+        "R": 69.61903248199278,
+        "mean_admission": 2.0033333333333334,
+        "mean_realized_quota": 5.837777777777778,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.042777777777777776
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "d1bd6fb73f61bad636cae36ea30cc4afed3e57851b72591a3164b6a2c2149885",
+      "rho": 0.0,
+      "root_seed": 2026071203,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.3540918884839786
+        ],
+        "design_violation": 0.035,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.13125,
+        "fit_exposure": 2.9888912219563575,
+        "fit_objective": 53.215415965280144,
+        "fit_revenue": 71.2800132970183,
+        "group_menus": [
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 1.1570168670018353,
+            "fit_objective": 14.676327236347175,
+            "fit_revenue": 21.618428438358187,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              13.770451769798349,
+              16.431146793529255
+            ],
+            "total_prices": [
+              27.540903539596698,
+              43.97205033312595
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.01,
+            "fit_expected_excess": 0.04125,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.8318743549545227,
+            "fit_objective": 38.62908872893297,
+            "fit_revenue": 49.661584858660106,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.270714294163996
+            ],
+            "total_prices": [
+              33.81214288249199
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "4972d5360b77dcb94e91925ab2cf9fd7149779d25422556a12c7dfc95a49c56b",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "7249d42c2766521a9e1d21b183e12cc766224b15405e0d9667604aca7d734f54",
+      "selection_stats": {
+        "J": 52.53302064540139,
+        "L": 2.9199530275559655,
+        "O": 0.1711111111111111,
+        "R": 70.22384992184828,
+        "mean_admission": 2.007222222222222,
+        "mean_realized_quota": 5.857222222222222,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04722222222222222
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "30132a742df280a051c998bd7abec6afbbda365aadea2ecd5e8cb388d6e19194",
+      "rho": 0.0,
+      "root_seed": 2026071204,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        "cut_values": [
+          0.3605662737033466,
+          0.4779654629304141
+        ],
+        "design_violation": 0.04,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.18,
+        "fit_exposure": 2.8528494709186223,
+        "fit_objective": 54.11492210118038,
+        "fit_revenue": 71.41201892669213,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.14375,
+            "fit_exposure": 0.8765864565856607,
+            "fit_objective": 11.93694443630211,
+            "fit_revenue": 17.196463175816074,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              28
+            ],
+            "threshold_quantiles": [
+              0.928521209280525
+            ],
+            "thresholds": [
+              15.0351590608228
+            ],
+            "total_prices": [
+              45.1054771824684
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0025,
+            "fit_expected_excess": 0.01125,
+            "fit_expected_load": 2.205,
+            "fit_exposure": 1.1786043489924876,
+            "fit_objective": 18.577256638548906,
+            "fit_revenue": 25.660132732503833,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8621659634317862
+            ],
+            "thresholds": [
+              11.637248404763644
+            ],
+            "total_prices": [
+              34.91174521429093
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0025,
+            "fit_expected_excess": 0.0075,
+            "fit_expected_load": 2.73375,
+            "fit_exposure": 0.797658665340474,
+            "fit_objective": 23.761971026329366,
+            "fit_revenue": 28.55542301837221,
+            "group_index": 2,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              25
+            ],
+            "threshold_quantiles": [
+              0.8291539723459105
+            ],
+            "thresholds": [
+              10.445513678416903
+            ],
+            "total_prices": [
+              31.33654103525071
+            ]
+          }
+        ],
+        "max_group_tiers": 1,
+        "no_trade": false,
+        "policy_hash": "03d6281f9844db58939c7ba7d8608bbcd7c2700a2120e7623b80f22f6fc5d2c4",
+        "source": "joint-shared-capacity-beam"
+      },
+      "selected_structure": "three_bin_terciles",
+      "selection_hash": "fbe32088b67b92439d35ba6101bfa245902bfaeaa62220d38f57ffa913439652",
+      "selection_stats": {
+        "J": 51.906645324714724,
+        "L": 2.7425129244090827,
+        "O": 0.12833333333333333,
+        "R": 68.49005620450255,
+        "mean_admission": 1.9272222222222222,
+        "mean_realized_quota": 5.781666666666666,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03388888888888889
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "f22cebc89a38e5d3f2b7e87734bfa189dffaf152ea64457550570c6350f9744b",
+      "rho": 0.0,
+      "root_seed": 2026071205,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.3558564861861086
+        ],
+        "design_violation": 0.03,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.11125,
+        "fit_exposure": 2.9975933760098714,
+        "fit_objective": 52.129084056027644,
+        "fit_revenue": 70.22589431208687,
+        "group_menus": [
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.00125,
+            "fit_expected_excess": 0.00125,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 1.1658781114435395,
+            "fit_objective": 13.462874420978432,
+            "fit_revenue": 20.45939308963967,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              12.963460747353283,
+              15.751172082205263
+            ],
+            "total_prices": [
+              25.926921494706566,
+              41.67809357691183
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.01375,
+            "fit_expected_excess": 0.045,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.831715264566332,
+            "fit_objective": 38.73120963504921,
+            "fit_revenue": 49.766501222447204,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.294525100129862
+            ],
+            "total_prices": [
+              33.88357530038959
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "95eca5d61154518abef188ef036aecf6dc69733449e017416581dbab851b2c7a",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "147900088c051fb3700cbd918c0739879581ced47579b99a3c5a2fe3014323df",
+      "selection_stats": {
+        "J": 52.896655091152724,
+        "L": 3.0079559521254984,
+        "O": 0.14333333333333334,
+        "R": 71.08772413723905,
+        "mean_admission": 2.0555555555555554,
+        "mean_realized_quota": 5.982777777777778,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03722222222222222
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "8dffca646d23c90606da76457703b4832af26c99f2a55a01a432506fa1786511",
+      "rho": 0.0,
+      "root_seed": 2026071206,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.118125,
+        "fit_exposure": 3.0883209375920098,
+        "fit_objective": 49.74968250672382,
+        "fit_revenue": 68.39773313227586,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.118125,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 3.0883209375920098,
+            "fit_objective": 49.74968250672382,
+            "fit_revenue": 68.39773313227586,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              11.838044089314982,
+              12.731012182707278
+            ],
+            "total_prices": [
+              32.554621245616204,
+              35.73737429129302
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "3dd656764ad5f704f0cfd5409414253e3f1e478aa49c0863e15594b1b9aaeee4",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "31144d358f332a27045fb9ad9ec531eab8d72392bad367d90fe6ea7b9dd5be0e",
+      "selection_stats": {
+        "J": 52.485540487848546,
+        "L": 3.2433696273660453,
+        "O": 0.14319444444444446,
+        "R": 72.08895269648926,
+        "mean_admission": 2.042222222222222,
+        "mean_realized_quota": 6.056388888888889,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.041666666666666664
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "b099daa7a8f85602ca9e95a2685d45da8c5f131f3df4584d7aa3084589e0e070",
+      "rho": 0.0,
+      "root_seed": 2026071207,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.3565248439338033
+        ],
+        "design_violation": 0.03375,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.12,
+        "fit_exposure": 2.7114611009046787,
+        "fit_objective": 50.906100039680915,
+        "fit_revenue": 67.29486664510898,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.14375,
+            "fit_exposure": 0.89145177766854,
+            "fit_objective": 12.518098492261032,
+            "fit_revenue": 17.86680915827227,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              28
+            ],
+            "threshold_quantiles": [
+              0.928521209280525
+            ],
+            "thresholds": [
+              15.621253908871934
+            ],
+            "total_prices": [
+              46.8637617266158
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.01,
+            "fit_expected_excess": 0.0375,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.8200093232361385,
+            "fit_objective": 38.47050154741989,
+            "fit_revenue": 49.42805748683672,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.217715174317552
+            ],
+            "total_prices": [
+              33.653145522952656
+            ]
+          }
+        ],
+        "max_group_tiers": 1,
+        "no_trade": false,
+        "policy_hash": "38ec7f1830896bfa7946aa218556653a99b879b7e06f144eac9e2a36fcd7c9f5",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "d5c1a855dda880da8b675feb99811527ea9b7fdc221b9d5bfa20f6b9184aa7ab",
+      "selection_stats": {
+        "J": 51.08056745361949,
+        "L": 2.7224112707212944,
+        "O": 0.09833333333333333,
+        "R": 67.5133684112806,
+        "mean_admission": 1.856111111111111,
+        "mean_realized_quota": 5.568333333333333,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.026111111111111113
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "bda1146a1bc29e09c9d444139d44cc4da11c1feed93e183718a344fa438cabe7",
+      "rho": 0.0,
+      "root_seed": 2026071208,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.3571913468622479
+        ],
+        "design_violation": 0.035,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.15,
+        "fit_exposure": 2.7040384435121383,
+        "fit_objective": 51.152419946309585,
+        "fit_revenue": 67.52665060738241,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.14375,
+            "fit_exposure": 0.8897331626640651,
+            "fit_objective": 12.347454052771482,
+            "fit_revenue": 17.685853028755872,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              28
+            ],
+            "threshold_quantiles": [
+              0.928521209280525
+            ],
+            "thresholds": [
+              15.463040899458685
+            ],
+            "total_prices": [
+              46.389122698376056
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0125,
+            "fit_expected_excess": 0.0525,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.8143052808480724,
+            "fit_objective": 38.902465893538114,
+            "fit_revenue": 49.84079757862655,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.311386684510989
+            ],
+            "total_prices": [
+              33.93416005353296
+            ]
+          }
+        ],
+        "max_group_tiers": 1,
+        "no_trade": false,
+        "policy_hash": "6bd02d50476b05b1f0d64e97e235502fa01e3ad41a333340df4d3c340734b354",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "e345936486506cc241332ef52d488819a1305de3c2e53ed7012abb4ad242212f",
+      "selection_stats": {
+        "J": 51.898669300159945,
+        "L": 2.7699180742393996,
+        "O": 0.13166666666666665,
+        "R": 68.64984441226301,
+        "mean_admission": 1.8811111111111112,
+        "mean_realized_quota": 5.6433333333333335,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03388888888888889
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "9c080eef2f3e26bd687c6c264a9ec12adea9df8b4e2427875e2cc4e06863e105",
+      "rho": 0.0,
+      "root_seed": 2026071209,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.35564056616897605
+        ],
+        "design_violation": 0.03375,
+        "effective_tiers": 3,
+        "fit_expected_excess": 0.12875,
+        "fit_exposure": 3.002551403154282,
+        "fit_objective": 51.74707268076904,
+        "fit_revenue": 69.89113109969472,
+        "group_menus": [
+          {
+            "allowances": [
+              2.0,
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.49625,
+            "fit_exposure": 1.160364473734573,
+            "fit_objective": 13.426060730225673,
+            "fit_revenue": 20.388247572633112,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              27,
+              28
+            ],
+            "threshold_quantiles": [
+              0.895476915865948,
+              0.928521209280525
+            ],
+            "thresholds": [
+              12.957917397784582,
+              15.580772915680797
+            ],
+            "total_prices": [
+              25.915834795569165,
+              41.496607711249965
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.00625,
+            "fit_expected_excess": 0.03,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.842186929419709,
+            "fit_objective": 38.41976195054335,
+            "fit_revenue": 49.502883527061606,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.234696970680648
+            ],
+            "total_prices": [
+              33.70409091204195
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "432da288a06f970d7c12219e21c210d13fbca017f97e8e58e156c51d6af03cf9",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "03043f84d30d7ec77c01a6851bb5fe811179b8b2306c6e3f40d6fe1d19968827",
+      "selection_stats": {
+        "J": 50.94015803154806,
+        "L": 2.9382494590100627,
+        "O": 0.14555555555555555,
+        "R": 68.715210341164,
+        "mean_admission": 1.9944444444444445,
+        "mean_realized_quota": 5.817222222222222,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.042222222222222223
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "14f437faf1e9168ed00386960107b8c4db493599a168039aa47878817a808e70",
+      "rho": 0.0,
+      "root_seed": 2026071210,
+      "selected_policy": {
+        "cut_quantiles": [
+          0.3333333333333333
+        ],
+        "cut_values": [
+          0.35552926231597837
+        ],
+        "design_violation": 0.03375,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1425,
+        "fit_exposure": 2.7314051789786746,
+        "fit_objective": 50.80761991014553,
+        "fit_revenue": 67.33855098401759,
+        "group_menus": [
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.0,
+            "fit_expected_excess": 0.0,
+            "fit_expected_load": 1.14375,
+            "fit_exposure": 0.8892675377083756,
+            "fit_objective": 12.516104327646522,
+            "fit_revenue": 17.851709553896775,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              28
+            ],
+            "threshold_quantiles": [
+              0.928521209280525
+            ],
+            "thresholds": [
+              15.608052068980786
+            ],
+            "total_prices": [
+              46.82415620694236
+            ]
+          },
+          {
+            "allowances": [
+              3.0
+            ],
+            "design_violation": 0.01125,
+            "fit_expected_excess": 0.06375,
+            "fit_expected_load": 4.40625,
+            "fit_exposure": 1.842137641270299,
+            "fit_objective": 38.37026558249903,
+            "fit_revenue": 49.48684143012082,
+            "group_index": 1,
+            "no_trade": false,
+            "source": "local-refinement",
+            "threshold_indices": [
+              26
+            ],
+            "threshold_quantiles": [
+              0.8622993085667409
+            ],
+            "thresholds": [
+              11.231056211091248
+            ],
+            "total_prices": [
+              33.69316863327374
+            ]
+          }
+        ],
+        "max_group_tiers": 1,
+        "no_trade": false,
+        "policy_hash": "056067f8dc78b5e201659fa1dd90d3833c9449aaa77b227e3cb501b6946fe169",
+        "source": "joint-shared-capacity"
+      },
+      "selected_structure": "two_bin_lower_tercile",
+      "selection_hash": "c8d2dccf32810581263227df88f8d709e7aa043e520e0c9bc2d3815e323404bf",
+      "selection_stats": {
+        "J": 51.417275659208734,
+        "L": 2.7265159386058344,
+        "O": 0.10166666666666667,
+        "R": 67.8780379575104,
+        "mean_admission": 1.8727777777777779,
+        "mean_realized_quota": 5.618333333333333,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.026111111111111113
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "496937460f53b9bc5457d8209f28cf928fd43fe01b1e1bbcac478064fa28fdf4",
+      "rho": 0.4,
+      "root_seed": 2026071201,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.144375,
+        "fit_exposure": 2.2589931737970077,
+        "fit_objective": 56.058426180086514,
+        "fit_revenue": 69.75676022286858,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.144375,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.2589931737970077,
+            "fit_objective": 56.058426180086514,
+            "fit_revenue": 69.75676022286858,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.075160439292423,
+              12.95975128792495
+            ],
+            "total_prices": [
+              33.20669120805417,
+              36.4466290300354
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "ebb7359a78e071836095a249198375ef417a47863c8efd495074a73174408c49",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "199a6f12a31b710acd443c4f7c1f02b0200fc97b067a0d7efca6f1196495c751",
+      "selection_stats": {
+        "J": 55.76722407694403,
+        "L": 2.2718655574541207,
+        "O": 0.14888888888888888,
+        "R": 69.54730631055764,
+        "mean_admission": 1.931111111111111,
+        "mean_realized_quota": 5.728888888888889,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04055555555555555
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "843277c5f97cf5de51fe21a6cef96cc2959976e08e9f82287296f45aab5e7fb9",
+      "rho": 0.4,
+      "root_seed": 2026071202,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.03625,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1125,
+        "fit_exposure": 2.282884488900525,
+        "fit_objective": 56.99932822762032,
+        "fit_revenue": 70.80913516102346,
+        "group_menus": [
+          {
+            "allowances": [
+              1.5,
+              3.0
+            ],
+            "design_violation": 0.03625,
+            "fit_expected_excess": 0.1125,
+            "fit_expected_load": 5.8125,
+            "fit_exposure": 2.2828844889005246,
+            "fit_objective": 56.99932822762033,
+            "fit_revenue": 70.80913516102348,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "coarse-load-diverse",
+            "threshold_indices": [
+              26,
+              27
+            ],
+            "threshold_quantiles": [
+              0.86234375,
+              0.89546875
+            ],
+            "thresholds": [
+              11.453920485835011,
+              13.14130357984895
+            ],
+            "total_prices": [
+              17.180880728752516,
+              36.89283609852594
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "0c06a6ba3ed229939c8abb2db5daece03f65fa1cb29627a1e8ba31d861cde72c",
+        "source": "unconditioned-boundary-shared-capacity"
+      },
+      "selected_structure": "one_group_unconditioned",
+      "selection_hash": "768f21bff0358b1cfdf65d0d86a9379a9df98f5fbe4b0e9196d391515e4f0efc",
+      "selection_stats": {
+        "J": 55.19189397845443,
+        "L": 2.2105508756078165,
+        "O": 0.11916666666666667,
+        "R": 68.57436589876801,
+        "mean_admission": 2.1422222222222222,
+        "mean_realized_quota": 5.630833333333333,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "aeaa7908e71037d8b6d2355b963a989c518e16259a20757c0e15a3fdf06d03f0",
+      "rho": 0.4,
+      "root_seed": 2026071203,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1328125,
+        "fit_exposure": 2.3064264713492,
+        "fit_objective": 56.62662669341279,
+        "fit_revenue": 70.59799802150799,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.1328125,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.3064264713492,
+            "fit_objective": 56.62662669341279,
+            "fit_revenue": 70.59799802150799,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.213478003753968,
+              13.209113381779073
+            ],
+            "total_prices": [
+              33.587064510323415,
+              36.889342855768184
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "43e11c9dadcb4b7af139b967efa145513b44d4565e3ed414ee2910018c67cfaa",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "a99bff06ea64034c7293e0a21a376b4884b09822d7f962d2eb3096ef1df9e6fe",
+      "selection_stats": {
+        "J": 56.96677244329497,
+        "L": 2.241259227391879,
+        "O": 0.17069444444444445,
+        "R": 70.58502225209068,
+        "mean_admission": 1.9388888888888889,
+        "mean_realized_quota": 5.745555555555556,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04388888888888889
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "f8d0f198305bb4efad897b26b087ed9534ed50a6f69f404b2570b8bc0a07aa13",
+      "rho": 0.4,
+      "root_seed": 2026071204,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1328125,
+        "fit_exposure": 2.2214968212697674,
+        "fit_objective": 59.141131704818136,
+        "fit_revenue": 72.60292513243674,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.1328125,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.2214968212697674,
+            "fit_objective": 59.141131704818136,
+            "fit_revenue": 72.60292513243674,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.564192596088404,
+              13.535034873311096
+            ],
+            "total_prices": [
+              34.551529639243114,
+              37.93528835757089
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "47005513f0a45f6ae19afef5894a2e2e463c15edab4f87844789cc3fb602cd0e",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "1d4b03971bff3be6e21ce576d88d5aabf1075a21fd707f1bea6e5866f0074f8c",
+      "selection_stats": {
+        "J": 55.74956845949544,
+        "L": 2.057231398183632,
+        "O": 0.09472222222222222,
+        "R": 68.18767907081947,
+        "mean_admission": 1.8211111111111111,
+        "mean_realized_quota": 5.397083333333334,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.027777777777777776
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "90159f3cef1d7de2e7455ab0fe7808976a1ab46068cbfd5f5e80d0eb7e963975",
+      "rho": 0.4,
+      "root_seed": 2026071205,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1328125,
+        "fit_exposure": 2.2186327489394033,
+        "fit_objective": 57.30111481127506,
+        "fit_revenue": 70.74572380491149,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.1328125,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.2186327489394033,
+            "fit_objective": 57.30111481127506,
+            "fit_revenue": 70.74572380491149,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.24172487777587,
+              13.20247160660552
+            ],
+            "total_prices": [
+              33.66474341388364,
+              36.96536131553502
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "1137f51d57c56be60de41d41e8c70d8a3ee78e96009c41f0355d6513fbc5d465",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "75981e7d8692318bb5c1466a5efb0ee9d6a4be8da0c547863c581231ae217eb2",
+      "selection_stats": {
+        "J": 55.854731848975774,
+        "L": 2.1872571890920027,
+        "O": 0.12527777777777777,
+        "R": 69.10355276130556,
+        "mean_admission": 1.8927777777777777,
+        "mean_realized_quota": 5.612916666666667,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03333333333333333
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "438c71b597fead0b049e7739c1aa3f0ea62b163f4cf8ab339d145a79d0e8d8a6",
+      "rho": 0.4,
+      "root_seed": 2026071206,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.108125,
+        "fit_exposure": 2.2631391208652953,
+        "fit_objective": 54.99704187768471,
+        "fit_revenue": 68.68400160287648,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.108125,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.2631391208652953,
+            "fit_objective": 54.99704187768471,
+            "fit_revenue": 68.68400160287648,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              11.884029441660166,
+              12.829673504408744
+            ],
+            "total_prices": [
+              32.68108096456546,
+              35.88849934066764
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "ddbdc6ea0fc647af0090ff4f4023152a1d5a25e3c217ba1715d1b217bcf866b5",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "1176caf72722649ad56c90da772ce2c0757628d994c4815f9939cf2ed5b4e704",
+      "selection_stats": {
+        "J": 57.28903357838841,
+        "L": 2.357635195949249,
+        "O": 0.14402777777777778,
+        "R": 71.57887253186168,
+        "mean_admission": 2.02,
+        "mean_realized_quota": 5.988611111111111,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.04111111111111111
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "24060ff0107800e604b482f384850a570bab446bc507f777ecf11ecc67dbcedd",
+      "rho": 0.4,
+      "root_seed": 2026071207,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.119375,
+        "fit_exposure": 2.2787509850262198,
+        "fit_objective": 56.41722530303403,
+        "fit_revenue": 70.20910621319135,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.119375,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.2787509850262198,
+            "fit_objective": 56.41722530303403,
+            "fit_revenue": 70.20910621319135,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.152256306809823,
+              13.059170292305538
+            ],
+            "total_prices": [
+              33.418704843727014,
+              36.6834974168034
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "d84e0835162222a093fb8caf4bd476700ce2028001fe9f4927c27b644bcf301c",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "0b8eab1a8d84418fbfd2c179c0825217837603c379778a47e2075ae318e04ac7",
+      "selection_stats": {
+        "J": 55.677954167582115,
+        "L": 2.194364197494589,
+        "O": 0.12111111111111111,
+        "R": 68.96525046366075,
+        "mean_admission": 1.903888888888889,
+        "mean_realized_quota": 5.644583333333333,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.030555555555555555
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "d7bfd49d15d76c294420ad8a8021e1135b9529595593f8292c980c6e068936c2",
+      "rho": 0.4,
+      "root_seed": 2026071208,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.16875,
+        "fit_exposure": 2.207869339257489,
+        "fit_objective": 56.753259516001364,
+        "fit_revenue": 70.16922555154629,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.16875,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.207869339257489,
+            "fit_objective": 56.753259516001364,
+            "fit_revenue": 70.16922555154629,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.142595059877019,
+              13.086902835609134
+            ],
+            "total_prices": [
+              33.3921364146618,
+              36.66386212356408
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "3c1f4b65593cf091e5a51d7dc3a355db8c3ba9e4674cea0ffb1ca05c47ef6a7a",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "5c81e8a85d03ef95782f92e95e017f8ab9e575b743ca7da1cb4abd2407439eb0",
+      "selection_stats": {
+        "J": 56.92955338657109,
+        "L": 2.2766310761718476,
+        "O": 0.14152777777777778,
+        "R": 70.73086762137994,
+        "mean_admission": 1.955,
+        "mean_realized_quota": 5.792638888888889,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03833333333333333
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "ffc596b4ec2861c88e33abddc0a570c3d689add35cae835d92ccac707e1c0613",
+      "rho": 0.4,
+      "root_seed": 2026071209,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.1334375,
+        "fit_exposure": 2.278529657234932,
+        "fit_objective": 54.90921678235511,
+        "fit_revenue": 68.7138322257647,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.1334375,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.278529657234932,
+            "fit_objective": 54.90921678235511,
+            "fit_revenue": 68.7138322257647,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              11.887055584883338,
+              12.862455456043453
+            ],
+            "total_prices": [
+              32.68940285842918,
+              35.905016722440045
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "df765feed61effe96dd1effd4afa934f0cac182e470ebc49dbd148d931a4d848",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "947fd6aeb6e10f147b7c037ea2fd1ec8e1171e4070490256792db6ea403e123b",
+      "selection_stats": {
+        "J": 55.9277604490602,
+        "L": 2.312520546786031,
+        "O": 0.13680555555555557,
+        "R": 69.93968928533192,
+        "mean_admission": 1.9733333333333334,
+        "mean_realized_quota": 5.849027777777778,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.03777777777777778
+      }
+    },
+    {
+      "budget_name": "first_expansion",
+      "fit_hash": "0e65ccd5b6623ad3d8f658eaaf1d8bc87a47f3e34e211955166eb9dd51e2d887",
+      "rho": 0.4,
+      "root_seed": 2026071210,
+      "selected_policy": {
+        "cut_quantiles": [],
+        "cut_values": [],
+        "design_violation": 0.036047988675676816,
+        "effective_tiers": 2,
+        "fit_expected_excess": 0.135625,
+        "fit_exposure": 2.26344302723047,
+        "fit_objective": 56.0019031070349,
+        "fit_revenue": 69.71818627041772,
+        "group_menus": [
+          {
+            "allowances": [
+              2.75,
+              3.0
+            ],
+            "design_violation": 0.036047988675676816,
+            "fit_expected_excess": 0.135625,
+            "fit_expected_load": 5.74625,
+            "fit_exposure": 2.26344302723047,
+            "fit_objective": 56.0019031070349,
+            "fit_revenue": 69.71818627041772,
+            "group_index": 0,
+            "no_trade": false,
+            "source": "unconditioned-audit-boundary:local-refinement",
+            "threshold_indices": [
+              0,
+              1
+            ],
+            "threshold_quantiles": [
+              0.87890625,
+              0.89546875
+            ],
+            "thresholds": [
+              12.06527390990694,
+              12.993479746953174
+            ],
+            "total_prices": [
+              33.17950325224409,
+              36.42787318898238
+            ]
+          }
+        ],
+        "max_group_tiers": 2,
+        "no_trade": false,
+        "policy_hash": "a963550f9e8a871e657fa525dbd1850d7a19d006d7bb9a872415fa10c6075c25",
+        "source": "unconditioned-61-point-up-to-3-tier-audit-boundary"
+      },
+      "selected_structure": "one_group_61_point_audit_boundary",
+      "selection_hash": "2cbf18344c28f761d482eae5ed426fe2209c91c6bed776f3e1ca6dc01bf6df5f",
+      "selection_stats": {
+        "J": 57.61582691042961,
+        "L": 2.2805252136556438,
+        "O": 0.14527777777777778,
+        "R": 71.44425597014126,
+        "mean_admission": 1.9866666666666666,
+        "mean_realized_quota": 5.88875,
+        "objective_identity_max_residual": 0.0,
+        "violation_rate": 0.042777777777777776
+      }
+    }
+  ],
+  "protocol_sha256": "8b05ab80355511dadac3d0acf96385b30ccb7a21270c3692d7c0642edc17e5d1",
+  "schema": "raap-c2-final-menu-policies-v1"
+}

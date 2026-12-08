@@ -1,0 +1,18 @@
+{
+  "c1_parent_preservation_pass": true,
+  "complete_group_count": 30,
+  "confirmation_or_risk_fields_present": false,
+  "expected_group_count": 30,
+  "fit_selection_sample_identity_pass": true,
+  "fixed_coordinate_fit_D21_min": 0.0,
+  "fixed_coordinate_fit_D32_min": 0.0,
+  "global_selection_D21_min": 2.005315130063778,
+  "global_selection_D32_min": 0.550235469439798,
+  "manuscript_modified": false,
+  "objective_identity_max_residual": 0.0,
+  "partial_run": false,
+  "per_kappa_selection_D21_min": 0.6312292993068382,
+  "per_kappa_selection_D32_min": 0.2766719793997792,
+  "quota_class_definition_pass": true,
+  "status": "PASS"
+}

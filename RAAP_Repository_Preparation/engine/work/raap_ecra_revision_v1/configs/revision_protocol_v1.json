@@ -1,0 +1,42 @@
+{
+  "schema": "raap-ecra-revision-protocol-v1",
+  "protocol_id": "RAAP_ECRA_REVISION_V1",
+  "approved_source_release": "S12-C02-v1.0-approved",
+  "approved_source_zip_sha256": "22f6c490aca75930deaf1edd173afbf21cc72c605d7496de978d667c7b25e25e",
+  "scope": {
+    "first_stage": "C1 four-class outer-search refinement",
+    "rho_values": [-0.4, 0.0, 0.4],
+    "policy_classes": [
+      "RAAP",
+      "rank_allowance",
+      "reputation_uniform",
+      "posted_price"
+    ]
+  },
+  "sample_use": {
+    "fit_markets": 800,
+    "selection_markets": 1800,
+    "reuse_approved_fit_and_selection_streams": true,
+    "generate_confirmation_in_c1": false,
+    "load_approved_confirmation_in_selection": false
+  },
+  "future_evaluation": {
+    "economic_confirmation": {
+      "namespace": "raap-ecra-revision-v1|economic-confirmation",
+      "markets_per_root_environment": 2400,
+      "status": "RESERVED_NOT_MATERIALIZED"
+    },
+    "sla_risk": {
+      "namespace": "raap-ecra-revision-v1|sla-risk",
+      "markets_per_target": 50000,
+      "status": "RESERVED_NOT_MATERIALIZED",
+      "family_size_rule": "derive from the final frozen policy manifest"
+    },
+    "activation_rule": "activate only after C1, C3, C2, all search budgets, and every policy-selection rule are frozen"
+  },
+  "source_change_policy": {
+    "approved_package_is_read_only": true,
+    "revision_files_are_additive": true,
+    "manuscript_changes_in_first_stage": false
+  }
+}

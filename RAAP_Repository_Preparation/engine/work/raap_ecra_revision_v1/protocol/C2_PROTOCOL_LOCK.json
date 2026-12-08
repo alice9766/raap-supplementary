@@ -1,0 +1,67 @@
+{
+  "budget_ladder": {
+    "current": [
+      200,
+      900,
+      2000
+    ],
+    "first_expansion": [
+      400,
+      1800,
+      4000
+    ],
+    "second_expansion": [
+      800,
+      3600,
+      8000
+    ]
+  },
+  "candidate_union_rule": "Each higher-budget selection library is the policy-hash union of all lower-budget finalists and its own finalists, without retruncating the union.",
+  "conditional_rule": {
+    "cap_activity_alone_triggers_expansion": false,
+    "coordinate_change_alone_triggers_expansion": false,
+    "enter_second_expansion_if_any_rho_mean_relative_improvement_exceeds_fraction": 0.001,
+    "first_transition": [
+      "current",
+      "first_expansion"
+    ],
+    "second_expansion_is_final_prespecified_budget": true,
+    "second_transition": [
+      "first_expansion",
+      "second_expansion"
+    ]
+  },
+  "confirmation_or_risk_samples_generated": false,
+  "execution_hashes": {
+    "c1_raap_results": "285922f297c5c9951befbc556912cd7f1dffe44fe719130f9a45258d587ce808",
+    "config": "d821450b37fff1841cb4f2a3407964cf5f45cfd14c3b956cdb28db741f0fac7c",
+    "runner": "6531b17a895dcc347eca284d3ca0903d5980205f5cc666a90ae5f3a2fe964863",
+    "source_core": "3db0cf3ef6a76668476097eba2d723a1e389a696a5c21e5d904e8f84c414f085",
+    "source_environment": "b1291fb80cbe38252011f9e583c2c858c36ebfcb0a743ccd300272106758b9d7"
+  },
+  "locked_at_utc": "2026-09-11T04:15:17.160828+00:00",
+  "locked_file_hashes": {
+    "code/run_c2_menu_cap_expansion.py": "6531b17a895dcc347eca284d3ca0903d5980205f5cc666a90ae5f3a2fe964863",
+    "configs/c2_menu_cap_expansion_v1.json": "d821450b37fff1841cb4f2a3407964cf5f45cfd14c3b956cdb28db741f0fac7c",
+    "protocol/C1_121_PROTOCOL_LOCK.json": "f4bd183dd0d7502b7a1d50dbb0600913b0ec0aa9baa50ddc1715a95c2c260ef8",
+    "protocol/C3_PROTOCOL_LOCK.json": "e9f97821dfa64791ce675dafc0986f87221a316fb0127a1edc73e5aa096d8190",
+    "results/c1/c1_121_validation.json": "b84a32363fe59e0c0582d531a027b011393d82288989734dc7eedbd16b0ed7cc",
+    "results/c1/c1_refined121_seed_policy_results.csv": "285922f297c5c9951befbc556912cd7f1dffe44fe719130f9a45258d587ce808",
+    "results/c3/c3_seed_policy_results.csv": "9459454ea7a0cff4e8b13951619608d10687e131b43ccd7764dac1697f16a87f",
+    "results/c3/c3_validation.json": "47ea313e786b9fb4cdadfe6b948d06b12827b5d8d0a86fdd4748dc48e8c4ae8c",
+    "source_package/code/src/ecr_raap/baseline_fixed_plan.py": "f4e59ee78b698ffeb40b12b07ee32f64a234907857e3d43884719ca566b43d02",
+    "source_package/code/src/ecr_raap/baseline_posted_menu.py": "9952d76cbafe3c651393b4cabd2fec6c0149122e5839ff692a0760a867cb7eea",
+    "source_package/code/src/ecr_raap/config.py": "cb98f1c0ad0a7034b8d8957f7238986fd447521b45d51aa21350af1c4652bb19",
+    "source_package/code/src/ecr_raap/environment.py": "b1291fb80cbe38252011f9e583c2c858c36ebfcb0a743ccd300272106758b9d7",
+    "source_package/code/src/ecr_raap/intervals.py": "56b8d1026884ed0c0b8141d0dd023f4d135664671b765d4771142072d3396331",
+    "source_package/code/src/ecr_raap/score_tiered_menu_cap_expansion.py": "3db0cf3ef6a76668476097eba2d723a1e389a696a5c21e5d904e8f84c414f085",
+    "source_package/code/src/ecr_raap/sla_admission.py": "9604f76a926b8292d6836b036e62a9f1814e50d12bc7ec561139b9d8a829171c",
+    "source_package/code/src/ecr_raap/splits.py": "bc0945c50f4318ddbaf645904aeb639b22492c2cd201f7890c19a341d247ae47",
+    "source_package/requirements.txt": "d4ca5223fc04cd426ad9bb98f47859d457985aa23361a12b6e1b7e97f3227fc6",
+    "tests/test_c2_menu_protocol.py": "6c1c500bbcf057c7d52bc04e0181d51f8d84a5b7f090cc91a276e2c337020073"
+  },
+  "manuscript_modified": false,
+  "schema": "raap-c2-protocol-lock-v1",
+  "selection_samples_only": true,
+  "status": "LOCKED_BEFORE_C2_RESULTS"
+}

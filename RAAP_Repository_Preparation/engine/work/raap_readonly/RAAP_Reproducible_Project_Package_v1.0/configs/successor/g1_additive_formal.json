@@ -1,0 +1,71 @@
+{
+  "schema": "raap-successor-g1-additive-formal-v1",
+  "stage": "formal_fit_select_freeze_confirm",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "rho": [-0.4, 0.0, 0.4],
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "confirmation_markets": 2400,
+  "gamma": 2.0,
+  "lambda": 6.0,
+  "omega": 1.0,
+  "capacity": 12.0,
+  "initial_eta_grid": {
+    "minimum": 0.0,
+    "maximum": 2.0,
+    "points": 31
+  },
+  "boundary_rule": {
+    "upper_hit_fraction_trigger": 0.2,
+    "evaluate_before_confirmation": true,
+    "if_triggered_discard_initial_selection": true,
+    "expanded_eta_grid": {
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "points": 61
+    },
+    "if_expanded_grid_still_triggers": "halt_before_confirmation"
+  },
+  "reserve_grid": {
+    "points": 31,
+    "quantile_upper": 0.995,
+    "top_per_eta": 5
+  },
+  "selector": {
+    "within_eta_tolerance_fraction": 0.0,
+    "across_eta_tolerance_fraction": 0.0,
+    "tie_break": [
+      "eta ascending",
+      "mean admission descending",
+      "quota levels ascending",
+      "reserve quantile ascending"
+    ]
+  },
+  "sla": {
+    "epsilon_report": 0.05,
+    "epsilon_design": 0.04,
+    "k_method": "point_alpha"
+  },
+  "reporting": {
+    "primary_difference": "confirmation_J_exposure_subtracted_minus_RAAP",
+    "secondary_gain_baseline": "rank_allowance",
+    "recovery_ratio": "mean(RAAP_minus_rank)/mean(exposure_subtracted_minus_rank)",
+    "recovery_denominator_guard_fraction_of_abs_rank": 0.01,
+    "post_hoc_practical_distance_bands_fraction_of_abs_RAAP": [0.0025, 0.005, 0.01]
+  },
+  "frozen_baseline_policy_source": "results_baseline/raw_campaign_outputs/campaign_a/data/campaign_a_full_seed_policy.csv",
+  "output_directory": "results_successor/g1_additive/formal_v1",
+  "no_confirmation_reuse_for_selection": true
+}
+

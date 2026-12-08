@@ -1,0 +1,23 @@
+{
+  "schema": "raap-e3-external-selection-v1",
+  "task": "e3_external",
+  "source_config": "results/current/revision_evidence/RAAP_E3_External_Robustness_Evidence_v1.0/validated_run_20260909_02/CONFIG.json",
+  "source_seed_plan": "results/current/revision_evidence/RAAP_E3_External_Robustness_Evidence_v1.0/validated_run_20260909_02/SEED_PLAN.csv",
+  "parent_policy_source": "results/current/revision_evidence/RAAP_E3_External_Robustness_Evidence_v1.0/validated_run_20260909_02/results/selected_policies_pre_confirmation.json",
+  "parent_match_fields": ["cell_id", "root_seed", "policy_class"],
+  "sample_group_fields": ["cell_id", "root_seed"],
+  "sample_hash_field_aliases": {"fit": "fit_hash", "selection": "selection_hash"},
+  "kernel_name": "ranked_four_class_nested",
+  "precision_specs": [31, 61, 121],
+  "final_selection_spec": 121,
+  "policy_classes": ["RAAP", "rank_allowance", "reputation_uniform", "posted_price"],
+  "design_cells": 15,
+  "root_seeds": 20,
+  "target_policy_records": 1200,
+  "new_policy_selections": 1200,
+  "reused_target_policy_records": 0,
+  "sample_namespace_policy": "preserve_source_seed_plan_exactly",
+  "sla_method": "point_alpha",
+  "threshold_switch_method": "iid_binomial",
+  "stop_after_selected_policy_freeze": true
+}

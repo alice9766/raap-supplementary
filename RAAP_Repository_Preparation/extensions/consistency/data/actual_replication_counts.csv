@@ -1,0 +1,9 @@
+task,result_rows,root_count,min_repeats_per_cell_class,max_repeats_per_cell_class,policy_classes,confirmation_markets
+campaign_a,2280,10,10,10,RAAP;posted_price;rank_allowance;reputation_uniform,2400
+common_shock,120,20,20,20,correlation_aware_raap;hard_commitment_cap_raap;independence_calibrated_raap,2400
+curvature,50,10,10,10,RAAP,2400
+e3_external,1200,20,20,20,RAAP;posted_price;rank_allowance;reputation_uniform,2400
+g3_capacity,680,10,10,10,RAAP,2400
+hard_cap,120,20,20,20,RAAP;hard_commitment_cap_raap,2400
+headline,240,10,10,10,RAAP;exposure_subtracted;original_unconditioned_menu;posted_price;rank_allowance;reputation_uniform;strengthened_score_tiered_menu;up_to_two_levels,2400
+score_quality,240,10,10,10,RAAP;posted_price;rank_allowance;reputation_uniform,2400

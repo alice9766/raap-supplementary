@@ -1,0 +1,10 @@
+{
+  "activation_file_present": false,
+  "lock_sha256": "a9827f1f02fb6d4fed3762cc051a7344a977014006d1c02e85275a57787917a3",
+  "protocol_file": "protocol/AFFECTED_SELECTION_PROTOCOL.json",
+  "protocol_id": "RAAP_ECRA_AFFECTED_SELECTION_V1",
+  "protocol_sha256": "72ff081d0ad2596f9701ed1420099b80232acffe47d3d4c2e0b2acd44fd4c52c",
+  "schema": "raap-affected-selection-protocol-lock-v1",
+  "source_hash_manifest_sha256": "bd1a95f080e410d573abd10f8a1f4918ef3b86dd0c75c346277a9e7c33f3c160",
+  "status": "LOCKED_BEFORE_AFFECTED_SELECTION_RESULTS"
+}

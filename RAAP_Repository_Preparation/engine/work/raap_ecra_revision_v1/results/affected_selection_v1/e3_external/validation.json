@@ -1,0 +1,14 @@
+{
+  "evaluation_started": false,
+  "forbidden_actions_called": false,
+  "nested_selection_order_atol": 1e-12,
+  "nested_selection_order_records_checked": 1200,
+  "nested_selection_order_verified": true,
+  "new_policy_selections": 1200,
+  "reused_target_policy_records": 0,
+  "sample_action_count": 114600,
+  "schema": "raap-affected-selection-task-validation-v1",
+  "status": "FROZEN_PRE_EVALUATION",
+  "target_policy_records": 1200,
+  "task": "e3_external"
+}

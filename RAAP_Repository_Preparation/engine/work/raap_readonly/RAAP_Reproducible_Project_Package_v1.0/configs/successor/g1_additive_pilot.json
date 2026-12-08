@@ -1,0 +1,48 @@
+{
+  "schema": "raap-successor-g1-additive-pilot-v1",
+  "stage": "pilot_not_for_formal_reporting",
+  "root_seeds": [2026082201],
+  "rho": [-0.4, 0.0, 0.4],
+  "fit_markets": 240,
+  "selection_markets": 480,
+  "confirmation_markets": 720,
+  "gamma": 2.0,
+  "lambda": 6.0,
+  "omega": 1.0,
+  "capacity": 12.0,
+  "kappa_grid": {
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "points": 31
+  },
+  "eta_grid": {
+    "minimum": 0.0,
+    "maximum": 2.0,
+    "points": 31,
+    "upper_boundary_hit_fraction_trigger": 0.2,
+    "trigger_action": "expand_to_4_before_formal_run"
+  },
+  "reserve_grid": {
+    "points": 31,
+    "quantile_upper": 0.995,
+    "top_per_outer_coordinate": 5
+  },
+  "selector": {
+    "within_outer_coordinate_tolerance_fraction": 0.0,
+    "across_outer_coordinate_tolerance_fraction": 0.0,
+    "tie_break": [
+      "outer coordinate ascending",
+      "mean admission descending",
+      "quota levels ascending",
+      "reserve quantile ascending"
+    ]
+  },
+  "sla": {
+    "epsilon_report": 0.05,
+    "epsilon_design": 0.04,
+    "k_method": "point_alpha"
+  },
+  "reuse_rule": "No pilot draw or selected pilot policy may enter formal confirmation or family-wise verification.",
+  "output_directory": "results_successor/g1_additive/pilot_v1"
+}
+

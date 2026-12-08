@@ -1,0 +1,32 @@
+{
+  "capacity": 12.0,
+  "gamma": 2.0,
+  "information_structures": [
+    "score_proxy",
+    "incident_informed"
+  ],
+  "lambda": 6.0,
+  "note": "posted-price parity uses the frozen 1e-6 numerical-equivalence rule where required by the legacy pipeline",
+  "omega": 1.0,
+  "rho": -0.4,
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "schema": "raap-v8-omega-score-quality-v1",
+  "sigma_score": [
+    0.0,
+    0.2,
+    0.4,
+    0.8
+  ],
+  "strict_selector_tolerance_fraction": 0.0
+}

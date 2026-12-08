@@ -1,0 +1,4 @@
+component,comparison,groups,max_group_mean_relative_change_fraction,stopping_threshold_fraction,passes_stopping_rule,claim_scope
+C1 headline mechanisms,61_to_121,12,0.0005926151730015925,0.002,True,empirical outer-grid refinement stability
+C2 menu expansion,current_to_first_expansion,3,0.0,0.002,True,empirical outer-grid refinement stability
+Campaign A and G3 targeted refinement,121_to_241,12,0.0017327716253603014,0.002,True,empirical outer-grid refinement stability

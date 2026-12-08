@@ -1,0 +1,20 @@
+{
+  "approved_source_zip_sha256": "22f6c490aca75930deaf1edd173afbf21cc72c605d7496de978d667c7b25e25e",
+  "c1_search_protocol_sha256": "1fc9ed879590f0d1c39d916b2953fcf9a134c0d89daca3a697830acba185a303",
+  "combined_lock_hash": "124862faf111bf9c990ee44a0efa312e8a9a748500828716aa09514ba1478754",
+  "protocol_sha256": "85d5d10e5839fb91a458f7d111f26dbe193577e5d6e84b7f257a6396abf1a58c",
+  "revision_file_hashes": {
+    "code/build_revision_protocol.py": "2b7ee61863bf739e24eea166c8a7598aa262aeb7ed21d25ec79d718c6b7d28fe",
+    "code/run_c1_search_refinement.py": "8fc475889816d0469e3cfb67dd0b9b502679c7f345a04e5c11bcdbf1a0fc4f60",
+    "code/search_grid_refinement.py": "a331ca5888adad0a47b9053816cd155f9973f7481108e7f9364325c588d3a954",
+    "code/validate_c1_search_refinement.py": "4374d633b8cd96abef12aac7eb2e80661828c0a723ae1ad0cc8e6cae6fd73455",
+    "configs/c1_search_refinement_v1.json": "1fc9ed879590f0d1c39d916b2953fcf9a134c0d89daca3a697830acba185a303",
+    "configs/revision_protocol_v1.json": "4e11a3eea6a1b9dac47c9242c92700e722791ebd57ce37da19828238124ef3f9",
+    "tests/test_search_grid_refinement.py": "49208798d8b027ffd6e1c84f9e3d945c0fc0c22d2158e13dc7525dddf050c7b8"
+  },
+  "revision_hashes_sha256": "043af9db1dab8c9204027e8b22fb0e4c2c44857fcd3ec70136f1ec61df8d4d2e",
+  "revision_protocol_sha256": "4e11a3eea6a1b9dac47c9242c92700e722791ebd57ce37da19828238124ef3f9",
+  "schema": "raap-c1-protocol-lock-v1",
+  "source_hashes_sha256": "38aeb2cc2612232532ded31f696110e550149c54c4134ac904dab21414bfcfb8",
+  "status": "LOCKED_BEFORE_C1_RESULTS"
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "raap-final-policy-freeze-config-v1",
+  "protocol_id": "RAAP_FINAL_POLICY_FREEZE_V1",
+  "stage": "POLICY_FREEZE_AND_EVALUATION_PLAN_ONLY",
+  "search_stopping_rule": {
+    "metric": "group_mean_relative_selection_objective_improvement",
+    "threshold_fraction": 0.002,
+    "threshold_percent": 0.2,
+    "claim_scope": "empirical outer-grid refinement stability",
+    "global_optimality_claim": false,
+    "further_refinement": false
+  },
+  "sources": {
+    "revision_protocol": "configs/revision_protocol_v1.json",
+    "c1_policies": "results/c1/c1_refined121_seed_policy_results.csv",
+    "c1_precision_summary": "results/c1/c1_121_search_precision_summary.csv",
+    "c1_validation": "results/c1/c1_121_validation.json",
+    "c2_policies": "results/c2/c2_final_selected_policies.json",
+    "c2_transition_summary": "results/c2/c2_transition_summary.csv",
+    "c2_validation": "results/c2/c2_validation.json",
+    "c3_policies": "results/c3/c3_seed_policy_results.csv",
+    "c3_validation": "results/c3/c3_validation.json",
+    "affected_execution_receipts": "results/affected_selection_v1/execution_receipts.json",
+    "targeted241_policies": "results/affected_selection_241_v1/selected_policies_pre_evaluation.json",
+    "targeted241_summary": "results/affected_selection_241_v1/group_refinement_summary.csv",
+    "targeted241_validation": "results/affected_selection_241_v1/validation.json",
+    "legacy_seven_class_family": "data/verification/G4_SEVEN_CLASS_FAMILY_LOCK.csv"
+  },
+  "affected_tasks": {
+    "e3_external": "results/affected_selection_v1/e3_external/selected_policies_pre_evaluation.json",
+    "campaign_a": "results/affected_selection_v1/campaign_a/selected_policies_pre_evaluation.json",
+    "g3_capacity": "results/affected_selection_v1/g3_capacity/selected_policies_pre_evaluation.json",
+    "score_quality": "results/affected_selection_v1/score_quality/selected_policies_pre_evaluation.json",
+    "additive_score": "results/affected_selection_v1/additive_score/selected_policies_pre_evaluation.json",
+    "curvature": "results/affected_selection_v1/curvature/selected_policies_pre_evaluation.json",
+    "hard_cap": "results/affected_selection_v1/hard_cap/selected_policies_pre_evaluation.json",
+    "common_shock": "results/affected_selection_v1/common_shock/selected_policies_pre_evaluation.json"
+  },
+  "counts": {
+    "affected_policy_records": 4630,
+    "targeted241_replacements": 120,
+    "remaining121_records": 4510,
+    "headline_policy_classes": 8,
+    "headline_policies_per_class": 30,
+    "headline_policy_targets": 240,
+    "headline_sample_sharing_groups": 30
+  },
+  "headline_policy_order": [
+    "RAAP",
+    "rank_allowance",
+    "reputation_uniform",
+    "posted_price",
+    "up_to_two_levels",
+    "original_unconditioned_menu",
+    "exposure_subtracted",
+    "strengthened_score_tiered_menu"
+  ],
+  "future_evaluation": {
+    "economic_confirmation_namespace": "raap-ecra-revision-v1|economic-confirmation",
+    "economic_markets_per_root_environment": 2400,
+    "risk_namespace": "raap-ecra-revision-v1|sla-risk",
+    "risk_markets_per_target": 50000,
+    "risk_familywise_alpha": 0.05,
+    "risk_multiplicity_method": "Bonferroni",
+    "risk_bound": "one-sided exact Clopper-Pearson",
+    "risk_target_count": 240,
+    "risk_alpha_per_target": 0.00020833333333333335,
+    "status": "PLANNED_NOT_MATERIALIZED"
+  },
+  "execution": {
+    "output_directory": "results/final_policy_freeze_v1",
+    "protocol_lock": "protocol/FINAL_POLICY_FREEZE_PROTOCOL_LOCK.json",
+    "activation_file": "protocol/FINAL_POLICY_FREEZE_ACTIVATION.json",
+    "activation_status": "APPROVED_FINAL_POLICY_FREEZE_ONLY",
+    "generate_confirmation_seed": false,
+    "generate_confirmation_sample": false,
+    "evaluate_confirmation_sample": false,
+    "generate_risk_seed": false,
+    "generate_risk_sample": false,
+    "evaluate_risk_sample": false,
+    "modify_manuscript": false,
+    "stop_after_policy_and_evaluation_manifest_freeze": true
+  }
+}

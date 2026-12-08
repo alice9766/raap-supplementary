@@ -1,0 +1,883 @@
+{
+  "schema": "raap-kappa-domain-group-v1",
+  "status": "COMPLETE",
+  "protocol_sha256": "8f44b88df01181700c2ea7224f68fedf4100b0900b039ab4755da0f5ac43bc1e",
+  "root_seed": 2026071201,
+  "rho": 0.0,
+  "selection_freeze_sha256": "ffb23f236f0ccae106889bb1c20379b519e742421ea4406d88c8dc9d6348dd46",
+  "boundary_reached": false,
+  "elapsed_seconds": 28.06841626399546,
+  "checks": [
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "R",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "L",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "O",
+      "abs_error": 1.0061396160665481e-16,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "J",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "admission_count",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "violation_rate",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "max_total_allowance",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "RAAP",
+      "metric": "objective_identity_residual",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "R",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "L",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "O",
+      "abs_error": 6.938893903907228e-17
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "J",
+      "abs_error": 7.105427357601002e-15
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "admission_count",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "violation_rate",
+      "abs_error": 3.469446951953614e-17
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "max_total_allowance",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "RAAP",
+      "metric": "objective_identity_residual",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "R",
+      "abs_error": 1.4210854715202004e-14,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "L",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "O",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "J",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "admission_count",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "violation_rate",
+      "abs_error": 9.71445146547012e-17,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "max_total_allowance",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "reputation_uniform",
+      "metric": "objective_identity_residual",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "R",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "L",
+      "abs_error": 8.881784197001252e-16
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "O",
+      "abs_error": 2.7755575615628914e-17
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "J",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "admission_count",
+      "abs_error": 4.440892098500626e-16
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "violation_rate",
+      "abs_error": 5.551115123125783e-17
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "max_total_allowance",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "reputation_uniform",
+      "metric": "objective_identity_residual",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "R",
+      "abs_error": 1.4210854715202004e-14,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "L",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "O",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "J",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "admission_count",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "violation_rate",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "max_total_allowance",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "fit",
+      "class": "rank_allowance",
+      "metric": "objective_identity_residual",
+      "abs_error": 0.0,
+      "replay_status": "within_tolerance"
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "R",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "L",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "O",
+      "abs_error": 5.551115123125783e-17
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "J",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "admission_count",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "violation_rate",
+      "abs_error": 6.938893903907228e-18
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "max_total_allowance",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "selection",
+      "class": "rank_allowance",
+      "metric": "objective_identity_residual",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "J",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "R",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "L",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "O_C",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "mean_admission",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "mean_commitment",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "buyer_surplus",
+      "abs_error": 7.105427357601002e-15
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "gross_value",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "RAAP",
+      "metric": "social_welfare",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "J",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "R",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "L",
+      "abs_error": 4.440892098500626e-16
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "O_C",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "mean_admission",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "mean_commitment",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "buyer_surplus",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "gross_value",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "confirmation",
+      "class": "reputation_uniform",
+      "metric": "social_welfare",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "risk_count",
+      "class": "RAAP",
+      "metric": "violation_count",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "risk_count",
+      "class": "RAAP",
+      "metric": "trials",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "risk_count",
+      "class": "RAAP",
+      "metric": "violation_frequency",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "risk_count",
+      "class": "reputation_uniform",
+      "metric": "violation_count",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "risk_count",
+      "class": "reputation_uniform",
+      "metric": "trials",
+      "abs_error": 0.0
+    },
+    {
+      "stage": "risk_count",
+      "class": "reputation_uniform",
+      "metric": "violation_frequency",
+      "abs_error": 0.0
+    }
+  ],
+  "economic_records": [
+    {
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "baseline_1",
+      "policy_class": "RAAP",
+      "kappa": 0.608333333333,
+      "reserve": 5.07494849557747,
+      "reserve_quantile": 0.7834375,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        2.0000000000000004,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "policy_behavior_hash": "29dc5656d04f2408152f69ededf0e1bb561768bf81579519a10ba6db613e6791",
+      "source_policy_hash": "b3efb4040c82d4dc208182c0fdc0b5ed0a66de4b11bfe460e24302cf1643ae47",
+      "selection_J": 56.80887345374766,
+      "sample_group_id": "headline_2026071201_67e74843c5e4dde3",
+      "sample_seed": 2851876774,
+      "sample_hash": "c70f94e300d52362d48ba59a0ef68497f861b3f136d5bde8d9e6d82fa6030fac",
+      "markets": 2400,
+      "R": 80.79513427469283,
+      "L": 4.2064802736243605,
+      "O_C": 0.03,
+      "J": 55.52625263294666,
+      "gross_value": 141.51704283385328,
+      "buyer_surplus": 60.72190855916044,
+      "social_welfare": 116.24816119210709,
+      "mean_admission": 3.4745833333333334,
+      "mean_commitment": 8.891458333333333,
+      "violation_frequency": 0.0425,
+      "conditional_excess": 0.7058823529411765,
+      "maximum_commitment": 14.0,
+      "maximum_excess": 2.0,
+      "objective_identity_max_residual": 0.0
+    },
+    {
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "baseline_1",
+      "policy_class": "reputation_uniform",
+      "kappa": 0.308333333333,
+      "reserve": 8.9309192354251,
+      "reserve_quantile": 0.8756249999999999,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "policy_behavior_hash": "80b8e1cc1a2c6af17b8975fa4c4a2984e410fd9a3d44547d56c81c925d8f5772",
+      "source_policy_hash": "1de9940a79d30a9b01d2b73ba35410968ce7b587432e7b3a8c26b29629b558c4",
+      "selection_J": 53.7000470646674,
+      "sample_group_id": "headline_2026071201_67e74843c5e4dde3",
+      "sample_seed": 2851876774,
+      "sample_hash": "c70f94e300d52362d48ba59a0ef68497f861b3f136d5bde8d9e6d82fa6030fac",
+      "markets": 2400,
+      "R": 70.47573817657845,
+      "L": 3.0136089175275407,
+      "O_C": 0.155,
+      "J": 52.23908467141321,
+      "gross_value": 115.55486315460088,
+      "buyer_surplus": 45.07912497802243,
+      "social_welfare": 97.31820964943564,
+      "mean_admission": 2.0233333333333334,
+      "mean_commitment": 6.07,
+      "violation_frequency": 0.04,
+      "conditional_excess": 3.875,
+      "maximum_commitment": 21.0,
+      "maximum_excess": 9.0,
+      "objective_identity_max_residual": 0.0
+    },
+    {
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "expanded_2",
+      "policy_class": "RAAP",
+      "kappa": 0.608333333333,
+      "reserve": 5.07494849557747,
+      "reserve_quantile": 0.7834375,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        2.0000000000000004,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "policy_behavior_hash": "29dc5656d04f2408152f69ededf0e1bb561768bf81579519a10ba6db613e6791",
+      "source_policy_hash": null,
+      "selection_J": 56.80887345374766,
+      "sample_group_id": "headline_2026071201_67e74843c5e4dde3",
+      "sample_seed": 2851876774,
+      "sample_hash": "c70f94e300d52362d48ba59a0ef68497f861b3f136d5bde8d9e6d82fa6030fac",
+      "markets": 2400,
+      "R": 80.79513427469283,
+      "L": 4.2064802736243605,
+      "O_C": 0.03,
+      "J": 55.52625263294666,
+      "gross_value": 141.51704283385328,
+      "buyer_surplus": 60.72190855916044,
+      "social_welfare": 116.24816119210709,
+      "mean_admission": 3.4745833333333334,
+      "mean_commitment": 8.891458333333333,
+      "violation_frequency": 0.0425,
+      "conditional_excess": 0.7058823529411765,
+      "maximum_commitment": 14.0,
+      "maximum_excess": 2.0,
+      "objective_identity_max_residual": 0.0
+    },
+    {
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "expanded_2",
+      "policy_class": "reputation_uniform",
+      "kappa": 0.308333333333,
+      "reserve": 8.9309192354251,
+      "reserve_quantile": 0.8756249999999999,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "policy_behavior_hash": "80b8e1cc1a2c6af17b8975fa4c4a2984e410fd9a3d44547d56c81c925d8f5772",
+      "source_policy_hash": null,
+      "selection_J": 53.7000470646674,
+      "sample_group_id": "headline_2026071201_67e74843c5e4dde3",
+      "sample_seed": 2851876774,
+      "sample_hash": "c70f94e300d52362d48ba59a0ef68497f861b3f136d5bde8d9e6d82fa6030fac",
+      "markets": 2400,
+      "R": 70.47573817657845,
+      "L": 3.0136089175275407,
+      "O_C": 0.155,
+      "J": 52.23908467141321,
+      "gross_value": 115.55486315460088,
+      "buyer_surplus": 45.07912497802243,
+      "social_welfare": 97.31820964943564,
+      "mean_admission": 2.0233333333333334,
+      "mean_commitment": 6.07,
+      "violation_frequency": 0.04,
+      "conditional_excess": 3.875,
+      "maximum_commitment": 21.0,
+      "maximum_excess": 9.0,
+      "objective_identity_max_residual": 0.0
+    }
+  ],
+  "risk_records": [
+    {
+      "risk_family": "kappa_domain_2_comparison",
+      "family_size": 120,
+      "familywise_alpha": 0.05,
+      "alpha_per_target": 0.0004166666666666667,
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "baseline_1",
+      "policy_class": "RAAP",
+      "kappa": 0.608333333333,
+      "reserve": 5.07494849557747,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        2.0000000000000004,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "policy_behavior_hash": "29dc5656d04f2408152f69ededf0e1bb561768bf81579519a10ba6db613e6791",
+      "sample_group_id": "risk_headline_2026071201_a223d8d62792c246",
+      "sample_seed": 2854323998,
+      "sample_hash": "332c07bcbe828e4078ab97291b790d9352ca311850b7d485ed4d55ff7593675b",
+      "epsilon_report": 0.05,
+      "violation_count": 2196,
+      "trials": 50000,
+      "violation_frequency": 0.04392,
+      "pointwise_confidence": 0.95,
+      "pointwise_upper": 0.04545707816121711,
+      "familywise_confidence": 0.9995833333333334,
+      "familywise_upper": 0.047063706790215556,
+      "pointwise_verified": true,
+      "familywise_verified": true,
+      "mean_positive_excess": 0.6892076502732241,
+      "mean_unconditional_excess": 0.03027,
+      "maximum_excess": 2.5,
+      "maximum_load": 14.5
+    },
+    {
+      "risk_family": "kappa_domain_2_comparison",
+      "family_size": 120,
+      "familywise_alpha": 0.05,
+      "alpha_per_target": 0.0004166666666666667,
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "baseline_1",
+      "policy_class": "reputation_uniform",
+      "kappa": 0.308333333333,
+      "reserve": 8.9309192354251,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "policy_behavior_hash": "80b8e1cc1a2c6af17b8975fa4c4a2984e410fd9a3d44547d56c81c925d8f5772",
+      "sample_group_id": "risk_headline_2026071201_a223d8d62792c246",
+      "sample_seed": 2854323998,
+      "sample_hash": "332c07bcbe828e4078ab97291b790d9352ca311850b7d485ed4d55ff7593675b",
+      "epsilon_report": 0.05,
+      "violation_count": 2219,
+      "trials": 50000,
+      "violation_frequency": 0.04438,
+      "pointwise_confidence": 0.95,
+      "pointwise_upper": 0.04592456552279489,
+      "familywise_confidence": 0.9995833333333334,
+      "familywise_upper": 0.04753888298828812,
+      "pointwise_verified": true,
+      "familywise_verified": true,
+      "mean_positive_excess": 3.9247408742676884,
+      "mean_unconditional_excess": 0.17418,
+      "maximum_excess": 18.0,
+      "maximum_load": 30.0
+    },
+    {
+      "risk_family": "kappa_domain_2_comparison",
+      "family_size": 120,
+      "familywise_alpha": 0.05,
+      "alpha_per_target": 0.0004166666666666667,
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "expanded_2",
+      "policy_class": "RAAP",
+      "kappa": 0.608333333333,
+      "reserve": 5.07494849557747,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        2.0000000000000004,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "policy_behavior_hash": "29dc5656d04f2408152f69ededf0e1bb561768bf81579519a10ba6db613e6791",
+      "sample_group_id": "risk_headline_2026071201_a223d8d62792c246",
+      "sample_seed": 2854323998,
+      "sample_hash": "332c07bcbe828e4078ab97291b790d9352ca311850b7d485ed4d55ff7593675b",
+      "epsilon_report": 0.05,
+      "violation_count": 2196,
+      "trials": 50000,
+      "violation_frequency": 0.04392,
+      "pointwise_confidence": 0.95,
+      "pointwise_upper": 0.04545707816121711,
+      "familywise_confidence": 0.9995833333333334,
+      "familywise_upper": 0.047063706790215556,
+      "pointwise_verified": true,
+      "familywise_verified": true,
+      "mean_positive_excess": 0.6892076502732241,
+      "mean_unconditional_excess": 0.03027,
+      "maximum_excess": 2.5,
+      "maximum_load": 14.5
+    },
+    {
+      "risk_family": "kappa_domain_2_comparison",
+      "family_size": 120,
+      "familywise_alpha": 0.05,
+      "alpha_per_target": 0.0004166666666666667,
+      "root_seed": 2026071201,
+      "rho": 0.0,
+      "domain": "expanded_2",
+      "policy_class": "reputation_uniform",
+      "kappa": 0.308333333333,
+      "reserve": 8.9309192354251,
+      "quota_vector": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "policy_behavior_hash": "80b8e1cc1a2c6af17b8975fa4c4a2984e410fd9a3d44547d56c81c925d8f5772",
+      "sample_group_id": "risk_headline_2026071201_a223d8d62792c246",
+      "sample_seed": 2854323998,
+      "sample_hash": "332c07bcbe828e4078ab97291b790d9352ca311850b7d485ed4d55ff7593675b",
+      "epsilon_report": 0.05,
+      "violation_count": 2219,
+      "trials": 50000,
+      "violation_frequency": 0.04438,
+      "pointwise_confidence": 0.95,
+      "pointwise_upper": 0.04592456552279489,
+      "familywise_confidence": 0.9995833333333334,
+      "familywise_upper": 0.04753888298828812,
+      "pointwise_verified": true,
+      "familywise_verified": true,
+      "mean_positive_excess": 3.9247408742676884,
+      "mean_unconditional_excess": 0.17418,
+      "maximum_excess": 18.0,
+      "maximum_load": 30.0
+    }
+  ],
+  "sample_identity": {
+    "fit": {
+      "seed": 58870343,
+      "original_hash": "b5993b69debdcc27b80179588694a0071041c55995b9be824a45226469a6c457",
+      "actual_hash": "a0ebc0e8f46ff94e8aa7d5b0d57f7f933c3ac3fe7156382a7dc31c3527a54f58",
+      "byte_identical": false
+    },
+    "selection": {
+      "seed": 2330917667,
+      "original_hash": "f7a99bd9696b8c8072ab9d8e887926d73f3822dfe996eff9301cb95446cc3561",
+      "actual_hash": "b357cb28d0d59a9f30cf89256834b266c39246ff17d11c87ed90e97265c4775d",
+      "byte_identical": false
+    },
+    "confirmation": {
+      "seed": 2851876774,
+      "original_hash": "178e08a8e1ee7c5ffeea5d6c8b09f9f49314f8e16e60534c94c938bc1d8ef54d",
+      "actual_hash": "c70f94e300d52362d48ba59a0ef68497f861b3f136d5bde8d9e6d82fa6030fac",
+      "byte_identical": false
+    },
+    "risk": {
+      "seed": 2854323998,
+      "original_hash": "b17cdc04da8641db1ccfcbaa7e03608a21e18948fae71d22754dba0f05db5eb4",
+      "actual_hash": "332c07bcbe828e4078ab97291b790d9352ca311850b7d485ed4d55ff7593675b",
+      "byte_identical": false
+    }
+  },
+  "fit_boundary_diagnostics": []
+}

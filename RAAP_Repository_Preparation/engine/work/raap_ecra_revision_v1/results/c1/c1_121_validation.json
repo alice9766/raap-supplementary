@@ -1,0 +1,14 @@
+{
+  "adaptive_refinement_trigger_fraction": 0.001,
+  "candidate_nesting_min_selection_change": -1.4210854715202004e-14,
+  "complete_group_count": 30,
+  "confirmation_columns_present": false,
+  "expected_group_count": 30,
+  "fit_selection_sample_identity_pass": true,
+  "fit_selection_seed_identity_pass": true,
+  "objective_identity_max_residual": 0.0,
+  "partial_run": false,
+  "refined241_triggered": false,
+  "status": "PASS",
+  "trigger_cells": []
+}

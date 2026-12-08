@@ -1,0 +1,59 @@
+{
+  "schema": "raap-successor-g2-score-tiered-menu-formal-v1",
+  "stage": "formal_fit_select_freeze_confirm",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "rho": [-0.4, 0.0, 0.4],
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "confirmation_markets": 2400,
+  "gamma": 2.0,
+  "lambda": 6.0,
+  "omega": 1.0,
+  "capacity": 12.0,
+  "workers": 4,
+  "cut_structures": [
+    {"name": "two_bin_lower_tercile", "quantiles": [0.3333333333333333]},
+    {"name": "two_bin_median", "quantiles": [0.5]},
+    {"name": "two_bin_upper_tercile", "quantiles": [0.6666666666666666]},
+    {"name": "three_bin_terciles", "quantiles": [0.3333333333333333, 0.6666666666666666]}
+  ],
+  "initial_search": {
+    "threshold_points": 31,
+    "threshold_upper_quantile": 0.995,
+    "max_tiers": 4,
+    "exhaustive_tiers": 3,
+    "adaptive_parent_keep": 80,
+    "coarse_allowance_step": 0.5,
+    "refine_steps": [0.25, 0.125, 0.0625],
+    "load_bins": 12,
+    "coarse_keep_per_load_bin": 12,
+    "coarse_global_keep_per_tier": 80,
+    "group_finalists": 140,
+    "joint_partial_keep": 350,
+    "joint_finalists": 750,
+    "epsilon_design": 0.04
+  },
+  "max_tier_boundary_rule": {
+    "active_group_hit_fraction_trigger": 0.2,
+    "evaluate_before_confirmation": true,
+    "if_triggered_discard_initial_selection": true,
+    "expanded_max_tiers": 5,
+    "if_expanded_search_still_triggers": "halt_before_confirmation"
+  },
+  "frozen_baseline_policy_source": "results_baseline/raw_campaign_outputs/campaign_a/data/campaign_a_full_seed_policy.csv",
+  "original_menu_aggregate_source": "results_baseline/tables/table_7_buyer_selected_menu_omega1_exact.csv",
+  "output_directory": "results_successor/g2_score_tiered_menu/formal_v1",
+  "no_confirmation_reuse_for_selection": true
+}
+

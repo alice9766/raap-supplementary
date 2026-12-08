@@ -1,0 +1,28 @@
+{
+  "capacity": 12.0,
+  "gamma": 2.0,
+  "lambda": 6.0,
+  "omega": 1.0,
+  "pairing_key": [
+    "rho",
+    "capacity",
+    "lambda",
+    "gamma",
+    "omega",
+    "root_seed"
+  ],
+  "policy_classes": [
+    "RAAP",
+    "rank_allowance",
+    "reputation_uniform",
+    "posted_price",
+    "buyer_selected_menu"
+  ],
+  "primary_objective": "J_1 = R - lambda*L - O_C",
+  "rho": [
+    -0.4,
+    0.0,
+    0.4
+  ],
+  "schema": "raap-v8-omega-headline-v1"
+}

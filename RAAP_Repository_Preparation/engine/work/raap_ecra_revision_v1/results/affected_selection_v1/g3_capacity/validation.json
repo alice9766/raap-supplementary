@@ -1,0 +1,14 @@
+{
+  "evaluation_started": false,
+  "forbidden_actions_called": false,
+  "nested_selection_order_atol": 1e-12,
+  "nested_selection_order_records_checked": 680,
+  "nested_selection_order_verified": true,
+  "new_policy_selections": 650,
+  "reused_target_policy_records": 30,
+  "sample_action_count": 121650,
+  "schema": "raap-affected-selection-task-validation-v1",
+  "status": "REFINEMENT_REVIEW_REQUIRED",
+  "target_policy_records": 680,
+  "task": "g3_capacity"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "raap-c2-menu-cap-expansion-v1",
+  "parent_search_version": "refined121_switch",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "rho_values": [-0.4, 0.0, 0.4],
+  "model": {
+    "n_buyers": 16,
+    "capacity": 12.0,
+    "quota_floor": 0.5,
+    "quota_cap": 3.0,
+    "gamma": 2.0,
+    "lambda": 6.0,
+    "omega": 1.0,
+    "epsilon_design": 0.04
+  },
+  "samples": {
+    "fit": 800,
+    "selection": 1800
+  },
+  "workers": 4,
+  "cut_structures": [
+    {"name": "one_group_unconditioned", "quantiles": []},
+    {"name": "two_bin_lower_tercile", "quantiles": [0.3333333333333333]},
+    {"name": "two_bin_median", "quantiles": [0.5]},
+    {"name": "two_bin_upper_tercile", "quantiles": [0.6666666666666666]},
+    {"name": "three_bin_terciles", "quantiles": [0.3333333333333333, 0.6666666666666666]}
+  ],
+  "common_search": {
+    "threshold_points": 31,
+    "threshold_upper_quantile": 0.995,
+    "max_tiers": 4,
+    "exhaustive_tiers": 3,
+    "coarse_allowance_step": 0.5,
+    "refine_steps": [0.25, 0.125, 0.0625],
+    "load_bins": 12,
+    "coarse_keep_per_load_bin": 12,
+    "coarse_global_keep_per_tier": 80,
+    "group_finalists": 140,
+    "epsilon_design": 0.04
+  },
+  "budget_levels": [
+    {
+      "name": "current",
+      "adaptive_parent_keep": 200,
+      "joint_partial_keep": 900,
+      "joint_finalists": 2000
+    },
+    {
+      "name": "first_expansion",
+      "adaptive_parent_keep": 400,
+      "joint_partial_keep": 1800,
+      "joint_finalists": 4000
+    },
+    {
+      "name": "second_expansion",
+      "adaptive_parent_keep": 800,
+      "joint_partial_keep": 3600,
+      "joint_finalists": 8000
+    }
+  ],
+  "unconditioned_audit_boundary": {
+    "enabled": true,
+    "threshold_points": 61,
+    "threshold_upper_quantile": 0.995,
+    "coarse_allowance_step": 0.5,
+    "refine_steps": [0.25, 0.125, 0.0625],
+    "coarse_keep": 200,
+    "fit_finalists": 750,
+    "epsilon_design": 0.04
+  },
+  "selection": {
+    "tolerance_fraction": 0.0,
+    "candidate_union_is_cumulative": true
+  },
+  "adaptive_expansion": {
+    "first_transition": ["current", "first_expansion"],
+    "enter_second_expansion_if_any_rho_mean_relative_improvement_exceeds_fraction": 0.001,
+    "second_transition": ["first_expansion", "second_expansion"],
+    "cap_activity_alone_triggers_expansion": false,
+    "coordinate_change_alone_triggers_expansion": false,
+    "second_expansion_is_final_prespecified_budget": true
+  },
+  "comparison": {
+    "raap_source": "results/c1/c1_refined121_seed_policy_results.csv",
+    "raap_mechanism": "RAAP",
+    "evaluation_split": "selection",
+    "paired_interval": "two-sided Student t, 95 percent, across 10 root seeds",
+    "relative_difference_denominator": "within-root lower-budget menu selection objective"
+  },
+  "prohibitions": {
+    "generate_or_read_confirmation_samples": true,
+    "generate_or_read_risk_samples": true,
+    "modify_manuscript": true,
+    "use_cap_activity_as_convergence_failure": true,
+    "claim_global_menu_optimum": true
+  }
+}

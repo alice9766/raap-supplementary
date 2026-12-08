@@ -1,0 +1,60 @@
+{
+  "schema": "raap-affected-selection-master-v1",
+  "protocol_id": "RAAP_ECRA_AFFECTED_SELECTION_V1",
+  "stage": "FIT_SELECT_FREEZE_ONLY",
+  "source_release": "S12-C02-v1.0-approved",
+  "source_zip_sha256": "22f6c490aca75930deaf1edd173afbf21cc72c605d7496de978d667c7b25e25e",
+  "task_configs": {
+    "e3_external": "configs/e3_external_selection_v1.json",
+    "campaign_a": "configs/campaign_a_selection_v1.json",
+    "g3_capacity": "configs/g3_capacity_selection_v1.json",
+    "score_quality": "configs/score_quality_selection_v1.json",
+    "additive_score": "configs/additive_score_selection_v1.json",
+    "curvature": "configs/curvature_selection_v1.json",
+    "hard_cap": "configs/hard_cap_selection_v1.json",
+    "common_shock": "configs/common_shock_selection_v1.json"
+  },
+  "expected_counts": {
+    "target_policy_records": 4630,
+    "new_policy_selections": 4440,
+    "reused_target_policy_records": 190
+  },
+  "search": {
+    "weight_points_31": 31,
+    "weight_points_61": 61,
+    "weight_points_121": 121,
+    "threshold_points_31": 31,
+    "threshold_points_61": 61,
+    "threshold_points_121": 121,
+    "threshold_quantile_upper": 0.995,
+    "top_thresholds_per_weight": 5,
+    "retain_parent_candidates": true,
+    "selection_tolerance_fraction": 0.0,
+    "continue_refinement_reference_fraction": 0.001,
+    "report_correction_comparison": "31_to_121",
+    "continue_refinement_comparison": "61_to_121"
+  },
+  "sample_access": {
+    "allowed_phases": [
+      "fit",
+      "selection",
+      "selection_risk_screen"
+    ],
+    "forbidden_phases": [
+      "economic_confirmation",
+      "independent_risk"
+    ]
+  },
+  "execution": {
+    "kernel_protocol_lock": "protocol/AFFECTED_SELECTION_KERNEL_PROTOCOL_LOCK.json",
+    "execution_output_schema": "raap-affected-selection-results-v1",
+    "requires_activation_file": "protocol/AFFECTED_SELECTION_EXECUTION_ACTIVATION.json",
+    "activation_status": "APPROVED_FOR_AFFECTED_SELECTION_EXECUTION",
+    "stop_after_selected_policy_freeze": true,
+    "generate_confirmation_seed": false,
+    "generate_confirmation_sample": false,
+    "read_legacy_confirmation_results": false,
+    "generate_risk_seed": false,
+    "generate_risk_sample": false
+  }
+}

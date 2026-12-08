@@ -1,0 +1,89 @@
+{
+  "adaptive_refinement_trigger_fraction": 0.001,
+  "candidate_nesting_min_selection_change": 0.0,
+  "candidate_nesting_pass": true,
+  "complete_group_count": 30,
+  "confirmation_columns_present": false,
+  "expected_group_count": 30,
+  "fit_selection_seed_identity_pass": true,
+  "interpretation_rule": "coordinate changes alone do not trigger further refinement",
+  "legacy_identity": {
+    "approved_rows": 120,
+    "left_only": 0,
+    "max_numeric_gap": 1.0793144156195922e-11,
+    "max_numeric_or_nan_mismatch_count": 0,
+    "pass": true,
+    "rerun_rows": 120,
+    "right_only": 0,
+    "sample_hash_interpretation": "Content hashes are platform-sensitive because transformed floating arrays are regenerated through distribution quantile functions; numerical and policy identity are the portability gate.",
+    "sample_hash_match": false,
+    "sample_hash_mismatch_count": 240
+  },
+  "objective_identity_max_residual": 0.0,
+  "partial_run": false,
+  "refined121_triggered": true,
+  "rows": 240,
+  "status": "PASS",
+  "trigger_cells": [
+    {
+      "mechanism": "RAAP",
+      "paired_relative_change_pct_mean": 0.3447770476300201,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "posted_price",
+      "paired_relative_change_pct_mean": 4.919837253455219,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "rank_allowance",
+      "paired_relative_change_pct_mean": 0.2018986813404043,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "reputation_uniform",
+      "paired_relative_change_pct_mean": 6.240977558857958,
+      "rho": -0.4
+    },
+    {
+      "mechanism": "RAAP",
+      "paired_relative_change_pct_mean": 0.21851491596786646,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "posted_price",
+      "paired_relative_change_pct_mean": 5.788558753548055,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "rank_allowance",
+      "paired_relative_change_pct_mean": 0.20282613097865015,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "reputation_uniform",
+      "paired_relative_change_pct_mean": 5.870729904261168,
+      "rho": 0.0
+    },
+    {
+      "mechanism": "RAAP",
+      "paired_relative_change_pct_mean": 0.2700581786303447,
+      "rho": 0.4
+    },
+    {
+      "mechanism": "posted_price",
+      "paired_relative_change_pct_mean": 6.737007436885982,
+      "rho": 0.4
+    },
+    {
+      "mechanism": "rank_allowance",
+      "paired_relative_change_pct_mean": 0.27835541758127763,
+      "rho": 0.4
+    },
+    {
+      "mechanism": "reputation_uniform",
+      "paired_relative_change_pct_mean": 6.628234712373915,
+      "rho": 0.4
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+root_seed,rho,adaptive_parent_cap_active,adaptive_parent_pool_max,budget_name,finalist_count,finalist_set_sha256,joint_feasible_candidates,joint_finalist_cap_active,joint_partial_cap_active,joint_partial_feasible_pairs,structure,group_library_sizes
+2026071201,-0.4,True,1814,current,96,8c4fd2aab6f57ef2e82bd574a904b263af3e6f24298d9e468377129524050e7d,96,False,False,0,one_group_unconditioned,[97]
+2026071201,-0.4,True,1814,first_expansion,96,03d98e17203b58fbac9545bc9a4d645ff683a2782578778d36526278af75ca21,96,False,False,0,one_group_unconditioned,[97]
+2026071201,-0.4,True,3040,current,1455,4b75ced0f3176c6dbc23f8220be5bade0c985269be82994f7207ecab11176d6b,1455,False,True,1219,three_bin_terciles,"[98, 99, 91]"
+2026071201,-0.4,True,3040,first_expansion,3096,267bf8ff95ab8e882dba711ce69825672af2389966162afd83ef2bf990ac7e7f,3096,False,False,1570,three_bin_terciles,"[99, 101, 91]"
+2026071201,-0.4,True,2997,current,757,450940ad4b73f6ea6d99b008a442b3a0223e77eb17af6fdd68904142e5dd2bc9,757,False,False,0,two_bin_lower_tercile,"[98, 97]"
+2026071201,-0.4,True,2997,first_expansion,786,d25eb52d99f8ee68c2e0aa85900b64102186c30a0c46bc837644e719f095a055,786,False,False,0,two_bin_lower_tercile,"[99, 97]"
+2026071201,-0.4,True,3127,current,336,d4327af01d2a070f94a7478711be51f05970f5b76d79b58751897a5d00d91809,336,False,False,0,two_bin_median,"[97, 97]"
+2026071201,-0.4,True,3127,first_expansion,338,e40cc82a19243020ddf390c0575a1bf102aecc465fdaf4f142e59abff5f9dba5,338,False,False,0,two_bin_median,"[97, 97]"
+2026071201,-0.4,True,3040,current,472,5d80d8cb433f12e51ef133e2f71379a8e06e34fd773aea578041dc9556d9190c,472,False,False,0,two_bin_upper_tercile,"[97, 91]"
+2026071201,-0.4,True,3040,first_expansion,472,894197c22df20836b82e0441b7b5836fa85bf060b98379b61741ab4d0b81141a,472,False,False,0,two_bin_upper_tercile,"[97, 91]"
+2026071202,-0.4,True,1740,current,97,6ead81d520bad8f0139aff7f1a07fb37a3b1994aa0875bba9e5637e22f693621,97,False,False,0,one_group_unconditioned,[98]
+2026071202,-0.4,True,1740,first_expansion,97,6ead81d520bad8f0139aff7f1a07fb37a3b1994aa0875bba9e5637e22f693621,97,False,False,0,one_group_unconditioned,[98]
+2026071202,-0.4,True,3055,current,1514,8301db196a20472320f1fb19bb5babeb1d3a815c3594a1a3b4c89dc14e1a3cec,1514,False,True,1373,three_bin_terciles,"[94, 99, 93]"
+2026071202,-0.4,True,3055,first_expansion,3357,90b5b2556dd5db6499ff7edd0b2ace73f0adcd515ffddd59957273b2f83a1a65,3357,False,False,1370,three_bin_terciles,"[93, 99, 93]"
+2026071202,-0.4,True,2922,current,844,488fda2cd20258f09372c46b7ca8bc12676cb70273cf7c49ef55898146df19d0,844,False,False,0,two_bin_lower_tercile,"[94, 99]"
+2026071202,-0.4,True,2922,first_expansion,842,da3781eebc4cbe76bc8c819a3c22916bdc44135bfa26af7177bd6211ba32be17,842,False,False,0,two_bin_lower_tercile,"[93, 99]"
+2026071202,-0.4,True,2934,current,421,990d2c16a05386520f85fe4e6750eefc8fe242443bb0a029835720a8041e7fb4,421,False,False,0,two_bin_median,"[95, 99]"
+2026071202,-0.4,True,2934,first_expansion,414,0a825b580523e0d1efcf42c6934128b60f823e8791b492545d3fae3f9f47184c,414,False,False,0,two_bin_median,"[95, 99]"
+2026071202,-0.4,True,3055,current,461,8fb528c85caf40fd206e0bbe8d471e159efda85429eeaf5bcc1383d63b7c8583,461,False,False,0,two_bin_upper_tercile,"[99, 93]"
+2026071202,-0.4,True,3055,first_expansion,459,e25aa2219a4cd8bfc2969e014645dfea98760e2ce241430c269f79cbc093f99f,459,False,False,0,two_bin_upper_tercile,"[99, 93]"
+2026071203,-0.4,True,1824,current,97,801405f3a6953f3a182096950291ed0c57b51e6a2c89838ff37df5776caefc1e,97,False,False,0,one_group_unconditioned,[98]
+2026071203,-0.4,True,1824,first_expansion,96,11f49dd25aabd881a2740fa62b4e257d5bc5b59c63b363cb7fc97640ddcdcdfd,96,False,False,0,one_group_unconditioned,[97]
+2026071203,-0.4,True,3102,current,1430,e28b6e9d40ff2f4e0077135e12f1b03f179ed5c11f25fd15faa73a563a383cb6,1430,False,True,1389,three_bin_terciles,"[98, 97, 98]"
+2026071203,-0.4,True,3102,first_expansion,3611,68f83277e4ae25f7c218a2b507d0f4c174aa8607628333a67ef31656fa8a44e5,3611,False,False,1565,three_bin_terciles,"[98, 99, 98]"
+2026071203,-0.4,True,3036,current,835,42c3fe78c6b131f9c6829ce3503a4e13626ef211b88ce017eb8333af3416eb9d,835,False,False,0,two_bin_lower_tercile,"[98, 97]"
+2026071203,-0.4,True,3036,first_expansion,835,42c3fe78c6b131f9c6829ce3503a4e13626ef211b88ce017eb8333af3416eb9d,835,False,False,0,two_bin_lower_tercile,"[98, 97]"
+2026071203,-0.4,True,2946,current,370,4b9042d8624745403932f2cd24d4cab82c1f43018a4ea5838db1cfc3b6fea636,370,False,False,0,two_bin_median,"[95, 98]"
+2026071203,-0.4,True,2946,first_expansion,368,10c9982546ad5f838b2ac489a90d875885ed18783b340ce743088c20074da20e,368,False,False,0,two_bin_median,"[95, 98]"
+2026071203,-0.4,True,2926,current,606,16ac7de726e2f2fc8d9b8aee441fd1cd34f606ceb8cf3d34bcb393c5efe62206,606,False,False,0,two_bin_upper_tercile,"[99, 98]"
+2026071203,-0.4,True,2926,first_expansion,595,2345278c870b7ecf9a3bf0b2601dbfbe2023d20b2b5e24b76379d8195602eaa6,595,False,False,0,two_bin_upper_tercile,"[99, 98]"
+2026071204,-0.4,True,1725,current,96,b2ef0bd09005bf56de2c11852870fa6f0b0be1bbe59661b14df42ad82360e53f,96,False,False,0,one_group_unconditioned,[97]
+2026071204,-0.4,True,1725,first_expansion,96,b2ef0bd09005bf56de2c11852870fa6f0b0be1bbe59661b14df42ad82360e53f,96,False,False,0,one_group_unconditioned,[97]
+2026071204,-0.4,True,3079,current,1591,7ed80f49ffa13d73d598107c2cdff78b81e34d54767cc59d291dcd37e501744f,1591,False,True,1095,three_bin_terciles,"[97, 99, 93]"
+2026071204,-0.4,True,3079,first_expansion,2698,d300f7831e6fed0a9de2813c5c58e4d76c3f46a2842504926aca669f4cc080f2,2698,False,False,1095,three_bin_terciles,"[97, 99, 93]"
+2026071204,-0.4,True,3079,current,692,f723187ebb6533ebdfa5b57d74afdb2e953e75b6b89da48e8f01a6b5af685530,692,False,False,0,two_bin_lower_tercile,"[97, 97]"
+2026071204,-0.4,True,3079,first_expansion,692,f723187ebb6533ebdfa5b57d74afdb2e953e75b6b89da48e8f01a6b5af685530,692,False,False,0,two_bin_lower_tercile,"[97, 97]"
+2026071204,-0.4,True,2646,current,366,5331266b5bfc3ac80af2d0832de47329dde4fd7546418e24aac0d1a34a0f4c88,366,False,False,0,two_bin_median,"[96, 98]"
+2026071204,-0.4,True,2646,first_expansion,366,38121234f094cd0dae9ac1f78befc6312e05b9a8c4240951ebb9c0a1c8ee9517,366,False,False,0,two_bin_median,"[96, 98]"
+2026071204,-0.4,True,3058,current,621,a467ddf333695f45c4af7b4b57627973e253686f0e2e820a4346b10608fe1faa,621,False,False,0,two_bin_upper_tercile,"[99, 93]"
+2026071204,-0.4,True,3058,first_expansion,616,c4d4fa75e213ed0f2a698226a404a77066cb84880836675a951afe3cc1243b77,616,False,False,0,two_bin_upper_tercile,"[99, 93]"
+2026071205,-0.4,True,1870,current,102,d59f3bc347bbd3018e5d4ed4b2594414f3e0fbd181a89823555b196455f00f52,102,False,False,0,one_group_unconditioned,[103]
+2026071205,-0.4,True,1870,first_expansion,102,d050eeeda798e31618d08e8c8c8e2c82504cb3b8cd2396c1cb7ad80951dd597a,102,False,False,0,one_group_unconditioned,[103]
+2026071205,-0.4,True,3027,current,1780,a6deac8e399a72a8f86c1bd235f36738e1ed48363bd31ce359e30ba5697490eb,1780,False,True,1214,three_bin_terciles,"[102, 99, 97]"
+2026071205,-0.4,True,3027,first_expansion,3508,a022d0658240db7cfa85b8fa19d99cf310132631d09dd5072ec1f7d7224abc29,3508,False,False,1388,three_bin_terciles,"[104, 99, 97]"
+2026071205,-0.4,True,2985,current,824,479df8ab2d10e298c8cbef73ed3f04f58485f163fe967452c25b8d6dc9d22d41,824,False,False,0,two_bin_lower_tercile,"[102, 99]"
+2026071205,-0.4,True,2985,first_expansion,854,a9c046883f276154994a1fbf7d668ff378e786f44703f7c34fda7c77ff08509e,854,False,False,0,two_bin_lower_tercile,"[104, 99]"
+2026071205,-0.4,True,2961,current,389,2a962e2f1156202a33f94183c1ccdc14df506066b6c50db00f510df7cca12e17,389,False,False,0,two_bin_median,"[100, 99]"
+2026071205,-0.4,True,2961,first_expansion,380,f08f3f91f71af75237d5d6ea82c9df355286a0b459d27f246a3eea70be250dc4,380,False,False,0,two_bin_median,"[99, 99]"
+2026071205,-0.4,True,3027,current,750,7d7ccdc3011e0e785ad1e4244fb24198912058ee87200447a5574682f50551de,750,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071205,-0.4,True,3027,first_expansion,750,7d7ccdc3011e0e785ad1e4244fb24198912058ee87200447a5574682f50551de,750,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071206,-0.4,True,1602,current,98,05e068bd1108d75579283afd09a01fcf475d0fcb40d417ac5acc579a3eef9d94,98,False,False,0,one_group_unconditioned,[99]
+2026071206,-0.4,True,1602,first_expansion,98,05e068bd1108d75579283afd09a01fcf475d0fcb40d417ac5acc579a3eef9d94,98,False,False,0,one_group_unconditioned,[99]
+2026071206,-0.4,True,3004,current,1495,73a4e0ea594bf7ab8051da180dec20d9db5f4557f3935929b1ae196e7c00bf07,1495,False,True,1303,three_bin_terciles,"[98, 99, 93]"
+2026071206,-0.4,True,3004,first_expansion,2607,9b8210a9ac24ec664e511c8a8bdaf0e1972566cc678b2c4a8c37b8f8eabc9f18,2607,False,False,1302,three_bin_terciles,"[97, 99, 93]"
+2026071206,-0.4,True,3003,current,768,931a24f6c265c188b32d1f3a32f1bfeac29b4e978930525ad55d95296c4f7375,768,False,False,0,two_bin_lower_tercile,"[98, 97]"
+2026071206,-0.4,True,3003,first_expansion,767,ecd84f8d722062f6d5c4587fe7eb7f1709084cbc6ebb83be0cc429e3014fc89c,767,False,False,0,two_bin_lower_tercile,"[97, 97]"
+2026071206,-0.4,True,2652,current,367,cc758d45bca3d3f352ea122cc957e1723f1a13e821f61eac7602258de64d6b6a,367,False,False,0,two_bin_median,"[97, 100]"
+2026071206,-0.4,True,2652,first_expansion,361,dcbccc90987acf5e4421522a94afbe6cc6ebd9a94d5d15699cae2a62590afc93,361,False,False,0,two_bin_median,"[97, 100]"
+2026071206,-0.4,True,3004,current,371,61146bc8d7247f9c39425ece57e6e17fbf7ab8812341375a0105f299343e0dcb,371,False,False,0,two_bin_upper_tercile,"[97, 93]"
+2026071206,-0.4,True,3004,first_expansion,371,9db149df554d2c48ea3bb39ba204e918139bfba8576d3a85d0ba1018246aa063,371,False,False,0,two_bin_upper_tercile,"[97, 93]"
+2026071207,-0.4,True,1792,current,102,8b5997d5bc8ad756bb5649163aab2b885ae7480ef16aee6020ed734374d89c8b,102,False,False,0,one_group_unconditioned,[103]
+2026071207,-0.4,True,1792,first_expansion,102,fee42b26e221e1d50f46799ba7cf5a71b8df1c5f67d553d88e115968dc5115ee,102,False,False,0,one_group_unconditioned,[103]
+2026071207,-0.4,True,3104,current,1376,294beb9e861ccdb931e3a9abee9a097496d0663c665607a8c620169d7895e2df,1376,False,True,1370,three_bin_terciles,"[101, 99, 95]"
+2026071207,-0.4,True,3104,first_expansion,3245,9cdb2b1f2463febbcd934869c16dfd585a4c3f0c69546a7b29a98a2aba3e77fb,3245,False,False,1541,three_bin_terciles,"[100, 101, 95]"
+2026071207,-0.4,True,3077,current,848,78524e440608ade9347ef1fbfa26bedfa00f12723fb62ffb777380401a2dec2a,848,False,False,0,two_bin_lower_tercile,"[101, 97]"
+2026071207,-0.4,True,3077,first_expansion,844,01b596a36b7bc96aba329db43c00d1a82cc76327180e0544beb1d1b7670eec4b,844,False,False,0,two_bin_lower_tercile,"[100, 97]"
+2026071207,-0.4,True,3068,current,355,b5dbde74a642cec5e93e2deededd2aad61a2a45d0c3445cc3c8382dbe54a961c,355,False,False,0,two_bin_median,"[97, 97]"
+2026071207,-0.4,True,3068,first_expansion,352,b47139f9ed7d7f16d5d02574cd8e13aa307ada2cab17311809ce7a26074f8142,352,False,False,0,two_bin_median,"[97, 97]"
+2026071207,-0.4,True,3014,current,452,50c47307f7040d61f19f3dd4db8b9164800a99bb39e7613993521cec48c8c67d,452,False,False,0,two_bin_upper_tercile,"[97, 95]"
+2026071207,-0.4,True,3014,first_expansion,452,cc5c34ccd848e8db1dc64d70069334425748e3d45c16171e73ec3dc67d4e1d0d,452,False,False,0,two_bin_upper_tercile,"[97, 95]"
+2026071208,-0.4,True,1709,current,96,4544d928de245d5573daef57c3e6e5b326c9de5ac3f0a547d511614825285f21,96,False,False,0,one_group_unconditioned,[97]
+2026071208,-0.4,True,1709,first_expansion,96,4544d928de245d5573daef57c3e6e5b326c9de5ac3f0a547d511614825285f21,96,False,False,0,one_group_unconditioned,[97]
+2026071208,-0.4,True,3094,current,1375,d1cba527fe2936fa04e4d6c8f8389bee49f09c5e36b15e93583b5f82bb8327a7,1375,False,True,1028,three_bin_terciles,"[96, 99, 97]"
+2026071208,-0.4,True,3094,first_expansion,2715,519e9407689997619db0311a02194d2a9e2ed157ba67095835f9216dc54fcd8f,2715,False,False,1203,three_bin_terciles,"[98, 98, 97]"
+2026071208,-0.4,True,3094,current,506,c1947ac9a22d657b6940fcf3ec48628f73e45282c90d1089e0d7c368dccd84d0,506,False,False,0,two_bin_lower_tercile,"[96, 97]"
+2026071208,-0.4,True,3094,first_expansion,536,4535cf6e64d35b5df1ff43658575223fa9d1c59e0150fd5a1228fab91d20d1bb,536,False,False,0,two_bin_lower_tercile,"[98, 97]"
+2026071208,-0.4,True,2593,current,356,19064b36a78f68f1cdd21aecb7e7c1afcb70feb20ff5de07da06a022a594224e,356,False,False,0,two_bin_median,"[96, 98]"
+2026071208,-0.4,True,2593,first_expansion,352,b917eb98e7544d957672aa28291b1a5dae31341b11fc070149853bcb899a44d3,352,False,False,0,two_bin_median,"[96, 98]"
+2026071208,-0.4,True,3034,current,409,51b3d7c463739938697d39ec5e06abed6c499e243e9d7fd6e7a36f3940c29945,409,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071208,-0.4,True,3034,first_expansion,409,4ccfef55fee620c603f12b1fe1ba7bef39ca66fe4765401c1f75ba890133df38,409,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071209,-0.4,True,1743,current,98,1c6e5e5f4875f42289005f80ac61b161c638d9ba075093868412bff28721b78d,98,False,False,0,one_group_unconditioned,[99]
+2026071209,-0.4,True,1743,first_expansion,98,1c6e5e5f4875f42289005f80ac61b161c638d9ba075093868412bff28721b78d,98,False,False,0,one_group_unconditioned,[99]
+2026071209,-0.4,True,3045,current,2000,49084ad5aa40b77b17069a3b05cec1012100de6bee456fc7a71520d9ea312c99,2199,True,False,843,three_bin_terciles,"[97, 99, 95]"
+2026071209,-0.4,True,3045,first_expansion,2273,463ed39e0bdbc36da72961be366999f8b831b9636fe1cdad8a4886d2755bb256,2273,False,False,843,three_bin_terciles,"[97, 99, 95]"
+2026071209,-0.4,True,3039,current,813,094179125652f5d5401fe80b7c6f882615363a473b10393a4f8f32f97084f850,813,False,False,0,two_bin_lower_tercile,"[97, 97]"
+2026071209,-0.4,True,3039,first_expansion,809,f1bb457a54c785adcb37ebe582e2e599f6cf80704ccadcf30d58de0883f2e942,809,False,False,0,two_bin_lower_tercile,"[97, 97]"
+2026071209,-0.4,True,2925,current,350,0c40ec6564df45aaf5567704b0a867d9147af0e0767b3d46bd30d3e3042f6a03,350,False,False,0,two_bin_median,"[97, 99]"
+2026071209,-0.4,True,2925,first_expansion,346,807fb5df40c043509492a112e2404cda9ec5da43c4d770a1674249fac15c2287,346,False,False,0,two_bin_median,"[97, 99]"
+2026071209,-0.4,True,3045,current,406,1ebad7393db4064c2f22fc88db73c3743262af3b8ebcfd42b1533bdddd2405d2,406,False,False,0,two_bin_upper_tercile,"[99, 95]"
+2026071209,-0.4,True,3045,first_expansion,408,b04b83c79540218f203e4945f1360356d97b42790486a00d7a1d1766258bdac2,408,False,False,0,two_bin_upper_tercile,"[99, 95]"
+2026071210,-0.4,True,1617,current,98,dc7541c16f2fe294f51c8e5c99e4c0464dceb17fa7c22814f3a4fcf1bc814ee6,98,False,False,0,one_group_unconditioned,[99]
+2026071210,-0.4,True,1617,first_expansion,98,dc7541c16f2fe294f51c8e5c99e4c0464dceb17fa7c22814f3a4fcf1bc814ee6,98,False,False,0,one_group_unconditioned,[99]
+2026071210,-0.4,True,3027,current,1658,e72e4257b53d0f12132e5b9531b95e71261ffe71fe122e1bccfa4f23474e8607,1658,False,True,1366,three_bin_terciles,"[101, 99, 97]"
+2026071210,-0.4,True,3027,first_expansion,4000,d3334a1cab671f576e7437e4ee07989cea61ec56a635b5920a0925ffe246b0cc,4274,True,False,1542,three_bin_terciles,"[101, 99, 97]"
+2026071210,-0.4,True,3013,current,805,653a9de5c1b735ff53f5341ffc3af884895bfa3ea5289d34014e6f25863ae957,805,False,False,0,two_bin_lower_tercile,"[101, 97]"
+2026071210,-0.4,True,3013,first_expansion,805,55788e4f18b997598c43c5eb23cf6842b2dcbc93d46b8ede8746e320f09231c1,805,False,False,0,two_bin_lower_tercile,"[101, 97]"
+2026071210,-0.4,True,3016,current,362,f444aef34c802d80861ddb7b62f26203015d1d821747898d6932d2af1bccb189,362,False,False,0,two_bin_median,"[99, 95]"
+2026071210,-0.4,True,3016,first_expansion,354,e20a0436bec0c7bf9b543b139cd229352ed2fd487500acff43e0ad30babc49ce,354,False,False,0,two_bin_median,"[99, 95]"
+2026071210,-0.4,True,3027,current,535,c6ca3d082576a541115862d7366586e2ca779a758f3a87e80f2b6a3883ca5171,535,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071210,-0.4,True,3027,first_expansion,535,c6ca3d082576a541115862d7366586e2ca779a758f3a87e80f2b6a3883ca5171,535,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071201,0.0,True,1718,current,98,db71b2648e2cc5c5d3949688d48b5550dc71fc8052d579983733cfd2858e5d88,98,False,False,0,one_group_unconditioned,[99]
+2026071201,0.0,True,1718,first_expansion,98,db71b2648e2cc5c5d3949688d48b5550dc71fc8052d579983733cfd2858e5d88,98,False,False,0,one_group_unconditioned,[99]
+2026071201,0.0,True,3039,current,1418,9ad9354d9284554d2b3bf41479ac7d3d4afc09d791cf32fca18224063d0cde8d,1418,False,True,1518,three_bin_terciles,"[95, 101, 97]"
+2026071201,0.0,True,3039,first_expansion,3271,ba0f43639bad4a8b96908a4a8cfd080fcdfb341b56c354c927c5c903c0999755,3271,False,False,1514,three_bin_terciles,"[95, 100, 97]"
+2026071201,0.0,True,3039,current,844,c092b9416cc72f297e51b495e61b7d7fc2667fbfd14b4f9bdb58addddfb99b46,844,False,False,0,two_bin_lower_tercile,"[95, 97]"
+2026071201,0.0,True,3039,first_expansion,846,bc12102af4b21cee0943ef0d461fd0e7251b0ab72657eec366970249f63a1f73,846,False,False,0,two_bin_lower_tercile,"[95, 99]"
+2026071201,0.0,True,3003,current,369,f4834ac95319ea699f528c4f2c0f0584b254b7df39ae9f4a2729c413fcc67436,369,False,False,0,two_bin_median,"[91, 96]"
+2026071201,0.0,True,3003,first_expansion,369,b407313bfaa61246b3f41dba3f804c15f049282163d3d8835a370f6d3f1150e7,369,False,False,0,two_bin_median,"[91, 96]"
+2026071201,0.0,True,3010,current,386,240640c4853efa12b04001b4c7fe4dc247ec71790470d1a77e85af38f1671d71,386,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071201,0.0,True,3010,first_expansion,378,453ee929b274826c75fd6c6a307196bfbbd1449f6e23bb0c85035787a672acf9,378,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071202,0.0,True,1806,current,101,65dc468c3f20949ea63490052d132327b44f31da3e5be0c441290fc3c8b51424,101,False,False,0,one_group_unconditioned,[102]
+2026071202,0.0,True,1806,first_expansion,101,6695ab6e79fe2afd553575a840415c5ea24cac8d7574957933c1d6958b627566,101,False,False,0,one_group_unconditioned,[102]
+2026071202,0.0,True,3073,current,2000,4c15c900b161b5c7e710957139c30cd770a2f300ab2242ac224b77a66b4c389a,2421,True,True,1521,three_bin_terciles,"[99, 99, 97]"
+2026071202,0.0,True,3073,first_expansion,4000,0587c5edaaf645ef6e7d100af30c9516e61aac86a210494a5a8e53dbe357a9fb,7483,True,False,1699,three_bin_terciles,"[99, 101, 97]"
+2026071202,0.0,True,2998,current,1333,b7f8fbacc5212ade52923c51a727318820e48d8e418cdc773d764a275817bcd2,1333,False,False,0,two_bin_lower_tercile,"[99, 93]"
+2026071202,0.0,True,2998,first_expansion,1333,929855d9db5022c9327a4b63ab367eddb2c9bee65f6f9a269dd6140b71935d47,1333,False,False,0,two_bin_lower_tercile,"[99, 93]"
+2026071202,0.0,True,2993,current,803,6739e49455feef0b877f3b8313c8e6c420df87b9b2031607f717329dfc9f87dc,803,False,False,0,two_bin_median,"[97, 97]"
+2026071202,0.0,True,2993,first_expansion,796,a519f8c63bbd777e8d8cf7d0dc959de8593a7898d3cc95772508d81e2cdaae19,796,False,False,0,two_bin_median,"[97, 97]"
+2026071202,0.0,True,3073,current,377,5ea315ecdde835b45afb72fb11ee76edb950cc340707d68252481bc37e9f69d4,377,False,False,0,two_bin_upper_tercile,"[98, 97]"
+2026071202,0.0,True,3073,first_expansion,380,e2ebf75ad0d3d62636a5157ec7cdbda801186930a75ffae2b300aa984b5e25d4,380,False,False,0,two_bin_upper_tercile,"[98, 97]"
+2026071203,0.0,True,1855,current,105,bc6a3597d2a008b7d7e08783db62b0bd0a2e6de7808857134e6c133402306993,105,False,False,0,one_group_unconditioned,[106]
+2026071203,0.0,True,1855,first_expansion,105,f23c22fabb539c55e00989fabba207afc706768f834fd9df4a6aea372fd7ec47,105,False,False,0,one_group_unconditioned,[106]
+2026071203,0.0,True,3017,current,1349,6e64b62eebe777c130e162af17bb0e621c125adb811dfc341c888ece07e79e06,1349,False,True,3638,three_bin_terciles,"[97, 101, 95]"
+2026071203,0.0,True,3017,first_expansion,2546,11ebd72ff4b558c64e946b53fe56af41cd9226af7f13de04b67ac0b5a35b94e3,2546,False,True,3636,three_bin_terciles,"[97, 100, 95]"
+2026071203,0.0,True,2961,current,1028,d3f2bf7f4e6facb6460057cd92c2271ab451ea6437992dd271c05cb53958a039,1028,False,False,0,two_bin_lower_tercile,"[97, 101]"
+2026071203,0.0,True,2961,first_expansion,1028,e25b97d74494e63441758e5bcd10a31c3752984f93198adfeda560e277032ca7,1028,False,False,0,two_bin_lower_tercile,"[97, 101]"
+2026071203,0.0,True,2970,current,453,3d122d6ddd9ae585abd304c014ecf8dbd934e6f50ba4c24fd750511745646344,453,False,False,0,two_bin_median,"[95, 98]"
+2026071203,0.0,True,2970,first_expansion,453,3d122d6ddd9ae585abd304c014ecf8dbd934e6f50ba4c24fd750511745646344,453,False,False,0,two_bin_median,"[95, 98]"
+2026071203,0.0,True,3017,current,383,988da6bcd6e66f49b944683b484740f810a18121e5b1cdbfca28de9a21e2a80e,383,False,False,0,two_bin_upper_tercile,"[99, 95]"
+2026071203,0.0,True,3017,first_expansion,383,988da6bcd6e66f49b944683b484740f810a18121e5b1cdbfca28de9a21e2a80e,383,False,False,0,two_bin_upper_tercile,"[99, 95]"
+2026071204,0.0,True,1759,current,100,371f44725ef61608e68d0343b1d1af40fdc090e8be477283600edaee94c7cbdd,100,False,False,0,one_group_unconditioned,[101]
+2026071204,0.0,True,1759,first_expansion,100,371f44725ef61608e68d0343b1d1af40fdc090e8be477283600edaee94c7cbdd,100,False,False,0,one_group_unconditioned,[101]
+2026071204,0.0,True,3076,current,1786,049a2c61c64a406c42d84d3fe4e26524a74d5c76fc18ced78ca26b90eda85f42,1786,False,True,1671,three_bin_terciles,"[97, 99, 96]"
+2026071204,0.0,True,3076,first_expansion,4000,c2c7a4af7a155aa3aa892e90331e76709669147930b8084307f1814f62c89ba9,4414,True,False,1665,three_bin_terciles,"[96, 99, 96]"
+2026071204,0.0,True,2992,current,816,cbfeb28db9821c30b89658954e40e12edde4a62ac674972692f7150f204e7e09,816,False,False,0,two_bin_lower_tercile,"[97, 99]"
+2026071204,0.0,True,2992,first_expansion,815,b9018b0d78eb1f45f412611600a23ec0b1f723d26a01479e299a399992d05194,815,False,False,0,two_bin_lower_tercile,"[96, 99]"
+2026071204,0.0,True,2947,current,516,c18865a0d2e21e578b64ff190e13997ea0972addba0f85507279556be65f53da,516,False,False,0,two_bin_median,"[97, 99]"
+2026071204,0.0,True,2947,first_expansion,497,b73cdf1a01ba5e23fce5968bfdd048379abc9eab99c17d8eed566aa674cac2f0,497,False,False,0,two_bin_median,"[97, 99]"
+2026071204,0.0,True,3028,current,389,d55ec216bbeb2d1a0f20133c19a08ddaffbc7a174f51f529f1b5677ab6b267c3,389,False,False,0,two_bin_upper_tercile,"[99, 96]"
+2026071204,0.0,True,3028,first_expansion,389,2c210093835233536521483bc505ab6aaaf0ea8169d9dbf14d130f6a4da01854,389,False,False,0,two_bin_upper_tercile,"[99, 96]"
+2026071205,0.0,True,1956,current,103,60cf5728a603fcd5adc8faeb5676dc664f03a3b0f64c9b08d42bbeb98d48f418,103,False,False,0,one_group_unconditioned,[104]
+2026071205,0.0,True,1956,first_expansion,103,576e7d355ac062214776d3504fa71d5d20c09ea5d13a933b813a9225846a70c7,103,False,False,0,one_group_unconditioned,[104]
+2026071205,0.0,True,3070,current,1741,74b669ee2197ded3de2dabaaccfac3fd33c3c2a906fca5e9e0cf7b38de1fe940,1741,False,True,2860,three_bin_terciles,"[99, 101, 97]"
+2026071205,0.0,True,3070,first_expansion,3326,bc80905f03616b35fd691faf87f4f1007f690c05358501ff5e84ecf02e2e71fd,3326,False,True,2859,three_bin_terciles,"[99, 101, 97]"
+2026071205,0.0,True,3007,current,1298,2a3576575403cbcb06a15e25689fd81b16c345c27769c85e54068ff04f0989bb,1298,False,False,0,two_bin_lower_tercile,"[99, 95]"
+2026071205,0.0,True,3007,first_expansion,1296,f83a4ae9c4915ece331ef013032fd0b352687e29eecbc3487f0cfef15e678d1d,1296,False,False,0,two_bin_lower_tercile,"[99, 95]"
+2026071205,0.0,True,2993,current,675,700291e652cc8dfeda101e67080b6e762f5c6668b1287d5562fb41ef4db36e05,675,False,False,0,two_bin_median,"[97, 99]"
+2026071205,0.0,True,2993,first_expansion,675,700291e652cc8dfeda101e67080b6e762f5c6668b1287d5562fb41ef4db36e05,675,False,False,0,two_bin_median,"[97, 99]"
+2026071205,0.0,True,3070,current,383,82ffa51e2f47c49d2ac26db5999ac6b57a92eac32ca5f669598680526b9b9764,383,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071205,0.0,True,3070,first_expansion,379,3221e49efa43d6f141cc915f8b10e2a666d92e789a5d6b626873078cd977a7af,379,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071206,0.0,True,1743,current,96,dbc4521c599aa458cc5e5652174f1b6e9572ef56044f01da3706e2773bec7835,96,False,False,0,one_group_unconditioned,[97]
+2026071206,0.0,True,1743,first_expansion,96,dbc4521c599aa458cc5e5652174f1b6e9572ef56044f01da3706e2773bec7835,96,False,False,0,one_group_unconditioned,[97]
+2026071206,0.0,True,3041,current,1939,6b3af6ef3c81a84073df68ff609ee0351aefbbc8c87ae560beb5ebdb34aa2d8d,1939,False,True,1517,three_bin_terciles,"[99, 97, 97]"
+2026071206,0.0,True,3041,first_expansion,4000,f7426b60453ae813d84c357b2c0f8810ebd510fe44350c930777d76961ca0e90,5784,True,False,1699,three_bin_terciles,"[97, 99, 97]"
+2026071206,0.0,True,3017,current,1124,cacd38254d65df1f89ca99e4421654027f9389b03b1503e8a53bdf8680c6d438,1124,False,False,0,two_bin_lower_tercile,"[99, 99]"
+2026071206,0.0,True,3017,first_expansion,1122,874db612961a79d6f99c6dbfa085413a4a42c7f282430918019bb9222bf350c6,1122,False,False,0,two_bin_lower_tercile,"[97, 99]"
+2026071206,0.0,True,2991,current,513,96d08a41b1ad54865bb3ca22ceb7e651f25aaee5f7a4c32b1b8854fdefe6b047,513,False,False,0,two_bin_median,"[97, 97]"
+2026071206,0.0,True,2991,first_expansion,508,b9d61c36dab6dd105c30c5eb5ad2fb4a86e6e1b0ce4af20ee28e1d8de2767a88,508,False,False,0,two_bin_median,"[97, 97]"
+2026071206,0.0,True,3041,current,339,e0fbb99eb6ae21be9361bcc0947e9aed6947121200f62ea18528869383def42d,339,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071206,0.0,True,3041,first_expansion,338,143917cb0000d3b0d3bdb8b4a86affe0afe8579331d511769ba92634d0581737,338,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071207,0.0,True,1804,current,102,526f673fb91b0c25213922d360d775cf38af6ef7a241edfa4a86eaead921cd85,102,False,False,0,one_group_unconditioned,[103]
+2026071207,0.0,True,1804,first_expansion,102,a3789c9def709294add93ae3461976cff00e11a8b87ec71e422ecef838bbaa90,102,False,False,0,one_group_unconditioned,[103]
+2026071207,0.0,True,3063,current,1941,2a4ae8e6f97b943df3b142a46d67b3bd9494c071ac2a155437786ed1d8d0d45a,1941,False,True,2007,three_bin_terciles,"[99, 105, 97]"
+2026071207,0.0,True,3063,first_expansion,3644,56ec3230cd986b6e0833b55e59aa6944c4ad70ca64356f49de141a7faceb99e9,3644,False,True,2007,three_bin_terciles,"[99, 105, 97]"
+2026071207,0.0,True,3016,current,1057,a53f1d4ff6cbcf99570d2ecc166eeef82511072c578ceaa591eeac5b815ae63d,1057,False,False,0,two_bin_lower_tercile,"[99, 97]"
+2026071207,0.0,True,3016,first_expansion,1059,05355eaf8f1dda7ffa002491dbe7ee8e376594d8bb61455aa7d09940d9391d10,1059,False,False,0,two_bin_lower_tercile,"[99, 99]"
+2026071207,0.0,True,2987,current,706,b4ddda4e5bc91ea85bc1e0fdd132f9fa9834d870273ac92410cbcf2324ead964,706,False,False,0,two_bin_median,"[97, 97]"
+2026071207,0.0,True,2987,first_expansion,706,b4ddda4e5bc91ea85bc1e0fdd132f9fa9834d870273ac92410cbcf2324ead964,706,False,False,0,two_bin_median,"[97, 97]"
+2026071207,0.0,True,3063,current,348,c304c4ef9454690d5b7738e953e472077beebbc00f0bc5970acce7ff04220524,348,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071207,0.0,True,3063,first_expansion,348,f506bbe4783cc7b50c9c6617f3344cec62f30cf5f27d249b1077bae9d8787847,348,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071208,0.0,True,1662,current,98,245ce9a1c84022df3252cce10ccc0ac35652d375309f82b87d48595944dad4ec,98,False,False,0,one_group_unconditioned,[99]
+2026071208,0.0,True,1662,first_expansion,98,245ce9a1c84022df3252cce10ccc0ac35652d375309f82b87d48595944dad4ec,98,False,False,0,one_group_unconditioned,[99]
+2026071208,0.0,True,3031,current,1416,7bce27a79a88fb49a8b608e8485e8ad6494644b351eb8734e268ac3ce46a20e0,1416,False,True,1748,three_bin_terciles,"[95, 99, 97]"
+2026071208,0.0,True,3031,first_expansion,2261,23886fca19d16c1233c3e307f758ff70c9238280e94be23b2ab0f606d6a770d8,2261,False,True,1921,three_bin_terciles,"[96, 99, 97]"
+2026071208,0.0,True,3031,current,764,2d46ffb2edbdd2aeb542e5793bc0823d30f5d39c479eecdd42940b758155e4a5,764,False,False,0,two_bin_lower_tercile,"[95, 93]"
+2026071208,0.0,True,3031,first_expansion,765,b32eb8357f0bc3f34bc21811863ddf684a85259ca2df6867e0780cfa374360fa,765,False,False,0,two_bin_lower_tercile,"[96, 93]"
+2026071208,0.0,True,3035,current,338,5e4b408e8ede2b443f0a5db160904cba11ce4949b95c47ad793e0ae0fe03c214,338,False,False,0,two_bin_median,"[93, 99]"
+2026071208,0.0,True,3035,first_expansion,338,664af0b10fbf7e9eeacacd4d7acbf77d9a008845eebc3fb078260797cd55fe7e,338,False,False,0,two_bin_median,"[93, 99]"
+2026071208,0.0,True,2791,current,340,02719b7377d2bcabb8584ff345bce4d876daa327c92d355338d85bed239b55f5,340,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071208,0.0,True,2791,first_expansion,334,1050f44b79271f7f6cff4bd30d86a322627ebd037caa6682c4947d3425251838,334,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071209,0.0,True,1882,current,102,13547394382ba7f2f260dd942f93ac49782ee8d200d83fff773bc35c77c37df9,102,False,False,0,one_group_unconditioned,[103]
+2026071209,0.0,True,1882,first_expansion,102,eaae46910a6002bb4f03b00f639171960408301fa7ac91f0b2bd2fc00d3426f4,102,False,False,0,one_group_unconditioned,[103]
+2026071209,0.0,True,3039,current,1550,22b7b101557b975fff915469fc49aa8d5bbd3132b1b4088852b9527f0f2e699b,1550,False,True,3178,three_bin_terciles,"[99, 99, 93]"
+2026071209,0.0,True,3039,first_expansion,3577,f89c7cf7d0574460b4cb342d11c14fbec102560150e9d665d8976f8f838f607f,3577,False,True,3360,three_bin_terciles,"[99, 101, 93]"
+2026071209,0.0,True,2999,current,1392,1e05aa77d174f81a571dece6c90e0a3024fcec2d220183854d71bbe622451936,1392,False,False,0,two_bin_lower_tercile,"[99, 99]"
+2026071209,0.0,True,2999,first_expansion,1392,180b5f2e9d4623ea21789d6de06e7b805310e2c76e4397d7625988b62550cf5f,1392,False,False,0,two_bin_lower_tercile,"[99, 99]"
+2026071209,0.0,True,2940,current,801,f50d8ddd351a9946b2d8c7654161c8de9d6d08dc404aa9f13a40a2fe2677c9ab,801,False,False,0,two_bin_median,"[98, 97]"
+2026071209,0.0,True,2940,first_expansion,801,f50d8ddd351a9946b2d8c7654161c8de9d6d08dc404aa9f13a40a2fe2677c9ab,801,False,False,0,two_bin_median,"[98, 97]"
+2026071209,0.0,True,2901,current,396,55b5fdc49ff462f43a6388bd7e1267c16dacacd19469f885572270429d9e9957,396,False,False,0,two_bin_upper_tercile,"[99, 93]"
+2026071209,0.0,True,2901,first_expansion,396,6d3c8db67bada3d299c82ccb2d68af026358f33d0b1b5e47e40d2d4d22626b5c,396,False,False,0,two_bin_upper_tercile,"[99, 93]"
+2026071210,0.0,True,1761,current,100,b2922a7b6bcb5d94bbd24c0371dd70b47ab5b86641320020cdd30ec6df09a260,100,False,False,0,one_group_unconditioned,[101]
+2026071210,0.0,True,1761,first_expansion,100,b2922a7b6bcb5d94bbd24c0371dd70b47ab5b86641320020cdd30ec6df09a260,100,False,False,0,one_group_unconditioned,[101]
+2026071210,0.0,True,3011,current,1467,d6b85c858654f333390c1975f0c49ebce03e8369ce5c3f8dc7a03b39477c88ee,1467,False,True,3106,three_bin_terciles,"[99, 97, 99]"
+2026071210,0.0,True,3011,first_expansion,3092,46bfe3ff2a51f8805f984013348fe5c88a36106a5b488b9002fd803fec4738c5,3092,False,True,3285,three_bin_terciles,"[99, 98, 99]"
+2026071210,0.0,True,3000,current,921,d979827a2250157d9912bcf26f1202969a08072a1816bbca6490529530497898,921,False,False,0,two_bin_lower_tercile,"[99, 99]"
+2026071210,0.0,True,3000,first_expansion,921,e326a474b168cfb82583d42f79a1ca5af35e333ef8b9ea55f363ca2975968228,921,False,False,0,two_bin_lower_tercile,"[99, 99]"
+2026071210,0.0,True,3007,current,481,f72c26054d985baf2053b924ef3c3919be866afaa1664018795f53372e96b92c,481,False,False,0,two_bin_median,"[97, 99]"
+2026071210,0.0,True,3007,first_expansion,481,f72c26054d985baf2053b924ef3c3919be866afaa1664018795f53372e96b92c,481,False,False,0,two_bin_median,"[97, 99]"
+2026071210,0.0,True,2953,current,500,30dbe14a2fa62431e1d3e5ac6235024cd577e8c9e6b4dbfe1512a3f5401a78bc,500,False,False,0,two_bin_upper_tercile,"[98, 99]"
+2026071210,0.0,True,2953,first_expansion,496,75b9a9cbf01daa9c93cd7d8e8f4a4be1efa54f68c44bc134185fbeaee4b1adcc,496,False,False,0,two_bin_upper_tercile,"[98, 99]"
+2026071201,0.4,True,1822,current,98,abdb5751d2075f30a6f44f1ae6d19527216dc0a2b993b800b29e4ca7644087c9,98,False,False,0,one_group_unconditioned,[99]
+2026071201,0.4,True,1822,first_expansion,98,9dbf1ac2968d0a8a7ef05635c91863992e452041b9e93a59e91cb087cef913e3,98,False,False,0,one_group_unconditioned,[99]
+2026071201,0.4,True,3085,current,1264,53d408a943104fbb284342dbb57dedf5ef5b609e770c2a1034a159bed1e1dc41,1264,False,True,6785,three_bin_terciles,"[91, 97, 97]"
+2026071201,0.4,True,3085,first_expansion,2505,f965411ccf4a7d32ae64ab233350d63883ced066552caf1604c3bb0f0bc5eaa1,2505,False,True,6784,three_bin_terciles,"[91, 97, 97]"
+2026071201,0.4,True,2978,current,1356,2c27a8600fa2babff992b732bb421bd7b25ea24590e72db9980d6d0cd592d634,1356,False,False,0,two_bin_lower_tercile,"[91, 99]"
+2026071201,0.4,True,2978,first_expansion,1356,cf1b16e37032d877dfff10a9c7444bed8d062991aaac679e20b496aef851d7c5,1356,False,False,0,two_bin_lower_tercile,"[91, 99]"
+2026071201,0.4,True,2991,current,849,565c0c04abe28a6396d5f0fc7f3c5912b909fa508bedd7df4983f0d3dae242dc,849,False,False,0,two_bin_median,"[99, 95]"
+2026071201,0.4,True,2991,first_expansion,849,dee52319720fbf1da71ca199613cc528fb2d644140abcbd367875b042498737d,849,False,False,0,two_bin_median,"[99, 95]"
+2026071201,0.4,True,3000,current,380,b5d79da9c5d8c568c1f30f73c64f721b638c303d9f666b934fd008d52ff17e92,380,False,False,0,two_bin_upper_tercile,"[95, 97]"
+2026071201,0.4,True,3000,first_expansion,383,709df2a7f41c209a6c64ce63a12977dedc24e54d1acd049a5a96c2cd1abde8f4,383,False,False,0,two_bin_upper_tercile,"[95, 97]"
+2026071202,0.4,True,1905,current,102,8d6e28586493c41d3aa4e8049cb8ab19ced744098241deb94a11e85fb69ed560,102,False,False,0,one_group_unconditioned,[103]
+2026071202,0.4,True,1905,first_expansion,102,c4dd41498e5c968a7233bc90db6cb05c7bf97b2b5658e1eb75a8f853a8b0aa46,102,False,False,0,one_group_unconditioned,[103]
+2026071202,0.4,True,2952,current,1290,7f105e6219b3e954e8d71249e3e97b2d13764647c51120d765e361d2d70674b0,1290,False,True,5119,three_bin_terciles,"[90, 99, 97]"
+2026071202,0.4,True,2952,first_expansion,2566,4a31facd45fd307dffe49db72e7394ca6bdaf3b37127e31d60c5ed3304fc2170,2566,False,True,5118,three_bin_terciles,"[90, 98, 97]"
+2026071202,0.4,True,2952,current,1289,be94972c0376768538f2209e44536dae28a0e92dde63156b4a64e6ebffa595f8,1289,False,False,0,two_bin_lower_tercile,"[90, 99]"
+2026071202,0.4,True,2952,first_expansion,1289,be94972c0376768538f2209e44536dae28a0e92dde63156b4a64e6ebffa595f8,1289,False,False,0,two_bin_lower_tercile,"[90, 99]"
+2026071202,0.4,True,2966,current,925,b6a3bb6836491e648e11366e9e0108dd7466a230371285e5b3bddb5a0fbfc251,925,False,False,0,two_bin_median,"[93, 99]"
+2026071202,0.4,True,2966,first_expansion,922,3eeab90d5576e5ad94cbbb46940de7e74a78048c4ebab41c0341ad3cd0b4bfc6,922,False,False,0,two_bin_median,"[93, 99]"
+2026071202,0.4,True,2225,current,362,d01a7e949ada6a4429c646c66c238ee8b2bab0e179ae66d566918ebbd677cb67,362,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071202,0.4,True,2225,first_expansion,362,7524a29b95953518e76510c984938cc267b025fe9bd546617e8b24563ce786a8,362,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071203,0.4,True,1848,current,101,3fcf9a688843a34ad0e669a9ce15053bf34518dbbf658c692810c4b86aa6fb3f,101,False,False,0,one_group_unconditioned,[102]
+2026071203,0.4,True,1848,first_expansion,101,78800a6f40350756e15819c5617007e34016b40d0e990ea7a6b04f5eae8ca451,101,False,False,0,one_group_unconditioned,[102]
+2026071203,0.4,True,3018,current,1243,e29b3406b2b0fcb1c849c68f3f055758876bc8d4264a76de47e7370ccae09b84,1243,False,True,6991,three_bin_terciles,"[93, 99, 97]"
+2026071203,0.4,True,3018,first_expansion,2619,5a2041b92f24477dfc718544f107303eea17d01e4985ee7f47f8f286ef249cf7,2619,False,True,7164,three_bin_terciles,"[93, 100, 97]"
+2026071203,0.4,True,2982,current,1402,feae171a7df857ea92befabfc46bf7d1ab45053123207d0ce267941cba49cdd1,1402,False,False,0,two_bin_lower_tercile,"[93, 99]"
+2026071203,0.4,True,2982,first_expansion,1402,c7e118fcc0324f61e1192e06a4147122d9a513e450a78d9de302c26a4b97d9e0,1402,False,False,0,two_bin_lower_tercile,"[93, 99]"
+2026071203,0.4,True,3011,current,841,cf77e0c03adae756ac5e4f78c57b7c494c3f004777dc9c1849d0d66cfd75d07c,841,False,False,0,two_bin_median,"[102, 99]"
+2026071203,0.4,True,3011,first_expansion,838,f36c3f898656a2b1da2c71b8ad73c514d9c0ffdd79ecd2a003f138b9611d8986,838,False,False,0,two_bin_median,"[101, 99]"
+2026071203,0.4,True,2970,current,386,2fcb63bdec497e5c12ef28e521df0f6aa631cf85c29dec95eb637b0fb7e34198,386,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071203,0.4,True,2970,first_expansion,383,1b0a2d55879a687eebb61098f7938d9fcb97ef6a3c6d138fb23ea012b4f592ae,383,False,False,0,two_bin_upper_tercile,"[98, 97]"
+2026071204,0.4,True,1906,current,102,290bd819675ecc8247f776aa1019c08e856c360794bb633ca98f3ded4538a924,102,False,False,0,one_group_unconditioned,[103]
+2026071204,0.4,True,1906,first_expansion,102,ec4c2022872400a5c62650de91b758085387ae38321af18ed09bfd6b400107d7,102,False,False,0,one_group_unconditioned,[103]
+2026071204,0.4,True,3075,current,2000,6e97321ce150b3e5971851bebdd61e9c898d89ec9b46c84d6073c8e724a4a3d1,2341,True,True,1494,three_bin_terciles,"[97, 97, 95]"
+2026071204,0.4,True,3075,first_expansion,4000,6c44d42d34846a7b60d2c01ff6881aefa109d08f6ba0b69e5069ee064ddb37b1,6145,True,False,1494,three_bin_terciles,"[97, 97, 95]"
+2026071204,0.4,True,3015,current,1372,fe7bacf209273e80ed05543efa2df303357abf8da41d8101afec215ccaa2c1ba,1372,False,False,0,two_bin_lower_tercile,"[97, 101]"
+2026071204,0.4,True,3015,first_expansion,1372,4d74123ea6bd8f6a4bb74528ba7c4518e064755922cff5e7de1086339a1469dc,1372,False,False,0,two_bin_lower_tercile,"[97, 101]"
+2026071204,0.4,True,3013,current,765,182255a9d5c170080f5e847833aa38d8332718466934e17960692423c43b8780,765,False,False,0,two_bin_median,"[100, 100]"
+2026071204,0.4,True,3013,first_expansion,758,c8fbc7015a3cb462edf54d41183f62108b554501d58877f1c94ebd38886f861a,758,False,False,0,two_bin_median,"[99, 100]"
+2026071204,0.4,True,2089,current,356,40ab8d9d742398cd94e120d819f3da0edcde7a13ebdb6a3795895d26fd0f2112,356,False,False,0,two_bin_upper_tercile,"[99, 95]"
+2026071204,0.4,True,2089,first_expansion,356,9d5ac72b880c51d92b802dae94e25c021171e5365a151ca61318e31334e6441a,356,False,False,0,two_bin_upper_tercile,"[99, 95]"
+2026071205,0.4,True,1680,current,98,9a5a8f8a44d307b47bb5d3a976bc4402b719b400637837005f25900854415a76,98,False,False,0,one_group_unconditioned,[99]
+2026071205,0.4,True,1680,first_expansion,98,9a5a8f8a44d307b47bb5d3a976bc4402b719b400637837005f25900854415a76,98,False,False,0,one_group_unconditioned,[99]
+2026071205,0.4,True,3093,current,1209,bc2aa472ed22625e7e4cd142f72a098e62d986341f1d4d6ff15d37af25c9c46e,1209,False,True,6367,three_bin_terciles,"[94, 97, 97]"
+2026071205,0.4,True,3093,first_expansion,2351,d5550e8bf3b9b8756aeaf3879ac0fb293908783b4ab35a8ee09c9eda8b094353,2351,False,True,6367,three_bin_terciles,"[94, 97, 97]"
+2026071205,0.4,True,2963,current,1345,2bb3840f8e5a85127d772d5ad58fbb2cbe11d4229fd1da1c4993bcf5dc4e3fb7,1345,False,False,0,two_bin_lower_tercile,"[94, 93]"
+2026071205,0.4,True,2963,first_expansion,1345,2bb3840f8e5a85127d772d5ad58fbb2cbe11d4229fd1da1c4993bcf5dc4e3fb7,1345,False,False,0,two_bin_lower_tercile,"[94, 93]"
+2026071205,0.4,True,3015,current,841,12560454f4ced00f66a40b4bfbd5e559b3d118fc4f7c7777f1d1ac7062a8a6ce,841,False,False,0,two_bin_median,"[100, 101]"
+2026071205,0.4,True,3015,first_expansion,841,12560454f4ced00f66a40b4bfbd5e559b3d118fc4f7c7777f1d1ac7062a8a6ce,841,False,False,0,two_bin_median,"[100, 101]"
+2026071205,0.4,True,2806,current,348,4b635eb2eb1966e4f398cf613f9bb664d3c8aa9e80f919143762a25d857c9d36,348,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071205,0.4,True,2806,first_expansion,348,22bdda3ee0d3c54015d8294a154670ef8301ccf32bd82454c04566b46752a750,348,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071206,0.4,True,1749,current,100,55e4afdd4693b5d72a2a4392e5ca3698b95569563dc825f0a8197716ed1175f9,100,False,False,0,one_group_unconditioned,[101]
+2026071206,0.4,True,1749,first_expansion,100,55e4afdd4693b5d72a2a4392e5ca3698b95569563dc825f0a8197716ed1175f9,100,False,False,0,one_group_unconditioned,[101]
+2026071206,0.4,True,3030,current,1489,9ba4e984576f3bd49b7cfdd8ec46c743025327304a7e28199ca3164df151ef44,1489,False,True,3170,three_bin_terciles,"[95, 97, 96]"
+2026071206,0.4,True,3030,first_expansion,3088,ab6d6021241a0c3859226624e180f816e54cf151ef6f0191f75c448fd2924e3c,3088,False,True,3170,three_bin_terciles,"[95, 97, 96]"
+2026071206,0.4,True,2985,current,1366,b7e33cd685b4a20a6fedd0b38cd73ff6601d0c0bbce69d28083cc79fd4231cd3,1366,False,False,0,two_bin_lower_tercile,"[95, 99]"
+2026071206,0.4,True,2985,first_expansion,1366,b7e33cd685b4a20a6fedd0b38cd73ff6601d0c0bbce69d28083cc79fd4231cd3,1366,False,False,0,two_bin_lower_tercile,"[95, 99]"
+2026071206,0.4,True,2993,current,871,d632b6e4f42feb05f95df31eec50a72d0fd00457ae438e454085ef6956868ccd,871,False,False,0,two_bin_median,"[98, 97]"
+2026071206,0.4,True,2993,first_expansion,871,d632b6e4f42feb05f95df31eec50a72d0fd00457ae438e454085ef6956868ccd,871,False,False,0,two_bin_median,"[98, 97]"
+2026071206,0.4,True,2274,current,370,407ba4024805cbfa3196e3350e5268df25019efef427656ce0ca9fd6ce9e9385,370,False,False,0,two_bin_upper_tercile,"[96, 96]"
+2026071206,0.4,True,2274,first_expansion,366,2019845441a88b670c6c1d2b759e03f80355549ab54e697fb7917c835e68336c,366,False,False,0,two_bin_upper_tercile,"[96, 96]"
+2026071207,0.4,True,1746,current,100,c3808755b1a2e8e83482343777e683919072141c801b6d43646f5f2b9a3aec7f,100,False,False,0,one_group_unconditioned,[101]
+2026071207,0.4,True,1746,first_expansion,100,c3808755b1a2e8e83482343777e683919072141c801b6d43646f5f2b9a3aec7f,100,False,False,0,one_group_unconditioned,[101]
+2026071207,0.4,True,3050,current,1234,3288c2a53d2e6e6b06a02dda447bb34e0a9e9d61d83ba990537952adc2d88fd8,1234,False,True,6333,three_bin_terciles,"[91, 98, 97]"
+2026071207,0.4,True,3050,first_expansion,2392,f13ca8618a589693af7f7c6390fed1b3c8cbcb1b5049f2831e088f43312b61be,2392,False,True,6332,three_bin_terciles,"[91, 97, 97]"
+2026071207,0.4,True,2940,current,1320,4fee5341f9cd315d1d28b515fa2ad68bdd94d79f9b23011eb6ee8931cf241103,1320,False,False,0,two_bin_lower_tercile,"[91, 99]"
+2026071207,0.4,True,2940,first_expansion,1320,8387efcd0cb79b05e53e78fe642a8eeed7ba95023e55e0f3a4424ae05d7e73df,1320,False,False,0,two_bin_lower_tercile,"[91, 99]"
+2026071207,0.4,True,2985,current,896,228eee6a1d0abd838b3b2378a074f1c27685f0649281d04af2fdaf99edadfa6d,896,False,False,0,two_bin_median,"[100, 97]"
+2026071207,0.4,True,2985,first_expansion,896,b52316c80f213c4f47421a7cb3050f1a9dcba39d7846bec6637e8c1b6d7b9086,896,False,False,0,two_bin_median,"[100, 97]"
+2026071207,0.4,True,2400,current,356,70b5fec8314b68644d261d21a25e84875861cb9bd6dde14164958bf9e814d6ce,356,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071207,0.4,True,2400,first_expansion,356,70b5fec8314b68644d261d21a25e84875861cb9bd6dde14164958bf9e814d6ce,356,False,False,0,two_bin_upper_tercile,"[99, 97]"
+2026071208,0.4,True,1606,current,98,c7e336cca52be4a885a393914467788ea194eb5870c8c1de9117730657a8dd8a,98,False,False,0,one_group_unconditioned,[99]
+2026071208,0.4,True,1606,first_expansion,98,c7e336cca52be4a885a393914467788ea194eb5870c8c1de9117730657a8dd8a,98,False,False,0,one_group_unconditioned,[99]
+2026071208,0.4,True,3007,current,1232,d6799cdac6e3433c45e1c0e0278377803788774ea68950fdcecb66cf96632f57,1232,False,True,5926,three_bin_terciles,"[93, 98, 97]"
+2026071208,0.4,True,3007,first_expansion,2427,bbb24ec787986e9bc3cb902d1d130a15b8226adc0063b018c11b73fe91d83993,2427,False,True,5928,three_bin_terciles,"[94, 97, 97]"
+2026071208,0.4,True,3007,current,1326,438ee04044bbbd624e48dae5b1eb7d5fa8588a0e052fe3fbdbefa8611a990e79,1326,False,False,0,two_bin_lower_tercile,"[93, 93]"
+2026071208,0.4,True,3007,first_expansion,1327,337d703a6032169934ff1d457eafed24eb23eed04c47a53fc90f7558e935ba35,1327,False,False,0,two_bin_lower_tercile,"[94, 93]"
+2026071208,0.4,True,2978,current,753,3757149d0c77cdb435a4c4099a1c241424d858b29da01653cdf1e9d0ee5d04a3,753,False,False,0,two_bin_median,"[101, 97]"
+2026071208,0.4,True,2978,first_expansion,751,04d47b086ed9c7e0458451dd3edeaca3596b87599a47da18e8649fbbe45b9d79,751,False,False,0,two_bin_median,"[99, 97]"
+2026071208,0.4,True,2641,current,332,05ef677520ea68c00beaa1a35c36c6d68b79aec4387137491ce11baf21d2495f,332,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071208,0.4,True,2641,first_expansion,332,a8bae16fe2e74308a17ad62681b9f5aac8231bbe8ae45353128f1bc5e58b3146,332,False,False,0,two_bin_upper_tercile,"[97, 97]"
+2026071209,0.4,True,1640,current,100,2cd8bb248b824f90c6b5849101128283e3ea3438f4422540c20a0ca6ab0d06d1,100,False,False,0,one_group_unconditioned,[101]
+2026071209,0.4,True,1640,first_expansion,100,2cd8bb248b824f90c6b5849101128283e3ea3438f4422540c20a0ca6ab0d06d1,100,False,False,0,one_group_unconditioned,[101]
+2026071209,0.4,True,3037,current,1379,794a176184188d5c1d8231580339f73005fc33d54b700369e4d104e1573e4961,1379,False,True,5773,three_bin_terciles,"[93, 101, 95]"
+2026071209,0.4,True,3037,first_expansion,2705,10c11cdb8a5c1322897136fbb4755bd43c8373ec24ecf19c9cf56a8847dd6307,2705,False,True,5773,three_bin_terciles,"[93, 101, 95]"
+2026071209,0.4,True,3004,current,1346,06c91df813eb0fee9acc1a323cab9856bab51c14a8af9eff6fd796613b89f89a,1346,False,False,0,two_bin_lower_tercile,"[93, 99]"
+2026071209,0.4,True,3004,first_expansion,1346,06c91df813eb0fee9acc1a323cab9856bab51c14a8af9eff6fd796613b89f89a,1346,False,False,0,two_bin_lower_tercile,"[93, 99]"
+2026071209,0.4,True,3000,current,887,ec56736a8ff947cfc6adedd3926b234f349dc1a5cce58b4a1565b07bca2b05ee,887,False,False,0,two_bin_median,"[98, 99]"
+2026071209,0.4,True,3000,first_expansion,887,ec56736a8ff947cfc6adedd3926b234f349dc1a5cce58b4a1565b07bca2b05ee,887,False,False,0,two_bin_median,"[98, 99]"
+2026071209,0.4,True,2654,current,342,98e451c4262bd6c3c9e3729daae49445a5fe947e038b3534388470955b88f8cc,342,False,False,0,two_bin_upper_tercile,"[98, 95]"
+2026071209,0.4,True,2654,first_expansion,342,32d77b43059d630c6921f43d4b9716e02605e3eb9ed0e4a85e85d6a382f95437,342,False,False,0,two_bin_upper_tercile,"[98, 95]"
+2026071210,0.4,True,1731,current,101,edcc11b9048aeddc3f471dcb88bb217319b591eb10646e934d3173692904fb56,101,False,False,0,one_group_unconditioned,[102]
+2026071210,0.4,True,1731,first_expansion,101,edcc11b9048aeddc3f471dcb88bb217319b591eb10646e934d3173692904fb56,101,False,False,0,one_group_unconditioned,[102]
+2026071210,0.4,True,2998,current,1381,d209b5a6c389bfe59adf8193b6712a2907ec80cb66114b5103ad6b2cbcc60f10,1381,False,True,5730,three_bin_terciles,"[93, 99, 103]"
+2026071210,0.4,True,2998,first_expansion,2680,1468e54f31368c88ef5e693016b9998bbc79111646700811348a2ff046e00bd5,2680,False,True,5728,three_bin_terciles,"[93, 97, 103]"
+2026071210,0.4,True,2958,current,1338,9c6d4dbd31d9742459c846e27c049e0a47d1dbf81ffa287c51a1ee98cd6588fb,1338,False,False,0,two_bin_lower_tercile,"[93, 101]"
+2026071210,0.4,True,2958,first_expansion,1338,9c6d4dbd31d9742459c846e27c049e0a47d1dbf81ffa287c51a1ee98cd6588fb,1338,False,False,0,two_bin_lower_tercile,"[93, 101]"
+2026071210,0.4,True,3003,current,940,2b26a973a85b38cf0b3ee9c72928d40fe45a8be4387ac3f793231b323e197164,940,False,False,0,two_bin_median,"[97, 100]"
+2026071210,0.4,True,3003,first_expansion,873,ac087f7687e9dcee54b4ffc1ea138e0f54731997b4fdea040ade4fbeb77337b4,873,False,False,0,two_bin_median,"[97, 100]"
+2026071210,0.4,True,2729,current,380,48434e39e2dfab7c794163e62679742183ae1d5410ad4a1b89b4fc740d7f35bf,380,False,False,0,two_bin_upper_tercile,"[99, 103]"
+2026071210,0.4,True,2729,first_expansion,380,48434e39e2dfab7c794163e62679742183ae1d5410ad4a1b89b4fc740d7f35bf,380,False,False,0,two_bin_upper_tercile,"[99, 103]"

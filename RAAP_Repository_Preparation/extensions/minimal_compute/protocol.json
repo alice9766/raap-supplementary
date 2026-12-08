@@ -1,0 +1,69 @@
+{
+  "created_utc": "2026-09-22T10:23:14.141716+00:00",
+  "design": "quota upper bounds 3 versus 6; paired, reselected at each cap",
+  "root_seeds": [
+    2026071201,
+    2026071202,
+    2026071203,
+    2026071204,
+    2026071205,
+    2026071206,
+    2026071207,
+    2026071208,
+    2026071209,
+    2026071210
+  ],
+  "rho": [
+    -0.4,
+    0,
+    0.4
+  ],
+  "policy_classes": [
+    "RAAP",
+    "rank_allowance",
+    "reputation_uniform"
+  ],
+  "model": {
+    "n": 16,
+    "C": 12,
+    "floor": 0.5,
+    "lambda": 6,
+    "omega": 1,
+    "gamma": 2,
+    "eps_design": 0.04,
+    "eps_report": 0.05
+  },
+  "fit_markets": 800,
+  "selection_markets": 1800,
+  "confirmation_markets": 2400,
+  "risk_markets": 50000,
+  "kappa_points": 121,
+  "threshold_quantile_points": 121,
+  "retain_61_grid_and_switch_points": true,
+  "retention_per_weight_per_class": 5,
+  "cap_6_retains_cap_3_shortlists": true,
+  "retain_parent_61_selected": true,
+  "selection_tolerance": 0,
+  "cap_hit_tolerance": 1e-09,
+  "risk_family_size": 180,
+  "familywise_alpha": 0.05,
+  "workers": 4,
+  "wall_budget_seconds": 3600,
+  "pilot_cell": [
+    2026071201,
+    -0.4
+  ],
+  "confirmation_plan": "reuse FINAL_EVALUATION_ECONOMIC_SEED_PLAN headline samples after policy selection",
+  "risk_plan": "reuse FINAL_EVALUATION_RISK_SEED_PLAN risk_headline samples after policy selection",
+  "outer_refinement": "evaluate stored 61 and 121 point selections on common independent confirmation samples; no further search required by existing 0.2% stopping criterion",
+  "menu_refinement": "reuse stored current and first_expansion searches; re-evaluate both on independent common confirmation samples",
+  "input_sha256": {
+    "configs/c1_search_refinement_v1.json": "1fc9ed879590f0d1c39d916b2953fcf9a134c0d89daca3a697830acba185a303",
+    "configs/c1_adaptive_refinement_v1.json": "308b3867f5a97aced13799e6ab72a14f3172f7f59066709c191e692f4375fc6e",
+    "results/c1/c1_seed_policy_results.csv": "929d39c9da2afee273abc8d456b8827ddfcefb9f68856f315b236b614ef7ff40",
+    "results/c1/c1_refined121_seed_policy_results.csv": "285922f297c5c9951befbc556912cd7f1dffe44fe719130f9a45258d587ce808",
+    "protocol/FINAL_EVALUATION_ECONOMIC_SEED_PLAN.csv": "8831982b4b169e6da6233c114d4ef5255293cfd6aa91d194fb641f231118f0e6",
+    "protocol/FINAL_EVALUATION_RISK_SEED_PLAN.csv": "d070093296f7d4c9270eeb36e483ee5b561b41fc2c1b9cadd0c3496651f3d941"
+  },
+  "runner_sha256": "910698932c2533c05839135aa40f85ce27b2eb4a92c309665a5aa68bae1baa60"
+}

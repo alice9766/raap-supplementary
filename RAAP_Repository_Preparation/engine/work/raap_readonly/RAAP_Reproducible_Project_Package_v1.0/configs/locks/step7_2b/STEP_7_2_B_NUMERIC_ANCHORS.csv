@@ -1,0 +1,52 @@
+asset,panel,rho,capacity,omega,metric,mean,ci_lo,ci_hi,n,aggregation
+Figure 6,a,-0.4,12.0,1.0,confirmation_J,54.06843967573532,53.791501982730885,54.345377368739754,10,mean across independent root seeds; 95% Student-t CI
+Figure 6,a,0.0,12.0,1.0,confirmation_J,56.10491746156723,55.80538679176655,56.404448131367914,10,mean across independent root seeds; 95% Student-t CI
+Figure 6,a,0.4,12.0,1.0,confirmation_J,60.879136850342455,60.54296957593556,61.21530412474935,10,mean across independent root seeds; 95% Student-t CI
+Figure 6,b,,,0.0,confirmation_O,0.018136574074074017,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,c,,,0.0,confirmation_exceedance_probability,0.026523148148148074,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,b,,,0.5,confirmation_O,0.018129629629629572,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,c,,,0.5,confirmation_exceedance_probability,0.026527777777777702,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,b,,,1.0,confirmation_O,0.01791203703703698,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,c,,,1.0,confirmation_exceedance_probability,0.026541666666666592,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,b,,,2.0,confirmation_O,0.01791203703703698,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,c,,,2.0,confirmation_exceedance_probability,0.026541666666666592,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,b,,,5.0,confirmation_O,0.017861111111111053,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,c,,,5.0,confirmation_exceedance_probability,0.026449074074074,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,b,,,10.0,confirmation_O,0.017546296296296244,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 6,c,,,10.0,confirmation_exceedance_probability,0.02601851851851844,,,9,"equal-weight mean of 9 rho-by-capacity cell means; each cell first averages 10 root seeds; descriptive, no interval"
+Figure 7,a,-0.4,12.0,1.0,delta_joint,9.642060338382006,9.336447401119763,9.947673275644249,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,b,-0.4,12.0,1.0,delta_rep,5.6856055603893765,5.445090111301004,5.926121009477749,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,c,-0.4,12.0,1.0,delta_allow,6.712743263802014,6.3017490924573805,7.123737435146647,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,a,0.0,12.0,1.0,delta_joint,7.294188129179338,6.8519447500173305,7.736431508341345,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,b,0.0,12.0,1.0,delta_rep,1.4692853738506926,1.2920777544801707,1.6464929932212145,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,c,0.0,12.0,1.0,delta_allow,6.498082911200207,6.216978153864227,6.779187668536187,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,a,0.4,12.0,1.0,delta_joint,8.122944689954654,7.68062436285193,8.565265017057378,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,b,0.4,12.0,1.0,delta_rep,-0.013459306748787014,-0.03463911374534588,0.007720500247771855,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 7,c,0.4,12.0,1.0,delta_allow,8.151555386381812,7.758890318591374,8.54422045417225,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,-0.4,8.0,1.0,delta_joint,12.922725328009705,12.366892322558476,13.478558333460933,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,-0.4,8.0,1.0,delta_rep,3.8290073121197885,3.6374225717084108,4.020592052531166,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,-0.4,8.0,1.0,delta_allow,11.367509196344567,10.698618385269267,12.036400007419868,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,-0.4,12.0,1.0,delta_joint,9.642060338382006,9.336447401119763,9.947673275644249,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,-0.4,12.0,1.0,delta_rep,5.6856055603893765,5.445090111301004,5.926121009477749,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,-0.4,12.0,1.0,delta_allow,6.712743263802014,6.3017490924573805,7.123737435146647,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,-0.4,14.0,1.0,delta_joint,11.031579536248078,10.82902113181867,11.234137940677485,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,-0.4,14.0,1.0,delta_rep,6.277714413710941,6.035640007695305,6.5197888197265765,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,-0.4,14.0,1.0,delta_allow,7.039450039798711,6.596408739944328,7.4824913396530945,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,0.0,8.0,1.0,delta_joint,12.433144533222043,11.860984026175736,13.00530504026835,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,0.0,8.0,1.0,delta_rep,1.0850694073442306,0.8994418047350089,1.2706970099534525,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,0.0,8.0,1.0,delta_allow,11.958464446442463,11.336979094584219,12.579949798300706,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,0.0,12.0,1.0,delta_joint,7.294188129179338,6.8519447500173305,7.736431508341345,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,0.0,12.0,1.0,delta_rep,1.4692853738506926,1.2920777544801707,1.6464929932212145,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,0.0,12.0,1.0,delta_allow,6.498082911200207,6.216978153864227,6.779187668536187,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,0.0,14.0,1.0,delta_joint,7.696376298606856,7.30111418269859,8.091638414515122,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,0.0,14.0,1.0,delta_rep,1.537454752034384,1.3387500028114485,1.7361595012573194,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,0.0,14.0,1.0,delta_allow,6.833080879514324,6.495396204430592,7.170765554598057,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,0.4,8.0,1.0,delta_joint,12.969703370422655,12.402439599362861,13.53696714148245,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,0.4,8.0,1.0,delta_rep,-0.01943177506974152,-0.04741330074986495,0.008549750610381917,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,0.4,8.0,1.0,delta_allow,12.969203355600674,12.330880106831572,13.607526604369777,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,0.4,12.0,1.0,delta_joint,8.122944689954654,7.68062436285193,8.565265017057378,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,0.4,12.0,1.0,delta_rep,-0.013459306748787014,-0.03463911374534588,0.007720500247771855,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,0.4,12.0,1.0,delta_allow,8.151555386381812,7.758890318591374,8.54422045417225,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,a,0.4,14.0,1.0,delta_joint,8.208580466829298,7.765774774521152,8.651386159137445,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,b,0.4,14.0,1.0,delta_rep,-0.016891378977653915,-0.04017394907134742,0.006391191116039592,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
+Figure 9,c,0.4,14.0,1.0,delta_allow,8.282314989224625,7.899365397433508,8.665264581015743,10,root-seed paired objective-unit difference; mean and 95% Student-t CI
