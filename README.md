@@ -2,18 +2,21 @@
 
 Materials for **Reputation-adjusted allocation and pricing of API call allowances under the provider's commitment budget risk**.
 
-## Downloads
+## Materials
 
 - [Appendix D: computational methods and supplementary results (PDF)](RAAP_Appendix_D.pdf)
-- [Code, configurations, computational records, and figure inputs (ZIP)](RAAP_GitHub_Upload_v2.zip)
+- [Code, configurations, computational records, and figure inputs](RAAP_Repository_Preparation/)
+- [Computational package overview](RAAP_Repository_Preparation/README.md)
+- [Running the code and reproducing saved-record summaries](RAAP_Repository_Preparation/COMMANDS.md)
+- [Experiment-to-file map](RAAP_Repository_Preparation/EXPERIMENT_MAP.md)
 
 Appendix D retains the paper's section and table numbering D.1–D.8. The manuscript and proofs in Appendices A–C are supplied separately with the journal submission. The Appendix D LaTeX source is not included in this repository.
 
 ## Using the computational materials
 
-Download and extract the code ZIP. Open the `RAAP_Repository_Preparation` folder and follow its `README.md` and `COMMANDS.md`. The archive also contains `EXPERIMENT_MAP.md`, which maps the experiments to the relevant code and records, and `requirements.txt`, which lists the Python dependencies.
+In a local copy of this repository, open the `RAAP_Repository_Preparation` folder and follow its `README.md` and `COMMANDS.md`. Run the documented commands from that folder. It also contains `EXPERIMENT_MAP.md`, which maps the experiments to the relevant code and records, and `requirements.txt`, which lists the Python dependencies.
 
-The archive preserves the model and computation code, experiment configurations, selected policies, replication-level results, risk evaluation records, and figure inputs. The saved-record commands reconstruct reported summaries and regenerate figures without generating new market samples or searching for new policies.
+The computational package preserves the model and computation code, experiment configurations, selected policies, replication-level results, risk evaluation records, and figure inputs. The saved-record commands reconstruct reported summaries and regenerate figures without generating new market samples or searching for new policies.
 
 Full fresh execution is separate from saved-record reproduction and has not been validated end to end in this preparation distribution. Some archived drivers require protocol or activation files absent from the recovered archives; the included `COMMANDS.md` documents this distinction.
 
