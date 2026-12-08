@@ -32,7 +32,7 @@ See [EXPERIMENT_MAP.md](EXPERIMENT_MAP.md) for the correspondence with the curre
 
 | Path | Contents |
 |---|---|
-| `documentation/RAAP_Computational_Supplement.pdf` | Computational methods and supplementary results; Sections A–H correspond to the former D.1–D.8, while table and figure identifiers retain their D-prefix |
+| `documentation/RAAP_Computational_Supplement.pdf` | Computational methods and supplementary results; Sections A–H, Tables S1–S8, and Figures S1–S3 |
 | `tools/` | Small commands that reconstruct reported summaries from saved records |
 | `extensions/consistency/data/` | Common confirmation records, buyer outcomes, policy records, and figure inputs |
 | `extensions/menu_posted_inclusion/` | Final menu records after inclusion of the separately optimized posted candidate |
@@ -60,4 +60,4 @@ The original sampling, search, and evaluation implementations are included. Full
 
 ## Publication status
 
-This is a local preparation package. Repository release metadata, author information, the reuse license, and the archived version identifier will be completed before public release. No public URL or DOI is assigned in this package.
+This preparation package is publicly available at https://github.com/alice9766/raap-supplementary. Repository release metadata, author information, the reuse license, and the archived version identifier will be completed before the formal research-materials release. No DOI has yet been assigned to these materials.

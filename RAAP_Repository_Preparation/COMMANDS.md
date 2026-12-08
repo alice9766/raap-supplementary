@@ -14,7 +14,7 @@ python tools/reproduce_supplement_records.py --root . --output generated/saved_s
 
 The reference tool writes Table 4 Panel A and Panel B, the underlying paired payoffs, and the independent-environment commitment means. It verifies common sample identifiers before forming the paired differences. Its intervals are pointwise two-sided 95% Student-t intervals. The two-level share is a ratio of mean absolute gains and has no newly added confidence interval.
 
-The institutional tool reconstructs the comparisons underlying Table 6 and Table D.6 and the independent RAAP risk family. Original institution files include the additional `truncated_raap` comparison; keep all archived rows and select the three published regimes when constructing the paper tables.
+The institutional tool reconstructs the comparisons underlying Table 6 and Table S6 and the independent RAAP risk family. Original institution files include the additional `truncated_raap` comparison; keep all archived rows and select the three published regimes when constructing the paper tables.
 
 The supplementary summary tool reconstructs allowance-cap, grid-refinement, and curvature statistics and applies the final menu overlay. It writes derived outputs separately from the archived CSV inputs.
 

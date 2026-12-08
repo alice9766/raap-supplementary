@@ -10,7 +10,7 @@ Materials for **Reputation-adjusted allocation and pricing of API call allowance
 - [Running the code and reproducing saved-record summaries](RAAP_Repository_Preparation/COMMANDS.md)
 - [Experiment-to-file map](RAAP_Repository_Preparation/EXPERIMENT_MAP.md)
 
-The computational supplement is organized into Sections A–H, corresponding to the former Appendix D.1–D.8. Table and figure identifiers retain their D-prefix to match the computational records and experiment-to-file map. The citation in this PDF uses the manuscript's reference numbering. The manuscript and theoretical proofs in Appendices A–C are submitted to the journal and are not included here. LaTeX typesetting sources are not included in this repository.
+The computational supplement is organized into Sections A–H, with Tables S1–S8 and Figures S1–S3. Historical code, data, and figure filenames retain their original identifiers; the experiment-to-file map links them to the current supplement numbers. The citation in this PDF uses the manuscript's reference numbering. The manuscript and theoretical proofs in Appendices A–C are prepared for journal submission and are not included here. LaTeX typesetting sources are not included in this repository.
 
 ## Using the computational materials
 
