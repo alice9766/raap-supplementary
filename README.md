@@ -4,13 +4,13 @@ Materials for **Reputation-adjusted allocation and pricing of API call allowance
 
 ## Materials
 
-- [Appendix D: computational methods and supplementary results (PDF)](RAAP_Appendix_D.pdf)
+- [Computational methods and supplementary results (PDF)](RAAP_Computational_Supplement.pdf)
 - [Code, configurations, computational records, and figure inputs](RAAP_Repository_Preparation/)
 - [Computational package overview](RAAP_Repository_Preparation/README.md)
 - [Running the code and reproducing saved-record summaries](RAAP_Repository_Preparation/COMMANDS.md)
 - [Experiment-to-file map](RAAP_Repository_Preparation/EXPERIMENT_MAP.md)
 
-Appendix D retains the paper's section and table numbering D.1–D.8. The manuscript and proofs in Appendices A–C are supplied separately with the journal submission. The Appendix D LaTeX source is not included in this repository.
+The computational supplement is organized into Sections A–H, corresponding to the former Appendix D.1–D.8. Table and figure identifiers retain their D-prefix to match the computational records and experiment-to-file map. The citation in this PDF uses the manuscript's reference numbering. The manuscript and theoretical proofs in Appendices A–C are submitted to the journal and are not included here. LaTeX typesetting sources are not included in this repository.
 
 ## Using the computational materials
 

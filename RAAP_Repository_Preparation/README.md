@@ -2,7 +2,7 @@
 
 Materials for **Reputation-adjusted allocation and pricing of API call allowances under the provider's commitment budget risk**.
 
-This preparation distribution contains Appendix D in PDF format, scientific computation code, experiment configurations, selected policies, replication-level results, and figure inputs. The manuscript and proofs in Appendices A–C are supplied separately with the journal submission.
+This preparation distribution contains the computational supplement in PDF format, scientific computation code, experiment configurations, selected policies, replication-level results, and figure inputs. The manuscript and theoretical proofs in Appendices A–C are submitted to the journal and are not included in this repository.
 
 ## Reproduce the reported summaries
 
@@ -32,7 +32,7 @@ See [EXPERIMENT_MAP.md](EXPERIMENT_MAP.md) for the correspondence with the curre
 
 | Path | Contents |
 |---|---|
-| `documentation/RAAP_Appendix_D.pdf` | Computational methods and supplementary results, retaining section and table numbering D.1–D.8 |
+| `documentation/RAAP_Computational_Supplement.pdf` | Computational methods and supplementary results; Sections A–H correspond to the former D.1–D.8, while table and figure identifiers retain their D-prefix |
 | `tools/` | Small commands that reconstruct reported summaries from saved records |
 | `extensions/consistency/data/` | Common confirmation records, buyer outcomes, policy records, and figure inputs |
 | `extensions/menu_posted_inclusion/` | Final menu records after inclusion of the separately optimized posted candidate |
