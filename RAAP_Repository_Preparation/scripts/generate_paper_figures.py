@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the six numerical paper figures from retained evaluation records.
+"""Rebuild six historical-layout figure previews from retained evaluation records.
 
 No simulation or policy search is run. Archived plotting functions are reused
 with explicitly selected current inputs; their old default data are never used.
@@ -379,6 +379,8 @@ def main():
         "appendix_figure_D3": "figure_D2_capacity_controls",
     }
     references = root / "paper_assets/figures"
+    current_figure_names = {"fig2": "Fig3", "fig3": "Fig5", "fig4": "Fig7",
+                            "figD1": "FigS1", "figD2": "FigS2", "figD3": "FigS3"}
     source_table_checks = validate_plot_source_tables(data_out, root / "paper_assets/figure_inputs")
     report = {
         "mode": "current retained data; no simulation or policy search",
@@ -389,9 +391,10 @@ def main():
         "inputs": [{"path": str(p.relative_to(root)), "sha256": sha256(p)}
                    for p in inputs + input_scripts + [metadata_path]],
         "outputs": [{"name": p.name, "sha256": sha256(p)} for p in sorted(out.glob("*.pdf"))],
-        "frozen_reference_assets": [{"name": OUTPUT_NAMES[stem] + ".pdf", "sha256": sha256(references / (OUTPUT_NAMES[stem] + ".pdf"))}
-                                    for stem in figure_map.values() if (references / (OUTPUT_NAMES[stem] + ".pdf")).exists()],
-        "note": "Regenerated plots preserve the reported numerical inputs and panel arrangements. Text/font/crop rendering may differ across Matplotlib versions; these are reproducible previews, not byte-identical replacements for paper_assets/figures. Original frozen assets remain unchanged.",
+        "legacy_output_to_current_figure": current_figure_names,
+        "frozen_reference_assets": [{"name": name + ".pdf", "sha256": sha256(references / (name + ".pdf"))}
+                                    for name in current_figure_names.values()],
+        "note": "The regenerated source tables are checked against the retained inputs. The plots use historical layouts, not all current approved panel arrangements. These previews must not replace the current frozen PDFs in paper_assets/figures.",
     }
     (out / "figure_generation_manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps({"figures": len(figure_map), "output": str(out), "simulation_run": False}, ensure_ascii=False))

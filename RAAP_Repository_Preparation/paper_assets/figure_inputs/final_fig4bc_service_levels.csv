@@ -1,0 +1,10 @@
+environment,rho,comparison,unit,mean,ci_low,ci_high,replications
+Conflict,-0.40000000000000002,At most two levels relative to one level,percent,5.7794467344469043,5.1191585029975641,6.4397349658962444,10
+Conflict,-0.40000000000000002,Full RAAP relative to at most two levels,percent,1.3929797192133351,1.3334336624705669,1.4525257759561032,10
+Conflict,-0.40000000000000002,Share of differentiation gain captured by at most two levels,percent,79.664563797178261,,,10
+Independent,0,At most two levels relative to one level,percent,5.5087390416457005,4.8809869297575004,6.1364911535339006,10
+Independent,0,Full RAAP relative to at most two levels,percent,1.3578162834117897,1.2128995189886618,1.5027330478349177,10
+Independent,0,Share of differentiation gain captured by at most two levels,percent,79.328373360955851,,,10
+Aligned,0.40000000000000002,At most two levels relative to one level,percent,6.7234831397158317,5.848176024608124,7.5987902548235393,10
+Aligned,0.40000000000000002,Full RAAP relative to at most two levels,percent,1.46930308330112,1.3598925058674056,1.5787136607348344,10
+Aligned,0.40000000000000002,Share of differentiation gain captured by at most two levels,percent,81.068298339667308,,,10
